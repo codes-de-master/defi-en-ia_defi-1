@@ -1,0 +1,24 @@
+{
+  "tests": {
+    "count": 4,
+    "status": "passed"
+  },
+  "notebook_code_cells_syntax": "passed",
+  "sources_unchanged": "passed",
+  "submission_rows": 400,
+  "xai_figures": 12,
+  "versions": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "pytorch-lightning": "2.6.6",
+    "qwen-vl-utils": "0.0.14",
+    "transformers": "4.57.6",
+    "optuna": "4.9.0"
+  },
+  "limitations": [
+    "No CUDA generation performed",
+    "No independent forest video supplied",
+    "Architecture variants to confirm with teaching staff",
+    "Extended dataset/hyperparameter studies pending"
+  ]
+}

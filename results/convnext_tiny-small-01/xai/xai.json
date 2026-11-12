@@ -1,0 +1,165 @@
+{
+  "manifest_id": "3ff7e70094129a99ffb4c7c9678c8868430fa752fcf4cc4fa74431c1d38b3712",
+  "split": "test",
+  "coverage": [
+    {
+      "label": "fire",
+      "correct": false,
+      "available": 6,
+      "selected": 2
+    },
+    {
+      "label": "fire",
+      "correct": true,
+      "available": 12,
+      "selected": 2
+    },
+    {
+      "label": "no_fire",
+      "correct": false,
+      "available": 37,
+      "selected": 2
+    },
+    {
+      "label": "no_fire",
+      "correct": true,
+      "available": 89,
+      "selected": 2
+    },
+    {
+      "label": "start_fire",
+      "correct": false,
+      "available": 20,
+      "selected": 2
+    },
+    {
+      "label": "start_fire",
+      "correct": true,
+      "available": 62,
+      "selected": 2
+    }
+  ],
+  "examples": [
+    {
+      "path": "fire/F_1000.jpg",
+      "sha256": "4180e315b32294b3a4e88f1f90f40ceccb37e54830aaef61fcfe14e596ec76d0",
+      "true": "fire",
+      "predicted": "no_fire",
+      "probability": 0.8802441358566284,
+      "correct": false,
+      "figure": "000_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "fire/F_994.jpg",
+      "sha256": "f92d6397bcbcaef3a95fa3a10b74302598476ba1575f262e9715e837c8889b10",
+      "true": "fire",
+      "predicted": "start_fire",
+      "probability": 0.5675183534622192,
+      "correct": false,
+      "figure": "001_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "fire/F_978.jpg",
+      "sha256": "127dfe15b6befef494c0443feae02a52da8782e6168f9c1665d1ebe11d41d0ca",
+      "true": "fire",
+      "predicted": "fire",
+      "probability": 0.6679965257644653,
+      "correct": true,
+      "figure": "002_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "fire/F_985.jpg",
+      "sha256": "cff68f9bf40252335f53929a9703e6c718948e5a59df09b1f20d58b8217e8e78",
+      "true": "fire",
+      "predicted": "fire",
+      "probability": 0.502208948135376,
+      "correct": true,
+      "figure": "003_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "no_fire/irodaikomfort.jpg",
+      "sha256": "bef771ef4d7d6104f8f9d22eff4aad9b4b2de675c407ad875de0192221c4be9e",
+      "true": "no_fire",
+      "predicted": "start_fire",
+      "probability": 0.4424351751804352,
+      "correct": false,
+      "figure": "004_no_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "no_fire/JEs238e.jpg",
+      "sha256": "d0691faef930e8ebb10a6afb4a6bbbad4f4bb36df6fbb7002d091e3a869866b6",
+      "true": "no_fire",
+      "predicted": "fire",
+      "probability": 0.8754522800445557,
+      "correct": false,
+      "figure": "005_no_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "no_fire/LandWater4.jpg",
+      "sha256": "ec4bc8a1bbbd42cf4d7c7032cd90645218b556dfb3b058f070ed6e7243a8ed2e",
+      "true": "no_fire",
+      "predicted": "no_fire",
+      "probability": 0.7967292666435242,
+      "correct": true,
+      "figure": "006_no_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "no_fire/images - 2022-05-04T111810.473.jpeg",
+      "sha256": "e03fc18f4f3a82f8584a610ce05b487b5c1bbfc29b7e5917865c9c3d26f410bd",
+      "true": "no_fire",
+      "predicted": "no_fire",
+      "probability": 0.9706102609634399,
+      "correct": true,
+      "figure": "007_no_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "start_fire/images - 2022-05-04T114539.946.jpeg",
+      "sha256": "5af036f4bfa6c0f4b9723381981ec7acef5e5fabea8363e201e3a322c8d9c79a",
+      "true": "start_fire",
+      "predicted": "fire",
+      "probability": 0.47979530692100525,
+      "correct": false,
+      "figure": "008_start_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "start_fire/images - 2022-05-04T114540.114.jpeg",
+      "sha256": "c44b390e56a0c61defd86168f03e84565b37b47191e83acdee0efef9136fdaa6",
+      "true": "start_fire",
+      "predicted": "no_fire",
+      "probability": 0.49387145042419434,
+      "correct": false,
+      "figure": "009_start_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "start_fire/Trompe (22).png",
+      "sha256": "f4263560e93db718a9e0f3107f34c11a7640393829fa44b299f07340a9aada8d",
+      "true": "start_fire",
+      "predicted": "start_fire",
+      "probability": 0.6390290856361389,
+      "correct": true,
+      "figure": "010_start_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "start_fire/images - 2022-05-04T114540.157.jpeg",
+      "sha256": "465056c1fd663c6975a53aa6365d32f5ec6ec05df04c5fa5efd7099dd807d6e3",
+      "true": "start_fire",
+      "predicted": "start_fire",
+      "probability": 0.46081262826919556,
+      "correct": true,
+      "figure": "011_start_fire_correct.png",
+      "empty_heatmap": false
+    }
+  ],
+  "note": "Classe prédite expliquée ; cartes qualitatives, pas des boîtes ni des segmentations. Les groupes sans exemple ne sont pas inventés."
+}

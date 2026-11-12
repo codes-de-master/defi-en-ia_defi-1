@@ -1,0 +1,90 @@
+{
+  "bases": {
+    "small": {
+      "root": "data/raw/small/small",
+      "counts": {
+        "fire": 34,
+        "no_fire": 33,
+        "start_fire": 33
+      },
+      "invalid": [],
+      "min_width": 180,
+      "min_height": 132
+    },
+    "test": {
+      "root": "data/raw/test/test",
+      "counts": {
+        "fire": 18,
+        "no_fire": 126,
+        "start_fire": 82
+      },
+      "invalid": [],
+      "min_width": 100,
+      "min_height": 100
+    }
+  },
+  "dhash_threshold": 4,
+  "duplicate_or_similar_groups": [
+    [
+      {
+        "path": "fire/1e1f92536553.jpg",
+        "label": "fire",
+        "sha256": "9d1b351405beb962a34929611db2a7c70959ef30b4c8a585f9a8601a3af4ab9d",
+        "dhash": "396f6716276b0717",
+        "width": 275,
+        "height": 183,
+        "root": "small"
+      },
+      {
+        "path": "fire/F_983.jpg",
+        "label": "fire",
+        "sha256": "122f5a5a64617d0f6c5b35daedf43474af6dca399b0db75c3d04e6123919d937",
+        "dhash": "396f6716276b0717",
+        "width": 275,
+        "height": 183,
+        "root": "test"
+      }
+    ],
+    [
+      {
+        "path": "no_fire/4ed2f745a722.jpg",
+        "label": "no_fire",
+        "sha256": "f69fcbb9843b7403bc72b211c6e0e569a57335105b4d3163be0237f1a29dac1f",
+        "dhash": "303575753535ac27",
+        "width": 280,
+        "height": 180,
+        "root": "small"
+      },
+      {
+        "path": "no_fire/images - 2022-05-04T111810.498.jpeg",
+        "label": "no_fire",
+        "sha256": "fd6dcbc3828ec3cd97ec00715c63af04a8760df924401717cf9c2aa5d788ea10",
+        "dhash": "303575753535ac27",
+        "width": 280,
+        "height": 180,
+        "root": "test"
+      }
+    ],
+    [
+      {
+        "path": "start_fire/SmokeCalifornia (100).png",
+        "label": "start_fire",
+        "sha256": "65f856235149e73c09027e38f628d313c175c343814cdfede52bf7c640cb756a",
+        "dhash": "1203071a0001105b",
+        "width": 640,
+        "height": 360,
+        "root": "test"
+      },
+      {
+        "path": "start_fire/SmokeCalifornia (191).png",
+        "label": "start_fire",
+        "sha256": "a6223b3b769bd424589763339aa016bd917e7312ae995ee89bf428bc014e40a4",
+        "dhash": "0207071a0100105b",
+        "width": 640,
+        "height": 360,
+        "root": "test"
+      }
+    ]
+  ],
+  "note": "Les dHash signalent des candidats à examiner, pas une preuve de doublon. Vérifier les annotations manuellement."
+}

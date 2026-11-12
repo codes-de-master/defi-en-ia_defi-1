@@ -1,0 +1,51 @@
+{
+  "loss": 0.5048188209533692,
+  "accuracy": 0.9,
+  "n": 20,
+  "classes": [
+    "fire",
+    "no_fire",
+    "start_fire"
+  ],
+  "confusion_matrix": [
+    [
+      5,
+      1,
+      1
+    ],
+    [
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      7
+    ]
+  ],
+  "per_class": {
+    "fire": {
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1": 0.8333333333333333,
+      "support": 7
+    },
+    "no_fire": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.923076923076923,
+      "support": 6
+    },
+    "start_fire": {
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333333333333333,
+      "support": 7
+    }
+  },
+  "forward_ms_per_image": 145.38892909949936,
+  "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+  "batch_size": 16,
+  "device": "cpu"
+}

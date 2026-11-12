@@ -1,0 +1,71 @@
+{
+  "model": "convnext_tiny",
+  "manifest_id": "3ff7e70094129a99ffb4c7c9678c8868430fa752fcf4cc4fa74431c1d38b3712",
+  "validation": {
+    "loss": 0.2124371349811554,
+    "accuracy": 1.0,
+    "n": 20,
+    "classes": [
+      "fire",
+      "no_fire",
+      "start_fire"
+    ],
+    "confusion_matrix": [
+      [
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        7
+      ]
+    ],
+    "per_class": {
+      "fire": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 7
+      },
+      "no_fire": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "start_fire": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 7
+      }
+    },
+    "forward_ms_per_image": 124.34615209967887,
+    "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+    "batch_size": 16,
+    "device": "cpu"
+  },
+  "training_seconds": 113.40803833300015,
+  "model_mb": 106.19033336639404,
+  "best_epoch": 9,
+  "best_checkpoint": "runs/convnext_tiny-small-01/checkpoints/best-epoch=09-val_loss=0.2124.ckpt",
+  "best_epoch_metrics": {
+    "val_loss": 0.21243712306022644,
+    "val_acc": 1.0,
+    "train_loss": 0.2672504484653473,
+    "train_acc": 0.9487179517745972
+  },
+  "last_epoch_metrics": {
+    "val_loss": 0.21243712306022644,
+    "val_acc": 1.0,
+    "train_loss": 0.2672504484653473,
+    "train_acc": 0.9487179517745972
+  }
+}

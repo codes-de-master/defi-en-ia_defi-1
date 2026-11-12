@@ -1,0 +1,12 @@
+{
+  "model": "resnet18",
+  "pretrained": false,
+  "freeze_backbone": true,
+  "img_size": 64,
+  "batch_size": 4,
+  "epochs": 1,
+  "num_workers": 0,
+  "accelerator": "cpu",
+  "wandb": false,
+  "smoke": true
+}

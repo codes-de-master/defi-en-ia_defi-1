@@ -1,0 +1,17 @@
+config:
+  accelerator: cpu
+  batch_size: 16
+  dropout: 0.0
+  epochs: 10
+  freeze_backbone: true
+  img_size: 224
+  lr: 0.001
+  model: efficientnet_v2_s
+  num_workers: 0
+  optimizer: Adam
+  patience: 3
+  pretrained: true
+  project: defi1-feux
+  seed: 42
+  wandb: false
+  weight_decay: 0.0001

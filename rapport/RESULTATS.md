@@ -1,0 +1,84 @@
+# Résultats effectivement obtenus
+
+Ces résultats proviennent des fichiers d'audit et des runs terminés. Les parties sans sortie restent à réaliser.
+
+## Audit des bases
+
+| Base | Feu | Pas de feu | Fumée | Illisibles |
+|---|---:|---:|---:|---:|
+| A | 500 | 500 | 500 | 0 |
+| B | 500 | 500 | 500 | 0 |
+| C | 500 | 500 | 500 | 0 |
+| D | 80 | 1380 | 40 | 0 |
+| test | 18 | 126 | 82 | 0 |
+
+Les bases A, B et C sont équilibrées en effectifs. La base D contient 92 % d'images sans feu : un classifieur constant « no_fire » y obtiendrait 92 % d'accuracy sans détecter de feu ni de fumée. Cette observation impose d'examiner les rappels par classe et les changements de distribution.
+
+### Images exactement communes
+
+Chevauchements de SHA-256 uniques ; cela ne compte pas toutes les images visuellement proches.
+
+| Bases | Images identiques |
+|---|---:|
+| A / B | 23 |
+| A / C | 47 |
+| A / D | 27 |
+| A / test | 0 |
+| B / C | 1000 |
+| B / D | 422 |
+| B / test | 0 |
+| C / D | 460 |
+| C / test | 0 |
+| D / test | 0 |
+
+Groupes de similarités dHash/SHA : 1773. Hashes portant des labels contradictoires entre bases : 0.
+Les groupes dHash doivent être examinés visuellement. La balance des classes ne suffit pas à établir la qualité des annotations ou l'indépendance des scènes.
+
+## Découpage de la petite base
+
+Identifiant : `3ff7e70094129a99ffb4c7c9678c8868430fa752fcf4cc4fa74431c1d38b3712`.
+
+| Ensemble | Feu | Pas de feu | Fumée | Total |
+|---|---:|---:|---:|---:|
+| train | 26 | 26 | 26 | 78 |
+| val | 7 | 6 | 7 | 20 |
+| test | 18 | 126 | 82 | 226 |
+
+Images d'entraînement exclues pour proximité avec le test : 2.
+Les groupes vidéo d'origine ne sont pas disponibles : l'absence de fuite entre séquences n'est pas démontrée.
+
+## Première comparaison sur la petite base
+
+Backbones ImageNet gelés ; seules les têtes sont entraînées. Même manifeste, graine, optimiseur et budget maximal de dix époques. Les temps proviennent de CPU locaux ; les deux modèles de comparaison ont pu s'exécuter simultanément, donc les durées d'entraînement ne sont pas un benchmark contrôlé.
+
+| Architecture | Validation loss | Validation accuracy | Modèle MB | Entraînement s |
+|---|---:|---:|---:|---:|
+| convnext_tiny | 0.2124 | 100.0% | 106.2 | 113.4 |
+| efficientnet_v2_s | 0.5048 | 90.0% | 77.8 | 154.3 |
+| resnet18 | 0.5065 | 90.0% | 42.7 | 25.2 |
+
+La validation comporte seulement vingt images. Ce premier essai sert de référence et ne remplace pas l'étude des bases ni des hyperparamètres. ConvNeXt Tiny implémenté ici est V1 ; les variantes attendues dans le canevas restent à confirmer.
+
+## Test final du modèle convnext_tiny
+
+Accuracy : 72.12% sur 226 images. Perte : 0.6169.
+
+| Classe | Précision | Rappel | F1 | Effectif |
+|---|---:|---:|---:|---:|
+| fire | 30.00% | 66.67% | 41.38% | 18 |
+| no_fire | 83.96% | 70.63% | 76.72% | 126 |
+| start_fire | 77.50% | 75.61% | 76.54% | 82 |
+
+Le test est consulté après la sélection sur validation. Aucun réglage supplémentaire ne doit être justifié par ce résultat.
+
+Cartes Grad-CAM produites : 12, dont 0 cartes nulles. Voir `ANALYSE_XAI.md` pour une première lecture qualitative.
+
+Fichier de soumission généré : 400 lignes, 400 identifiants uniques. Répartition prédite : {'start_fire': 112, 'fire': 156, 'no_fire': 132}. Aucun envoi en ligne réalisé.
+
+## Parties restant à valider
+
+- Variantes d'architectures attendues par l'encadrement ; extension des expériences aux bases A–D et analyse des hyperparamètres.
+- Soumission manuelle au challenge et relevé du classement.
+- Application à une vidéo forestière choisie par l'étudiant ; mesure et analyse de ses erreurs.
+- Exécution Qwen3-VL sur GPU CUDA, puis évaluation humaine des descriptions.
+- Informations du groupe et finalisation du rapport officiel.

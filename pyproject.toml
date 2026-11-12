@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defi1-feux"
+version = "0.1.0"
+description = "Défi 1 UMONS : classification de feux, vidéo, Grad-CAM et VLM"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.5,<3", "torchvision>=0.20,<1", "pytorch-lightning>=2.4,<3",
+  "torchmetrics>=1.4,<2", "Pillow>=10,<13", "numpy>=1.26,<3",
+  "matplotlib>=3.8,<4", "opencv-python-headless>=4.10,<5", "wandb>=0.18,<1"
+]
+
+[project.optional-dependencies]
+vlm = ["transformers>=4.57,<5", "accelerate>=1,<2", "qwen-vl-utils>=0.0.14,<1", "av>=14"]
+optuna = ["optuna>=4,<5"]
+
+[project.scripts]
+firelab = "firelab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["firelab*"]

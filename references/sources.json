@@ -1,0 +1,22 @@
+[
+  {
+    "copy": "protocole_original.pdf",
+    "original": "Défi 1 - IA et Deep Learning explicable pour la classification d’images et localisation d’objets/Protocole et Enoncé du Défi 1 (2026-2027)/1. Protocole Défi 1_2026.pdf",
+    "sha256": "4bfcfa7396bc8b7f3f1483a831d92593f57954583f597db2775a23e20a75cb07"
+  },
+  {
+    "copy": "classification_original.ipynb",
+    "original": "Défi 1 - IA et Deep Learning explicable pour la classification d’images et localisation d’objets/Protocole et Enoncé du Défi 1 (2026-2027)/2_Fire_classification_Torchlightning_Input_2026_Input.ipynb",
+    "sha256": "8b54be51e3b592541b18d18e24287f550203553004c082499a5fb92c06880b5c"
+  },
+  {
+    "copy": "canevas_original.docx",
+    "original": "Défi 1 - IA et Deep Learning explicable pour la classification d’images et localisation d’objets/Protocole et Enoncé du Défi 1 (2026-2027)/3. Rapport_canevas Défi 1_2026.docx",
+    "sha256": "196e14376fdef531157c8d77e7572724c5d0b4985f699b90d8fa0e84dcf28f06"
+  },
+  {
+    "copy": "xai_original.ipynb",
+    "original": "Architectures DNN pour la Localisation dobjets et Explicabilité XAI (2910)/Explicabilité XAI/Défi1_Explainable_Fire_Detection_2026.ipynb",
+    "sha256": "15ffdbe66115142a03d888677485ee7d9f822479aee15e2f764cda073097842c"
+  }
+]
