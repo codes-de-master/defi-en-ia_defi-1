@@ -1,0 +1,73 @@
+{
+  "model": "resnet18",
+  "manifest_id": "07407913ed168e838bd5a5c7a9eab1d5bf05211c5f5c7634f4851e5350d31ef9",
+  "validation": {
+    "loss": 0.707603356440862,
+    "accuracy": 0.72,
+    "n": 300,
+    "classes": [
+      "fire",
+      "no_fire",
+      "start_fire"
+    ],
+    "confusion_matrix": [
+      [
+        89,
+        10,
+        1
+      ],
+      [
+        0,
+        100,
+        0
+      ],
+      [
+        2,
+        71,
+        27
+      ]
+    ],
+    "per_class": {
+      "fire": {
+        "precision": 0.978021978021978,
+        "recall": 0.89,
+        "f1": 0.9319371727748691,
+        "support": 100
+      },
+      "no_fire": {
+        "precision": 0.5524861878453039,
+        "recall": 1.0,
+        "f1": 0.7117437722419929,
+        "support": 100
+      },
+      "start_fire": {
+        "precision": 0.9642857142857143,
+        "recall": 0.27,
+        "f1": 0.421875,
+        "support": 100
+      }
+    },
+    "forward_ms_per_image": 1.3630969733321763,
+    "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+    "batch_size": 16,
+    "device": "cuda",
+    "macro_f1": 0.6885186483389539,
+    "balanced_accuracy": 0.7200000000000001
+  },
+  "training_seconds": 77.94438281099974,
+  "model_mb": 42.81232738494873,
+  "best_epoch": 1,
+  "best_checkpoint": "/content/drive/MyDrive/Polytech [Pixel]/MA2 élec - Telecom and Sensing/Q1/Défis en IA/defi-1/defi1-feux/runs/experiments-20261115/bases/resnet18-D/checkpoints/best-epoch=01-val_loss=0.7076.ckpt",
+  "best_epoch_metrics": {
+    "val_loss": 0.7076033353805542,
+    "val_acc": 0.7200000286102295,
+    "train_loss": 0.16518186032772064,
+    "train_acc": 0.9454941749572754
+  },
+  "last_epoch_metrics": {
+    "val_loss": 0.963675320148468,
+    "val_acc": 0.6966666579246521,
+    "train_loss": 0.12572966516017914,
+    "train_acc": 0.961482584476471
+  }
+}

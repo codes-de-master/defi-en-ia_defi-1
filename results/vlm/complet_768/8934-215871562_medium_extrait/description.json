@@ -1,0 +1,51 @@
+{
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "source": "8934-215871562_medium_extrait.mp4",
+  "source_sha256": "a642be5f3a986d08f893d87a9ee09144e5aac49899593b21ee571c48d15faae7",
+  "clip": {
+    "start_s": 0,
+    "duration_s": 7.974641307974641,
+    "frames": 239,
+    "size": [
+      640,
+      360
+    ]
+  },
+  "prompt": "Décris en français uniquement ce qui est visible dans cet extrait forestier. Indique séparément : flammes visibles, fumée visible, contexte de la scène, évolution temporelle. Pour chaque point incertain, dis explicitement que tu ne peux pas conclure. N'invente ni cause, ni lieu, ni événement hors champ.",
+  "description": "Flammes visibles : non visibles.\nFumée visible : non visible.\nContexte de la scène : Une forêt ou un terrain forestier en ruines, avec des arbres brûlés ou détruits, des troncs sans feuilles, et des zones de terre exposée. Un petit bâtiment ou structure est visible au sommet d'une colline. Le ciel est bleu avec quelques nuages, suggérant une journée ensoleillée. L'ensemble donne l'impression d'un site après un incendie ou une déforestation.\nÉvolution temporelle : Aucune évolution visible dans les 7 secondes. La scène reste statique, sans changement d'activité, de lumière ou de mouvement.",
+  "load_seconds": 0.0,
+  "generation_seconds": 16.201472893000073,
+  "sampling": {
+    "frame_indices": [
+      0,
+      48,
+      95,
+      143,
+      190,
+      238
+    ],
+    "source_fps": 29.97,
+    "timestamps_s": [
+      0.0,
+      1.6016016016016017,
+      3.1698365031698366,
+      4.7714381047714385,
+      6.339673006339673,
+      7.941274607941275
+    ],
+    "n_frames": 6
+  },
+  "max_frames": 16,
+  "max_new_tokens": 768,
+  "do_sample": false,
+  "dtype": "torch.float16",
+  "gpu": "Tesla T4",
+  "review_status": "analyse visuelle assistée effectuée ; relecture de l’étudiant requise",
+  "model_loading_shared": true,
+  "generated_tokens": 163,
+  "hit_token_limit": false,
+  "ended_by_eos": true,
+  "metadata_dtype_originally_copied": "torch.bfloat16",
+  "dtype_evidence": "execution_colab.py : from_pretrained(..., dtype=torch.float16, ...)"
+}

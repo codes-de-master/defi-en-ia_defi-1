@@ -1,0 +1,19 @@
+{
+  "model": "convnextv2_tiny",
+  "pretrained": true,
+  "freeze_backbone": false,
+  "img_size": 224,
+  "batch_size": 8,
+  "epochs": 10,
+  "lr": 1e-05,
+  "optimizer": "Adam",
+  "weight_decay": 0.0001,
+  "dropout": 0.0,
+  "patience": 3,
+  "seed": 42,
+  "num_workers": 2,
+  "accelerator": "gpu",
+  "wandb": false,
+  "project": "defi1-feux",
+  "cpu_threads": 2
+}

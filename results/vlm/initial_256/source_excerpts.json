@@ -1,0 +1,35 @@
+[
+  {
+    "source": "204361-924209264_medium.mp4",
+    "clip": "204361-924209264_medium_extrait.mp4",
+    "start_s": 3,
+    "duration_s": 7.974633333333333,
+    "frames": 239,
+    "size": [
+      640,
+      360
+    ]
+  },
+  {
+    "source": "223848_medium.mp4",
+    "clip": "223848_medium_extrait.mp4",
+    "start_s": 3,
+    "duration_s": 8.0,
+    "frames": 200,
+    "size": [
+      640,
+      360
+    ]
+  },
+  {
+    "source": "8934-215871562_medium.mp4",
+    "clip": "8934-215871562_medium_extrait.mp4",
+    "start_s": 3,
+    "duration_s": 7.974633333333333,
+    "frames": 239,
+    "size": [
+      640,
+      360
+    ]
+  }
+]

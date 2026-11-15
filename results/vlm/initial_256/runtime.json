@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-11-15T15:12:55.207283+00:00",
+  "gpu": "Tesla T4",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "qwen-vl-utils": "0.0.14",
+    "accelerate": "1.15.0"
+  }
+}

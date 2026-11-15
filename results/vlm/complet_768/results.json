@@ -1,0 +1,159 @@
+[
+  {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "source": "204361-924209264_medium_extrait.mp4",
+    "source_sha256": "f716e5b5899a879032ee4147f48a1fdeba0f0303de749a6f009c7dcc3316fc39",
+    "clip": {
+      "start_s": 0,
+      "duration_s": 7.974641307974641,
+      "frames": 239,
+      "size": [
+        640,
+        360
+      ]
+    },
+    "prompt": "Décris en français uniquement ce qui est visible dans cet extrait forestier. Indique séparément : flammes visibles, fumée visible, contexte de la scène, évolution temporelle. Pour chaque point incertain, dis explicitement que tu ne peux pas conclure. N'invente ni cause, ni lieu, ni événement hors champ.",
+    "description": "Flammes visibles : Oui, des flammes orange vives sont visibles, en particulier à gauche de l'image, où elles s'étendent sur une zone de terrain sec et végétal. Elles semblent brûler avec intensité, avec des étincelles et des flammes qui s'élèvent vers le haut.\n\nFumée visible : Oui, une grande quantité de fumée grise et dense s'élève du feu, s'étendant vers le haut et vers la droite. La fumée semble s'épaissir et se disperser lentement dans l'air, créant un contraste marqué avec le ciel bleu.\n\nContexte de la scène : La scène se déroule dans un paysage rural ou semi-rural, avec des zones de végétation dense, des arbres, et des parcelles de terre cultivée ou non cultivée. En arrière-plan, on distingue une forêt dense de conifères, et au loin, des éoliennes sont visibles sur une colline. Le ciel est clair et bleu, indiquant une journée ensoleillée.\n\nÉvolution temporelle : L'évolution temporelle est difficile à déterminer avec précision à partir de ces images, car elles sont prises à des moments différents, mais l'ensemble suggère que le feu est en cours d'évolution, avec des flammes qui s'étendent et de la fumée qui s'élève et se dissipe. Il n'y a pas de changement visible dans la position des flammes ou de la fumée entre les images, ce qui pourrait indiquer que le feu est stable ou que les images sont prises à des moments proches l'une de l'autre. Il est possible que le feu ait commencé à brûler plus tôt, mais cela ne peut pas être confirmé à partir des images fournies.\n\nIl est important de noter que les images ne montrent pas de personnes ou d'activités humaines, ce qui suggère que le feu est en cours d'évolution sans intervention humaine visible.",
+    "load_seconds": 44.89795169700005,
+    "generation_seconds": 51.57277191100002,
+    "sampling": {
+      "frame_indices": [
+        0,
+        48,
+        95,
+        143,
+        190,
+        238
+      ],
+      "source_fps": 29.97,
+      "timestamps_s": [
+        0.0,
+        1.6016016016016017,
+        3.1698365031698366,
+        4.7714381047714385,
+        6.339673006339673,
+        7.941274607941275
+      ],
+      "n_frames": 6
+    },
+    "max_frames": 16,
+    "max_new_tokens": 768,
+    "do_sample": false,
+    "dtype": "torch.float16",
+    "gpu": "Tesla T4",
+    "review_status": "analyse visuelle assistée effectuée ; relecture de l’étudiant requise",
+    "model_loading_shared": true,
+    "generated_tokens": 465,
+    "hit_token_limit": false,
+    "ended_by_eos": true,
+    "metadata_dtype_originally_copied": "torch.bfloat16",
+    "dtype_evidence": "execution_colab.py : from_pretrained(..., dtype=torch.float16, ...)"
+  },
+  {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "source": "223848_medium_extrait.mp4",
+    "source_sha256": "47f94feec19f73296c48485abd5ebd5124e248dd171dd1b8a87036c9f7414ea0",
+    "clip": {
+      "start_s": 0,
+      "duration_s": 8.0,
+      "frames": 200,
+      "size": [
+        640,
+        360
+      ]
+    },
+    "prompt": "Décris en français uniquement ce qui est visible dans cet extrait forestier. Indique séparément : flammes visibles, fumée visible, contexte de la scène, évolution temporelle. Pour chaque point incertain, dis explicitement que tu ne peux pas conclure. N'invente ni cause, ni lieu, ni événement hors champ.",
+    "description": "Flammes visibles : Non visibles.  \nFumée visible : Oui, une grande quantité de fumée, de couleur brun-rougeâtre, s'élève du sol et s'étend vers le ciel, masquant partiellement le soleil.  \nContexte de la scène : Une vaste étendue de terrain ouverte, probablement une plaine ou un paysage rural, avec des montagnes à l'horizon. Des bâtiments ou structures humaines sont visibles en bas de l'image, suggérant la proximité d'une zone habitée. Le ciel est partiellement couvert de nuages, avec le soleil brillant à travers.  \nÉvolution temporelle : La fumée semble s'élever et se déplacer lentement vers le haut et vers la droite, s'étirant et s'épaississant légèrement au fil du temps. Le soleil reste visible, mais sa lumière est partiellement occultée par la fumée et les nuages.",
+    "load_seconds": 0.0,
+    "generation_seconds": 22.709858408000173,
+    "sampling": {
+      "frame_indices": [
+        0,
+        28,
+        57,
+        85,
+        114,
+        142,
+        171,
+        199
+      ],
+      "source_fps": 25.0,
+      "timestamps_s": [
+        0.0,
+        1.12,
+        2.28,
+        3.4,
+        4.56,
+        5.68,
+        6.84,
+        7.96
+      ],
+      "n_frames": 8
+    },
+    "max_frames": 16,
+    "max_new_tokens": 768,
+    "do_sample": false,
+    "dtype": "torch.float16",
+    "gpu": "Tesla T4",
+    "review_status": "analyse visuelle assistée effectuée ; relecture de l’étudiant requise",
+    "model_loading_shared": true,
+    "generated_tokens": 224,
+    "hit_token_limit": false,
+    "ended_by_eos": true,
+    "metadata_dtype_originally_copied": "torch.bfloat16",
+    "dtype_evidence": "execution_colab.py : from_pretrained(..., dtype=torch.float16, ...)"
+  },
+  {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "source": "8934-215871562_medium_extrait.mp4",
+    "source_sha256": "a642be5f3a986d08f893d87a9ee09144e5aac49899593b21ee571c48d15faae7",
+    "clip": {
+      "start_s": 0,
+      "duration_s": 7.974641307974641,
+      "frames": 239,
+      "size": [
+        640,
+        360
+      ]
+    },
+    "prompt": "Décris en français uniquement ce qui est visible dans cet extrait forestier. Indique séparément : flammes visibles, fumée visible, contexte de la scène, évolution temporelle. Pour chaque point incertain, dis explicitement que tu ne peux pas conclure. N'invente ni cause, ni lieu, ni événement hors champ.",
+    "description": "Flammes visibles : non visibles.\nFumée visible : non visible.\nContexte de la scène : Une forêt ou un terrain forestier en ruines, avec des arbres brûlés ou détruits, des troncs sans feuilles, et des zones de terre exposée. Un petit bâtiment ou structure est visible au sommet d'une colline. Le ciel est bleu avec quelques nuages, suggérant une journée ensoleillée. L'ensemble donne l'impression d'un site après un incendie ou une déforestation.\nÉvolution temporelle : Aucune évolution visible dans les 7 secondes. La scène reste statique, sans changement d'activité, de lumière ou de mouvement.",
+    "load_seconds": 0.0,
+    "generation_seconds": 16.201472893000073,
+    "sampling": {
+      "frame_indices": [
+        0,
+        48,
+        95,
+        143,
+        190,
+        238
+      ],
+      "source_fps": 29.97,
+      "timestamps_s": [
+        0.0,
+        1.6016016016016017,
+        3.1698365031698366,
+        4.7714381047714385,
+        6.339673006339673,
+        7.941274607941275
+      ],
+      "n_frames": 6
+    },
+    "max_frames": 16,
+    "max_new_tokens": 768,
+    "do_sample": false,
+    "dtype": "torch.float16",
+    "gpu": "Tesla T4",
+    "review_status": "analyse visuelle assistée effectuée ; relecture de l’étudiant requise",
+    "model_loading_shared": true,
+    "generated_tokens": 163,
+    "hit_token_limit": false,
+    "ended_by_eos": true,
+    "metadata_dtype_originally_copied": "torch.bfloat16",
+    "dtype_evidence": "execution_colab.py : from_pretrained(..., dtype=torch.float16, ...)"
+  }
+]

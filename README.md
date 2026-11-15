@@ -2,7 +2,7 @@
 
 Projet de travail autonome, basé sur les supports du cours. Les originaux copiés dans `references/` restent inchangés. Classification et XAI utilisent le **même manifeste**, les **mêmes classes** et le **même prétraitement**. Aucune performance scientifique n'est revendiquée avant exécution sur les données du cours.
 
-**Première exécution réalisée :** audits A–D, ResNet18/EfficientNetV2-S/ConvNeXt Tiny entraînés sur la petite base, sélection sur validation puis test du ConvNeXt retenu. Résultats mesurés dans `rapport/RESULTATS.md`, figures et poids dans `runs/`. Le rapport de travail reste à compléter avec les expériences étendues, une vidéo indépendante et l'évaluation VLM sur CUDA.
+**Étude complète exécutée :** ResNet18 sur A–D, comparaison de VGG16, EfficientNetV2-S, ViT-B/16 et ConvNeXt V2 Tiny, puis trois variantes de réglage. Modèle final : ConvNeXt V2 Tiny sur A, macro-F1 de validation **95,36 %** et accuracy de test **76,11 %**. Trois vidéos annotées, douze Grad-CAM et trois descriptions Qwen3-VL sont disponibles. Voir [`rapport/COMPARAISONS.md`](rapport/COMPARAISONS.md), [`rapport/VIDEO_FINAL.md`](rapport/VIDEO_FINAL.md), [`rapport/XAI_FINAL.md`](rapport/XAI_FINAL.md) et [`MANUEL.md`](MANUEL.md). Le CSV Kaggle est conservé prêt à envoyer, sans soumission à la demande de l’étudiant.
 
 Les métriques, figures, découpages et le CSV de cette première exécution sont également conservés dans [`results/`](results/README.md), pour consultation après clonage du dépôt. Les poids et les jeux d'images sont disponibles dans le dossier de travail local ou peuvent être reproduits avec les commandes ci-dessous.
 
@@ -13,6 +13,8 @@ Les métriques, figures, découpages et le CSV de cette première exécution son
 3. Exécuter les cellules dans l'ordre. Les résultats sont écrits dans un dossier persistant sur Drive.
 
 Le notebook couvre téléchargement, audit, découpage, premier entraînement, comparaison, test, soumission, XAI, vidéo et VLM. Les sections d'expériences et VLM sont à lancer séparément pour maîtriser le temps de calcul.
+
+La procédure de connexion du navigateur à une session Colab est décrite dans [`rapport/COLAB.md`](rapport/COLAB.md). Le rapport est individuel et doit être déposé sur Moodle pour le **28 novembre 2026** ; voir [`rapport/REMISE.md`](rapport/REMISE.md).
 
 ## Démarrage local
 
@@ -68,9 +70,9 @@ Chaque run non réutilisable contient : configuration, manifeste, environnement 
 
 ### 4. Comparer et optimiser
 
-Dupliquer `configs/baseline.json`, changer `model` et le nom du run. Architectures disponibles : `resnet18`, `vgg16`, `efficientnet_b0`, `efficientnet_v2_s`, `convnext_tiny`, `vit_b_16`. ViT exige 224×224 ; le Grad-CAM fourni exige un CNN. `convnext_tiny` est **ConvNeXt V1**, pas ConvNeXt V2.
+Dupliquer `configs/baseline.json`, changer `model` et le nom du run. Architectures disponibles : `resnet18`, `vgg16`, `efficientnet_b0`, `efficientnet_v2_s`, `convnext_tiny`, `convnextv2_tiny`, `vit_b_16`. ViT exige 224×224 ; le Grad-CAM fourni exige un CNN. `convnext_tiny` est **ConvNeXt V1**, pas ConvNeXt V2.
 
-**À clarifier avec l'encadrement** : le canevas nomme VGG16, EfficientNetV2_S, ViT_16 et ConvNeXt V2 Tiny, tandis que le notebook propose d'autres variantes et environ trois architectures. ResNet18 sert d'abord de référence rapide ; ne pas présenter une variante comme équivalente à celle du canevas.
+La comparaison complémentaire utilise les quatre variantes nommées dans le canevas, avec ResNet18 comme cinquième modèle. `convnextv2_tiny` utilise timm et les poids `convnextv2_tiny.fcmae_ft_in1k` ; les résultats du prototype V1 restent séparés.
 
 Utiliser le même manifeste pour comparer les architectures. Étudier ensuite l'effet des bases avec un manifeste par base et un test externe commun ; les validations entre bases différentes ne forment pas un classement équitable. Examiner learning rate, optimiseur, batch, dropout et fine-tuning (`freeze_backbone=false`). Conserver les configurations de chaque essai.
 
@@ -116,6 +118,10 @@ La branche VLM doit être lancée dans une **session CUDA séparée ou libérée
 
 Les sorties comprennent l'extrait, le prompt, la description, la révision du modèle, les paramètres, le temps de chargement et de génération et une grille CSV à remplir après visionnage humain. Analyser plusieurs extraits : sans feu, fumée, flammes, cas ambigu. Évaluer séparément les descriptions et le classifieur. Si manque de mémoire : réduire durée et résolution avant de changer de modèle, puis consigner ce changement.
 
+La limite de génération est configurable avec `--max-new-tokens` (512 par défaut). Le JSON indique le nombre de tokens générés et si la limite a été atteinte. Lors de la première exécution Colab, la première description à 256 tokens était coupée au milieu d'une phrase. Une seconde passe conservée séparément utilise 768 tokens avec le même modèle, les mêmes images et le même prompt. Elle utilise aussi FP16 natif sur le T4, au lieu du BF16 émulé de la première passe : les changements de texte ne sont donc pas une mesure isolée de l'effet du budget de tokens.
+
+Les trois descriptions finales, les paramètres, l'environnement et le runner exécuté sont dans `results/vlm/complet_768/`. L'archive Colab brute reste dans `runs/`. Pour importer une nouvelle archive de cette exécution : `python tools/import_vlm_results.py runs/defi1-vlm-resultats-20261115-corriges.zip`. Les grilles `analyse_qualitative.csv` et `rapport/VLM.md` doivent être relues par l'étudiant.
+
 ### 8. Rapport et remise
 
 Compléter `rapport/RAPPORT.md` au fil des expériences et reporter le texte dans le canevas Word original avant remise. Aucun résultat n'est prérempli comme s'il avait été obtenu.
@@ -140,3 +146,9 @@ Le test d'intégration utilise des motifs aléatoires et un ResNet18 sans poids 
 - [Préparation vidéo officielle Qwen3-VL](https://github.com/QwenLM/Qwen3-VL/blob/main/qwen-vl-utils/README.md)
 
 Les versions effectivement utilisées sont consignées dans chaque run. Les résultats restent à produire avec les données du cours ; le projet peut être utilisé sans connexion WandB.
+
+### Comparaison contrôlée des bases A–D
+
+L'étude complémentaire utilise une validation commune de 300 images et un regroupement global des similarités. Le protocole, les limites et les étapes reproductibles figurent dans [rapport/EXPERIENCES.md](rapport/EXPERIENCES.md). Le lanceur `tools/run_common_study.py` compare les bases, les architectures du canevas (dont ConvNeXt V2 Tiny), puis trois configurations d'optimisation. Les résultats de cette étude sont séparés du prototype sur la petite base.
+
+Le rapport Word rempli est [`rapport/Rapport_Defi1_Theau_Pauwels.docx`](rapport/Rapport_Defi1_Theau_Pauwels.docx). Un dossier local prêt pour la relecture et la remise est généré sous `dist/defi1-remise/` (hors Git), avec le code, le manuel, les onze modèles, les données et les vidéos. Les analyses visuelles restent à relire et le dépôt Moodle à effectuer par l’étudiant.

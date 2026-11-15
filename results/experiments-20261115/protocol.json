@@ -1,0 +1,47 @@
+{
+  "validation_id": "8a134ac47d4840acde355331355f1fd42a71f9c76eb536f754d92eabd1484727",
+  "validation_counts": {
+    "start_fire": 100,
+    "no_fire": 100,
+    "fire": 100
+  },
+  "seed": 42,
+  "target_per_class": 100,
+  "dhash_threshold": 4,
+  "selection": "Meilleur checkpoint par val_loss ; comparaison par macro-F1 puis val_loss.",
+  "limitations": "dHash ne garantit pas la séparation des vidéos sources inconnues.",
+  "bases": {
+    "A": {
+      "train_counts": {
+        "fire": 437,
+        "no_fire": 462,
+        "start_fire": 455
+      },
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b"
+    },
+    "B": {
+      "train_counts": {
+        "fire": 456,
+        "no_fire": 458,
+        "start_fire": 442
+      },
+      "manifest_id": "c72d176b962998ab9fcc32f09dbba85933588769b3a63b9a0a0ea678080d41a7"
+    },
+    "C": {
+      "train_counts": {
+        "fire": 456,
+        "no_fire": 458,
+        "start_fire": 442
+      },
+      "manifest_id": "7d44437e4edc72f88ea2424a870bd2ebf18e19e680fb90a1ee255657cfc18acc"
+    },
+    "D": {
+      "train_counts": {
+        "fire": 77,
+        "no_fire": 1264,
+        "start_fire": 35
+      },
+      "manifest_id": "07407913ed168e838bd5a5c7a9eab1d5bf05211c5f5c7634f4851e5350d31ef9"
+    }
+  }
+}

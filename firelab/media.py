@@ -247,8 +247,10 @@ def prepare_vlm_video(clip):
                                              "timestamps_s": [i / fps for i in indices], "n_frames": count}}
 
 
-def describe(source, output, start=0.0, seconds=8.0, model_id="Qwen/Qwen3-VL-4B-Instruct"):
+def describe(source, output, start=0.0, seconds=8.0, model_id="Qwen/Qwen3-VL-4B-Instruct", max_new_tokens=512):
     """Branche facultative ; modèle téléchargé seulement à l'appel explicite."""
+    if not 1 <= max_new_tokens <= 4096:
+        raise ValueError("max_new_tokens doit être compris entre 1 et 4096.")
     from transformers import AutoProcessor, Qwen3VLForConditionalGeneration
     if not torch.cuda.is_available():
         raise RuntimeError("Utiliser une session Colab avec GPU CUDA pour cette branche VLM.")
@@ -260,7 +262,8 @@ def describe(source, output, start=0.0, seconds=8.0, model_id="Qwen/Qwen3-VL-4B-
     clip_info = extract_clip(source, clip, start, seconds)
     prepared = prepare_vlm_video(clip)
     load_start = time.perf_counter()
-    dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
+    # Éviter BF16 émulé sur les T4 : choisir BF16 seulement s'il est natif.
+    dtype = torch.bfloat16 if torch.cuda.is_bf16_supported(including_emulation=False) else torch.float16
     model = Qwen3VLForConditionalGeneration.from_pretrained(model_id, dtype=dtype, device_map="auto")
     processor = AutoProcessor.from_pretrained(model_id)
     load_seconds = time.perf_counter() - load_start
@@ -270,7 +273,7 @@ def describe(source, output, start=0.0, seconds=8.0, model_id="Qwen/Qwen3-VL-4B-
     torch.cuda.synchronize()
     tick = time.perf_counter()
     with torch.inference_mode():
-        generated = model.generate(**inputs, max_new_tokens=256, do_sample=False)
+        generated = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
     torch.cuda.synchronize()
     seconds_generation = time.perf_counter() - tick
     answer = processor.batch_decode(generated[:, inputs.input_ids.shape[1]:], skip_special_tokens=True)[0]
@@ -278,7 +281,10 @@ def describe(source, output, start=0.0, seconds=8.0, model_id="Qwen/Qwen3-VL-4B-
               "source": str(source), "source_sha256": sha256(source), "clip": clip_info,
               "prompt": VLM_PROMPT, "description": answer, "load_seconds": load_seconds,
               "generation_seconds": seconds_generation, "sampling": prepared["sampling"], "max_frames": 16,
-              "max_new_tokens": 256, "do_sample": False, "dtype": str(dtype), "gpu": torch.cuda.get_device_name(0),
+              "max_new_tokens": max_new_tokens,
+              "generated_tokens": int(generated.shape[-1] - inputs.input_ids.shape[-1]),
+              "hit_token_limit": bool(generated.shape[-1] - inputs.input_ids.shape[-1] >= max_new_tokens),
+              "do_sample": False, "dtype": str(dtype), "gpu": torch.cuda.get_device_name(0),
               "review_status": "à évaluer manuellement"}
     save_json(output / "description.json", result)
     (output / "description.txt").write_text(answer, encoding="utf-8")

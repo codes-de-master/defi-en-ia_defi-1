@@ -1,0 +1,29 @@
+{
+  "base": "A",
+  "model": "convnextv2_tiny",
+  "selected_run": "/content/drive/MyDrive/Polytech [Pixel]/MA2 élec - Telecom and Sensing/Q1/Défis en IA/defi-1/defi1-feux/runs/experiments-20261115/architectures/convnextv2_tiny-A",
+  "validation_id": "8a134ac47d4840acde355331355f1fd42a71f9c76eb536f754d92eabd1484727",
+  "rule": "Meilleur checkpoint par val_loss ; comparaison par macro-F1 puis val_loss.",
+  "ranking": [
+    {
+      "run": "/content/drive/MyDrive/Polytech [Pixel]/MA2 élec - Telecom and Sensing/Q1/Défis en IA/defi-1/defi1-feux/runs/experiments-20261115/architectures/convnextv2_tiny-A",
+      "macro_f1": 0.9535685101064725,
+      "loss": 0.14533861686786015
+    },
+    {
+      "run": "/content/drive/MyDrive/Polytech [Pixel]/MA2 élec - Telecom and Sensing/Q1/Défis en IA/defi-1/defi1-feux/runs/experiments-20261115/optimization/convnextv2_tiny-lr-high",
+      "macro_f1": 0.9535595414046778,
+      "loss": 0.1446580918629964
+    },
+    {
+      "run": "/content/drive/MyDrive/Polytech [Pixel]/MA2 élec - Telecom and Sensing/Q1/Défis en IA/defi-1/defi1-feux/runs/experiments-20261115/optimization/convnextv2_tiny-lr-low",
+      "macro_f1": 0.946951060783548,
+      "loss": 0.25906776984532676
+    },
+    {
+      "run": "/content/drive/MyDrive/Polytech [Pixel]/MA2 élec - Telecom and Sensing/Q1/Défis en IA/defi-1/defi1-feux/runs/experiments-20261115/optimization/convnextv2_tiny-finetune",
+      "macro_f1": 0.9403408287069949,
+      "loss": 0.17255205294738213
+    }
+  ]
+}

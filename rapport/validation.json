@@ -1,6 +1,6 @@
 {
   "tests": {
-    "count": 4,
+    "count": 6,
     "status": "passed"
   },
   "notebook_code_cells_syntax": "passed",
@@ -16,9 +16,83 @@
     "optuna": "4.9.0"
   },
   "limitations": [
-    "No CUDA generation performed",
-    "No independent forest video supplied",
-    "Architecture variants to confirm with teaching staff",
-    "Extended dataset/hyperparameter studies pending"
-  ]
+    "Single seed and limited hyperparameter study; no controlled optimizer/dropout ablation",
+    "Unknown original video groups; dHash does not prove source independence",
+    "Test previously consulted for the small-dataset prototype",
+    "Human review of assisted image/video/VLM interpretations pending",
+    "Kaggle deliberately not submitted; Moodle deposit remains with student"
+  ],
+  "videos": {
+    "count": 3,
+    "frames": 1483,
+    "device": "Apple MPS",
+    "output_frame_counts_verified": true,
+    "vlm_clips_prepared": 3
+  },
+  "vlm": {
+    "descriptions": 3,
+    "device": "Tesla T4 (Colab)",
+    "dtype": "torch.float16",
+    "max_new_tokens": 768,
+    "generated_tokens": [
+      465,
+      224,
+      163
+    ],
+    "all_ended_by_eos": true,
+    "inputs_sha256_verified": true,
+    "analysis": "assisted visual review; student validation pending"
+  },
+  "architecture_smoke": {
+    "model": "convnextv2_tiny.fcmae_ft_in1k",
+    "random_weights": true,
+    "three_class_forward": "passed",
+    "frozen_backbone": "passed"
+  },
+  "common_validation": {
+    "images": 300,
+    "per_class": 100,
+    "id": "8a134ac47d4840acde355331355f1fd42a71f9c76eb536f754d92eabd1484727",
+    "global_group_disjointness": "passed",
+    "experiments": "11 training runs completed on Colab T4; results imported and verified",
+    "local_reload_predictions_identical": 300,
+    "local_device": "Apple MPS"
+  },
+  "models": {
+    "artifacts_reloaded": 11,
+    "all_parameters_finite": true,
+    "selected_sha256": "c326131a8e16515eb3eb144c78bac5bbb39d0b0be823b658dd8f2b1b5d2887b6"
+  },
+  "submission": {
+    "rows": 400,
+    "unique_ids": 400,
+    "sha256": "dc55f3cba31ff94dd8223c619f95b678161f76743ca52669aa5bbd402486397f",
+    "uploaded": false,
+    "reason": "User explicitly requested keeping the CSV ready without submitting."
+  },
+  "final_video": {
+    "count": 3,
+    "frames": 1483,
+    "output_frame_counts_verified": true,
+    "device": "Apple MPS",
+    "fps": [
+      34.560870782327214,
+      23.837915172739205,
+      18.63835196413567
+    ]
+  },
+  "report": {
+    "file": "Rapport_Defi1_Theau_Pauwels.docx",
+    "pages": 10,
+    "render_visual_review": "passed",
+    "template_parts_preserved": true,
+    "student_review": "pending",
+    "sha256": "e4f244c0e5044baac5c384ef96adb3c6a64355b5b29aeb25dfe1abb51a42c4cd"
+  },
+  "independent_efficientnet_check": {
+    "validation_predictions_identical": 300,
+    "loss_colab": 8.90074041366577,
+    "loss_local_mps": 8.900742398103079,
+    "note": "The atypical loss reproduces after independent reload; no export discrepancy detected."
+  }
 }

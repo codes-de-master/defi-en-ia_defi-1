@@ -1,0 +1,17 @@
+{
+  "source": "data/videos/223848_medium.mp4",
+  "source_sha256": "8557fe3bd3b1f3d89b05eeba8cd458e120013500462477fe7e24ac5089261881",
+  "frames": 387,
+  "input_fps": 25.0,
+  "processing_fps": 30.586662058497772,
+  "forward_fps": 80.90970792833187,
+  "wall_seconds": 12.652573832994676,
+  "real_time_on_this_hardware": true,
+  "prediction_changes": 35,
+  "device": "mps:0",
+  "note": "Vidéo annotée sans audio ; aucun saut d'image. FPS global inclut décodage, prétraitement, annotation et écriture.",
+  "predicted_class_counts": {
+    "fire": 82,
+    "start_fire": 305
+  }
+}

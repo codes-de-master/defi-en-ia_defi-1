@@ -1,0 +1,56 @@
+{
+  "loss": 0.6066101916068423,
+  "accuracy": 0.7433628318584071,
+  "n": 226,
+  "classes": [
+    "fire",
+    "no_fire",
+    "start_fire"
+  ],
+  "confusion_matrix": [
+    [
+      10,
+      3,
+      5
+    ],
+    [
+      11,
+      105,
+      10
+    ],
+    [
+      5,
+      24,
+      53
+    ]
+  ],
+  "per_class": {
+    "fire": {
+      "precision": 0.38461538461538464,
+      "recall": 0.5555555555555556,
+      "f1": 0.4545454545454546,
+      "support": 18
+    },
+    "no_fire": {
+      "precision": 0.7954545454545454,
+      "recall": 0.8333333333333334,
+      "f1": 0.8139534883720929,
+      "support": 126
+    },
+    "start_fire": {
+      "precision": 0.7794117647058824,
+      "recall": 0.6463414634146342,
+      "f1": 0.7066666666666667,
+      "support": 82
+    }
+  },
+  "forward_ms_per_image": 1.9191755221241547,
+  "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+  "batch_size": 16,
+  "device": "cuda:0",
+  "macro_f1": 0.6583885365280714,
+  "balanced_accuracy": 0.6784101174345077,
+  "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+  "model": "resnet18",
+  "split": "test"
+}

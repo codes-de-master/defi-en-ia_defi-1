@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-11-15T15:23:00.617490+00:00",
+  "gpu": "Tesla T4",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "qwen-vl-utils": "0.0.14",
+    "accelerate": "1.15.0"
+  },
+  "model_loading_shared": true,
+  "shared_load_seconds": 44.89795169700005,
+  "max_new_tokens": 768,
+  "reason": "La première description initiale était tronquée. Les trois extraits ont été relancés pour disposer d’une passe cohérente avec un plafond de 768 tokens et FP16 natif.",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "cv2_version": "4.14.0",
+  "gpu_memory_gb": 14.56317138671875,
+  "native_bf16": false,
+  "dtype_requested": "torch.float16",
+  "precision_note": "Premiere passe BF16 emule ; seconde passe FP16 natif. Les changements de texte ne peuvent pas etre attribues au seul budget de tokens.",
+  "reason_recorded_during_run": "Les trois descriptions initiales étaient coupées à la limite de 256 tokens."
+}

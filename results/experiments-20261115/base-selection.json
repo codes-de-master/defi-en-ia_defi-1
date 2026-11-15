@@ -1,0 +1,27 @@
+{
+  "base": "A",
+  "rule": "Meilleur checkpoint par val_loss ; comparaison par macro-F1 puis val_loss.",
+  "validation_id": "8a134ac47d4840acde355331355f1fd42a71f9c76eb536f754d92eabd1484727",
+  "ranking": [
+    {
+      "run": "resnet18-A",
+      "macro_f1": 0.9170859285556734,
+      "loss": 0.23698918024698892
+    },
+    {
+      "run": "resnet18-C",
+      "macro_f1": 0.9103980743738412,
+      "loss": 0.27975696961085
+    },
+    {
+      "run": "resnet18-B",
+      "macro_f1": 0.8859590449336195,
+      "loss": 0.2803233242034912
+    },
+    {
+      "run": "resnet18-D",
+      "macro_f1": 0.6885186483389539,
+      "loss": 0.707603356440862
+    }
+  ]
+}

@@ -50,7 +50,7 @@ def main():
                   "| Architecture | Validation loss | Validation accuracy | Modèle MB | Entraînement s |", "|---|---:|---:|---:|---:|"]
         for run, s in summaries:
             lines.append(f"| {s['model']} | {s['validation']['loss']:.4f} | {s['validation']['accuracy']:.1%} | {s['model_mb']:.1f} | {s['training_seconds']:.1f} |")
-        lines += ["", "La validation comporte seulement vingt images. Ce premier essai sert de référence et ne remplace pas l'étude des bases ni des hyperparamètres. ConvNeXt Tiny implémenté ici est V1 ; les variantes attendues dans le canevas restent à confirmer.", ""]
+        lines += ["", "La validation comporte seulement vingt images. Ce premier essai sert de référence et ne remplace pas l'étude des bases ni des hyperparamètres. ConvNeXt Tiny implémenté dans ce prototype est V1. La comparaison complémentaire des variantes du canevas est présentée dans COMPARAISONS.md.", ""]
         for run, s in summaries:
             test_path = run / "test/metrics.json"
             if not test_path.exists():
@@ -71,12 +71,32 @@ def main():
                 with submission_path.open() as f:
                     submitted = list(csv.DictReader(f))
                 lines += [f"Fichier de soumission généré : {len(submitted)} lignes, {len({r['id'] for r in submitted})} identifiants uniques. Répartition prédite : {dict(Counter(r['label'] for r in submitted))}. Aucun envoi en ligne réalisé.", ""]
+    video_files = sorted((ROOT / "runs/video-mps").glob("*.json"))
+    if video_files:
+        lines += ["## Classification des vidéos fournies", "",
+                  "Modèle ConvNeXt Tiny V1 déjà sélectionné ; toutes les images sont traitées sur GPU Apple (MPS), sans saut de frame. Les cadences incluent lecture, prétraitement, annotation et écriture, après échauffement.", "",
+                  "| Vidéo | Images | FPS source | FPS traitement | Cadence source tenue |", "|---|---:|---:|---:|---|"]
+        for path in video_files:
+            v = json.loads(path.read_text())
+            lines.append(f"| {Path(v['source']).name} | {v['frames']} | {v['input_fps']:.2f} | {v['processing_fps']:.2f} | {'Oui' if v['real_time_on_this_hardware'] else 'Non'} |")
+        lines += ["", "Ces mesures portent sur la vitesse de traitement. Elles ne mesurent pas l'accuracy vidéo : une annotation humaine des séquences est nécessaire. Voir `VIDEO.md` pour les observations qualitatives et les distributions de prédictions.", ""]
+    vlm_path = ROOT / "results/vlm/complet_768/results.json"
+    if vlm_path.exists():
+        descriptions = json.loads(vlm_path.read_text())
+        lines += ["## Descriptions Qwen3-VL sur Colab", "",
+                  "Trois extraits ont été décrits sur Tesla T4, sans réentraînement, en FP16 avec un plafond de 768 nouveaux tokens. Les sorties se terminent naturellement avant ce plafond. Les images ont été examinées dans une analyse visuelle assistée, à relire par l'étudiant.", "",
+                  "| Extrait | Images échantillonnées | Tokens générés | Génération s |", "|---|---:|---:|---:|"]
+        for r in descriptions:
+            lines.append(f"| {Path(r['source']).name} | {r['sampling']['n_frames']} | {r['generated_tokens']} | {r['generation_seconds']:.2f} |")
+        lines += ["", "Voir `VLM.md` pour le protocole et les limites : détails non confirmés, analyse temporelle fragile et absence d'évaluation statistique sur seulement trois extraits. Les durées excluent chargement, prétraitement et écriture.", ""]
+    if (ROOT / "rapport/COMPARAISONS.md").exists():
+        lines += ["## Étude complémentaire exécutée", "", "Les comparaisons sur A–D, les quatre variantes du canevas et les réglages sont terminés. Voir COMPARAISONS.md, XAI_FINAL.md et VIDEO_FINAL.md pour le modèle final ConvNeXt V2. Les résultats précédents restent ceux du prototype.", ""]
     lines += ["## Parties restant à valider", "",
-              "- Variantes d'architectures attendues par l'encadrement ; extension des expériences aux bases A–D et analyse des hyperparamètres.",
-              "- Soumission manuelle au challenge et relevé du classement.",
-              "- Application à une vidéo forestière choisie par l'étudiant ; mesure et analyse de ses erreurs.",
-              "- Exécution Qwen3-VL sur GPU CUDA, puis évaluation humaine des descriptions.",
-              "- Informations du groupe et finalisation du rapport officiel.", ""]
+              "- Relecture par l’étudiant du rapport et des interprétations assistées.",
+              "- CSV Kaggle conservé prêt à envoyer, sans soumission à la demande de l’étudiant.",
+              "- Finalisation de l'analyse des erreurs vidéo et annotation humaine pour toute métrique quantitative.",
+              "- Relecture par l'étudiant de l'analyse qualitative des descriptions VLM ; extension éventuelle des exemples.",
+              "- Finalisation du rapport individuel et des liens de remise, à déposer sur Moodle pour le 28 novembre 2026.", ""]
     report.parent.mkdir(exist_ok=True)
     report.write_text("\n".join(lines), encoding="utf-8")
     print(report)

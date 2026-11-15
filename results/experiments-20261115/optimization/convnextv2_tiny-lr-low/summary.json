@@ -1,0 +1,73 @@
+{
+  "model": "convnextv2_tiny",
+  "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+  "validation": {
+    "loss": 0.25906776984532676,
+    "accuracy": 0.9466666666666667,
+    "n": 300,
+    "classes": [
+      "fire",
+      "no_fire",
+      "start_fire"
+    ],
+    "confusion_matrix": [
+      [
+        93,
+        1,
+        6
+      ],
+      [
+        1,
+        94,
+        5
+      ],
+      [
+        1,
+        2,
+        97
+      ]
+    ],
+    "per_class": {
+      "fire": {
+        "precision": 0.9789473684210527,
+        "recall": 0.93,
+        "f1": 0.9538461538461539,
+        "support": 100
+      },
+      "no_fire": {
+        "precision": 0.9690721649484536,
+        "recall": 0.94,
+        "f1": 0.9543147208121826,
+        "support": 100
+      },
+      "start_fire": {
+        "precision": 0.8981481481481481,
+        "recall": 0.97,
+        "f1": 0.9326923076923077,
+        "support": 100
+      }
+    },
+    "forward_ms_per_image": 5.284300473346472,
+    "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+    "batch_size": 16,
+    "device": "cuda",
+    "macro_f1": 0.946951060783548,
+    "balanced_accuracy": 0.9466666666666667
+  },
+  "training_seconds": 147.35212030900038,
+  "model_mb": 106.47679042816162,
+  "best_epoch": 9,
+  "best_checkpoint": "/content/drive/MyDrive/Polytech [Pixel]/MA2 élec - Telecom and Sensing/Q1/Défis en IA/defi-1/defi1-feux/runs/experiments-20261115/optimization/convnextv2_tiny-lr-low/checkpoints/best-epoch=09-val_loss=0.2591.ckpt",
+  "best_epoch_metrics": {
+    "val_loss": 0.2590677738189697,
+    "val_acc": 0.9466666579246521,
+    "train_loss": 0.19299638271331787,
+    "train_acc": 0.9527326226234436
+  },
+  "last_epoch_metrics": {
+    "val_loss": 0.2590677738189697,
+    "val_acc": 0.9466666579246521,
+    "train_loss": 0.19299638271331787,
+    "train_acc": 0.9527326226234436
+  }
+}

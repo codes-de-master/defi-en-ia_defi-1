@@ -1,0 +1,85 @@
+{
+  "archive": "defi1-modeles-20261115.zip",
+  "sha256": "532fe5166d008baf0c146e40620c2a7bcbbc845f5560fc88a0017673846efd1c",
+  "bytes": 1478270919,
+  "artifacts_reloaded": 11,
+  "models": [
+    {
+      "path": "architectures/convnextv2_tiny-A/model.pth",
+      "model": "convnextv2_tiny",
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+      "bytes": 111649007,
+      "sha256": "c326131a8e16515eb3eb144c78bac5bbb39d0b0be823b658dd8f2b1b5d2887b6"
+    },
+    {
+      "path": "architectures/efficientnet_v2_s-A/model.pth",
+      "model": "efficientnet_v2_s",
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+      "bytes": 81714851,
+      "sha256": "aca00e877d3e6ac5cc65b49efebb9362a2256b91c8cd84b953f9fa57d564d8d1"
+    },
+    {
+      "path": "architectures/vgg16-A/model.pth",
+      "model": "vgg16",
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+      "bytes": 537203459,
+      "sha256": "b50e98e17090834b012cac59a6d2f76c1bcfe0ed4bc3812a78886466c7844974"
+    },
+    {
+      "path": "architectures/vit_b_16-A/model.pth",
+      "model": "vit_b_16",
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+      "bytes": 343363023,
+      "sha256": "9aff9f9ab26bb702f826b437aa212c1cab899454406567b4053e4a2ff2592fbd"
+    },
+    {
+      "path": "bases/resnet18-A/model.pth",
+      "model": "resnet18",
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+      "bytes": 44890315,
+      "sha256": "405105806205f944dee36aa978fb670e3075168e46b041e8179f3d7b27c3aa59"
+    },
+    {
+      "path": "bases/resnet18-B/model.pth",
+      "model": "resnet18",
+      "manifest_id": "c72d176b962998ab9fcc32f09dbba85933588769b3a63b9a0a0ea678080d41a7",
+      "bytes": 44890443,
+      "sha256": "9e35d14dc6545caf0c86461402707c3327a287cf298a579b021aa53bd22003f4"
+    },
+    {
+      "path": "bases/resnet18-C/model.pth",
+      "model": "resnet18",
+      "manifest_id": "7d44437e4edc72f88ea2424a870bd2ebf18e19e680fb90a1ee255657cfc18acc",
+      "bytes": 44890443,
+      "sha256": "2ae903ea180c59be1787421d75de5d3c5ce2ae76b12cb31202909df4d72137ab"
+    },
+    {
+      "path": "bases/resnet18-D/model.pth",
+      "model": "resnet18",
+      "manifest_id": "07407913ed168e838bd5a5c7a9eab1d5bf05211c5f5c7634f4851e5350d31ef9",
+      "bytes": 44891979,
+      "sha256": "badaa5095120c85ec2a38a1a9d5ba385c58ea30be0131d6b6ba75a3a6c030d18"
+    },
+    {
+      "path": "optimization/convnextv2_tiny-finetune/model.pth",
+      "model": "convnextv2_tiny",
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+      "bytes": 111649007,
+      "sha256": "2710c0a492455c8aff0d3e9483f125381efda1058e30b43fa9c4fd2711ce5fa2"
+    },
+    {
+      "path": "optimization/convnextv2_tiny-lr-high/model.pth",
+      "model": "convnextv2_tiny",
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+      "bytes": 111649007,
+      "sha256": "bee27c0f42978a4c3cd5e30af19aee09bd1c66c8e07ea07d271b4ef90708ba05"
+    },
+    {
+      "path": "optimization/convnextv2_tiny-lr-low/model.pth",
+      "model": "convnextv2_tiny",
+      "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+      "bytes": 111649007,
+      "sha256": "15efc96ff428affa7a03e864fc5bc59b18d9bb58640a427f8022458f054b0729"
+    }
+  ]
+}

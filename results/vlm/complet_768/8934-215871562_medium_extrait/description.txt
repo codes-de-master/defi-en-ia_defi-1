@@ -1,0 +1,4 @@
+Flammes visibles : non visibles.
+Fumée visible : non visible.
+Contexte de la scène : Une forêt ou un terrain forestier en ruines, avec des arbres brûlés ou détruits, des troncs sans feuilles, et des zones de terre exposée. Un petit bâtiment ou structure est visible au sommet d'une colline. Le ciel est bleu avec quelques nuages, suggérant une journée ensoleillée. L'ensemble donne l'impression d'un site après un incendie ou une déforestation.
+Évolution temporelle : Aucune évolution visible dans les 7 secondes. La scène reste statique, sans changement d'activité, de lumière ou de mouvement.

@@ -1,0 +1,53 @@
+{
+  "loss": 8.90074041366577,
+  "accuracy": 0.7766666666666666,
+  "n": 300,
+  "classes": [
+    "fire",
+    "no_fire",
+    "start_fire"
+  ],
+  "confusion_matrix": [
+    [
+      88,
+      2,
+      10
+    ],
+    [
+      17,
+      54,
+      29
+    ],
+    [
+      2,
+      7,
+      91
+    ]
+  ],
+  "per_class": {
+    "fire": {
+      "precision": 0.822429906542056,
+      "recall": 0.88,
+      "f1": 0.8502415458937198,
+      "support": 100
+    },
+    "no_fire": {
+      "precision": 0.8571428571428571,
+      "recall": 0.54,
+      "f1": 0.6625766871165644,
+      "support": 100
+    },
+    "start_fire": {
+      "precision": 0.7,
+      "recall": 0.91,
+      "f1": 0.791304347826087,
+      "support": 100
+    }
+  },
+  "forward_ms_per_image": 4.160795999990417,
+  "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+  "batch_size": 16,
+  "device": "cuda",
+  "macro_f1": 0.7680408602787905,
+  "balanced_accuracy": 0.7766666666666667
+}

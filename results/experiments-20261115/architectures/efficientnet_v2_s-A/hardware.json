@@ -1,0 +1,6 @@
+{
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "cuda": true,
+  "gpu": "Tesla T4"
+}

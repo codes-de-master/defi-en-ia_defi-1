@@ -69,6 +69,7 @@ def main():
     p.add_argument("--start", type=float, default=0)
     p.add_argument("--seconds", type=float, default=8)
     p.add_argument("--model-id", default="Qwen/Qwen3-VL-4B-Instruct")
+    p.add_argument("--max-new-tokens", type=int, default=512)
     args = parser.parse_args()
     cmd = args.command
     try:
@@ -109,7 +110,7 @@ def main():
             print(json.dumps(video(args.model, args.source, args.output, args.device), indent=2))
         elif cmd == "vlm":
             from .media import describe
-            print(json.dumps(describe(args.source, args.output, args.start, args.seconds, args.model_id), indent=2, ensure_ascii=False))
+            print(json.dumps(describe(args.source, args.output, args.start, args.seconds, args.model_id, args.max_new_tokens), indent=2, ensure_ascii=False))
     except (ValueError, FileNotFoundError, FileExistsError) as error:
         parser.exit(2, f"Erreur : {error}\n")
 

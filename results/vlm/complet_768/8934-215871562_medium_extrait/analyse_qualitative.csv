@@ -1,0 +1,7 @@
+critere,observation_assistee,accord_avec_images,limites
+flammes,Aucune flamme visible sur les six images,Cohérent,Pas d’affirmation sur des images non examinées.
+fumee,Aucune fumée visible sur les six images,Cohérent,Nuages présents dans le ciel.
+contexte,Troncs peu feuillus et sol exposé,Partiellement,Cause de la dégradation et petit bâtiment non confirmés.
+evolution,La caméra se déplace et le cadrage change,Trop général,"Absence d’activité de combustion, mais pas absence de tout mouvement."
+omissions,Mouvement de caméra,Oui,La formulation statique omet cette évolution visuelle.
+hallucinations,Structure et origine incendie/déforestation,À vérifier,L’origine passée de la scène ne peut pas être certifiée visuellement.

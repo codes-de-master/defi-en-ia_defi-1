@@ -1,0 +1,7 @@
+critere,observation_assistee,accord_avec_images,limites
+flammes,Flammes orange visibles sur les six images,Oui pour la présence,Étincelles non confirmées à cette résolution.
+fumee,Panache gris dense visible,Oui pour la présence,Direction et épaississement non quantifiés.
+contexte,"Végétation, forêt dense et terrains dégagés",Partiellement,Éoliennes mentionnées non confirmées.
+evolution,Formes et cadrage changent entre images,À nuancer,Le texte évoque une extension puis aucun changement visible ; propagation non démontrée.
+omissions,Distinction mouvement de caméra et propagation,À compléter,L’analyse temporelle ne sépare pas ces effets.
+hallucinations,Étincelles et éoliennes non vérifiées,Détails non confirmés,Ne pas présenter ces objets comme des faits établis.

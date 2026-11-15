@@ -1,0 +1,32 @@
+{
+  "base": "A",
+  "model": "convnextv2_tiny",
+  "selected_run": "/content/drive/MyDrive/Polytech [Pixel]/MA2 élec - Telecom and Sensing/Q1/Défis en IA/defi-1/defi1-feux/runs/experiments-20261115/architectures/convnextv2_tiny-A",
+  "ranking": [
+    {
+      "run": "convnextv2_tiny-A",
+      "macro_f1": 0.9535685101064725,
+      "loss": 0.14533861686786015
+    },
+    {
+      "run": "vit_b_16-A",
+      "macro_f1": 0.9467156678916973,
+      "loss": 0.12864649924139182
+    },
+    {
+      "run": "vgg16-A",
+      "macro_f1": 0.9233629830644756,
+      "loss": 0.26578469793001813
+    },
+    {
+      "run": "resnet18-A",
+      "macro_f1": 0.9170859285556734,
+      "loss": 0.23698918024698892
+    },
+    {
+      "run": "efficientnet_v2_s-A",
+      "macro_f1": 0.7680408602787905,
+      "loss": 8.90074041366577
+    }
+  ]
+}

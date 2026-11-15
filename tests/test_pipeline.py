@@ -63,6 +63,15 @@ class DataTests(unittest.TestCase):
 
 
 class IntegrationTests(unittest.TestCase):
+    def test_vlm_token_budget_checked_before_loading(self):
+        from firelab.media import describe
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "result"
+            for budget in [0, 4097]:
+                with self.assertRaisesRegex(ValueError, "max_new_tokens"):
+                    describe("missing.mp4", output, max_new_tokens=budget)
+            self.assertFalse(output.exists())
+
     @unittest.skipUnless(importlib.util.find_spec("qwen_vl_utils"), "Installer l'option [vlm] pour ce test")
     def test_vlm_preprocessing_preserves_video_timestamps(self):
         import cv2
@@ -105,6 +114,8 @@ class IntegrationTests(unittest.TestCase):
             self.assertEqual(artifact["manifest_id"], m["id"])
             result = evaluate(run / "model.pth", manifest, "test", run / "test", "cpu")
             self.assertEqual(result["n"], 6)
+            self.assertAlmostEqual(result["macro_f1"], np.mean([m["f1"] for m in result["per_class"].values()]))
+            self.assertAlmostEqual(result["balanced_accuracy"], np.mean([m["recall"] for m in result["per_class"].values()]))
             p = predict(model, artifact, root / "test/fire/00.png")
             self.assertAlmostEqual(sum(p["probabilities"].values()), 1, places=5)
             records = explain(run / "model.pth", manifest, run / "xai", "test", 1, "cpu")

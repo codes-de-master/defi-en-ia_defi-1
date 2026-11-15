@@ -1,72 +1,49 @@
-# Rapport Défi 1 — Document de travail
+# Défi 1 — Classification de feux, vidéo, explicabilité et VLM
 
-Étudiant·es : **à compléter**. Groupe : **à compléter**. Date de remise : **à vérifier sur Moodle**.
+**Théau Pauwels — travail individuel — remise le 28 novembre 2026 sur Moodle.**
 
-Statut : premier parcours de classification et XAI exécuté. Les mesures et les premières interprétations sont dans [RESULTATS.md](RESULTATS.md) et [ANALYSE_XAI.md](ANALYSE_XAI.md). Ce document conserve les rubriques à finaliser. Utiliser ensuite le canevas Word fourni dans `references/` pour la remise officielle.
+Le rapport Word rempli suivant le canevas est `Rapport_Defi1_Theau_Pauwels.docx`. Les analyses détaillées et les résultats numériques sont conservés avec le code pour permettre leur vérification.
 
-## 1. Problème et options
+## Résultat principal
 
-Classifier des images en `fire`, `no_fire`, `start_fire`, appliquer le modèle à une vidéo et expliquer ses décisions. Option retenue : descriptions d'extraits forestiers par Qwen3-VL-4B-Instruct. Localisation par boîtes englobantes hors périmètre.
+La comparaison de ResNet18 sur les bases A–D retient A sur une validation commune de 300 images, équilibrée et séparée globalement par groupes SHA/dHash. La comparaison des cinq architectures puis trois variantes de réglage retient **ConvNeXt V2 Tiny sur A**, backbone gelé, Adam, LR 0,001, batch 16, meilleur checkpoint à l’époque 7.
 
-## 2. Données
+| Mesure | Validation commune | Test fourni |
+|---|---:|---:|
+| Effectif | 300 | 226 |
+| Accuracy | 95,33 % | 76,11 % |
+| Macro-F1 | 95,36 % | 67,59 % |
+| Perte | 0,1453 | 0,7560 |
+| Rappel fire | 97,00 % | 66,67 % |
+| Rappel start_fire | 97,00 % | 67,07 % |
 
-| Base | Feu | Pas de feu | Début de feu | Scènes/sources | Défauts et diversité |
-|---|---:|---:|---:|---|---|
-| A / numérotation BD à confirmer | 500 | 500 | 500 | À documenter | Voir audit et planches |
-| B / numérotation BD à confirmer | 500 | 500 | 500 | À documenter | 1 000 images communes avec C |
-| C / numérotation BD à confirmer | 500 | 500 | 500 | À documenter | 1 000 images communes avec B |
-| D / numérotation BD à confirmer | 80 | 1380 | 40 | À documenter | Déséquilibre marqué |
+L’écart entre validation et test limite la généralisation. Le test avait déjà été consulté pour le prototype ; les nouveaux choix sont faits sur validation, sans prétendre disposer d’une première estimation entièrement aveugle. Les 300 classes prédites de validation ont été reproduites à l’identique après rechargement local.
 
-Joindre l'audit, les exemples d'images et le nombre d'images exclues. Décrire erreurs d'annotation, similarités entre bases et déséquilibres. Indiquer les sources vidéo connues et les limites du regroupement visuel.
+## Données et modèles
 
-## 3. Protocole et hyperparamètres
+- [Analyse des bases et de leurs limites](DONNEES.md).
+- [Protocole fixé avant les expériences](EXPERIENCES.md).
+- [Comparaisons des bases, architectures et réglages](COMPARAISONS.md).
+- Résultats bruts et configurations : `results/experiments-20261115/`.
 
-- Manifeste et identifiant : **à compléter** ; train/validation/test : **à compléter**.
-- Graine 42 ; validation visée à 20 %, ajustée aux groupes ; test externe gardé séparé.
-- Taille et normalisation ImageNet ; augmentations uniquement en entraînement.
-- Sélection du meilleur checkpoint par perte de validation ; aucune optimisation sur le test.
-- Analyser batch, learning rate, nombre d'époques, optimiseur, régularisation et gel/fine-tuning à partir des expériences sauvegardées.
+VGG16, EfficientNetV2-S, ViT-B/16 et ConvNeXt V2 Tiny correspondent aux variantes du canevas ; ResNet18 constitue le cinquième modèle. Les recettes de préentraînement diffèrent et la résolution commune 224 ne correspond pas à toutes leurs recommandations officielles. Une graine unique et une recherche limitée ne permettent pas de conclure à une optimalité générale. Adam et le dropout ne font pas l’objet d’une ablation contrôlée.
 
-## 4. Modèles et comparaison
+## Vidéo et explicabilité
 
-Clarification nécessaire : variantes exactes attendues dans le canevas versus notebook. Ne pas assimiler ConvNeXt V1 à V2, ni EfficientNet B0 à EfficientNetV2-S.
+Les trois vidéos totalisent 1 483 images, toutes traitées et vérifiées à l’écriture. Le FPS global atteint 34,56, 23,84 et 18,64 sur Apple MPS ; seule la première tient sa cadence source. La première est toujours prédite fumée malgré des flammes visibles ; la troisième comporte de nombreux faux positifs de fumée aux instants examinés. [Analyse des vidéos finales](VIDEO_FINAL.md).
 
-| Run / architecture exacte | Manifeste | Train loss / acc | Val loss / acc | Test loss / acc | Rappel feu / fumée | Taille MB | Temps / matériel |
-|---|---|---|---|---|---|---|---|
-| Voir les runs terminés dans RESULTATS.md et runs/comparison.csv | Même manifeste small | Voir logs | Voir résultats | ConvNeXt évalué | Voir résultats | Voir résultats | CPU local |
+Douze Grad-CAM montrent deux succès et deux erreurs par classe réelle. Les contributions concernent tantôt les phénomènes attendus, tantôt le contexte, avec des erreurs malgré de fortes probabilités. [Analyse des cartes du modèle final](XAI_FINAL.md). Les cartes ne constituent pas une segmentation et ne démontrent pas de causalité.
 
-Décrire le fonctionnement du meilleur modèle et le transfert d'apprentissage. Joindre courbes et matrices de confusion. Distinguer résultats mesurés et hypothèses explicatives.
+## Option VLM
 
-## 5. Challenge en ligne
+Qwen3-VL-4B-Instruct a décrit trois extraits sur Tesla T4 sans réentraînement, en FP16, avec six à huit images horodatées et un prompt fixe. Les générations durent 51,57, 22,71 et 16,20 secondes, hors chargement et prétraitement. Les phénomènes visibles sont globalement décrits, mais des détails non confirmés et des contradictions temporelles apparaissent. [Protocole et analyse VLM](VLM.md).
 
-CSV : `runs/convnext_tiny-small-01/submission.csv` après génération. Score : **non soumis**. Classement/date : **à compléter**. Expliquer les différences éventuelles avec le test local sans réutiliser ce dernier pour régler le modèle.
+Les interprétations visuelles sont assistées par IA et doivent être relues par l’étudiant. Aucune annotation humaine exhaustive ni accuracy vidéo ou VLM n’est revendiquée.
 
-## 6. Vidéo
+## Challenge et livrables
 
-Source et indépendance des données : **à compléter**. Lien vidéo annotée : **à compléter**.
+Le CSV `results/experiments-20261115/final/submission.csv` contient 400 identifiants uniques : 143 fire, 143 no_fire, 114 start_fire. **Non soumis**, conformément au choix explicite de l’étudiant ; aucun score ou classement n’est inventé.
 
-| Vidéo | Modèle | FPS source | FPS traitement global | Matériel | Feux/fumées manqués et faux positifs |
-|---|---|---:|---:|---|---|
-| À exécuter | — | — | — | — | À observer |
+Le [manuel](../MANUEL.md) décrit installation, rechargement, image, vidéo, XAI et reproduction. Les poids et vidéos sont conservés hors Git ; le dépôt contient les configurations, manifestes, métriques, figures et leur provenance. Les originaux du cours restent inchangés dans `references/`. Le dépôt Moodle et la relecture finale restent à effectuer par l’étudiant.
 
-Examiner la stabilité temporelle et la capacité mesurée à tenir la cadence source. Ne pas déduire l'accuracy vidéo des scores de confiance ; annoter manuellement un échantillon pour toute mesure quantitative.
-
-## 7. Explicabilité
-
-Insérer des exemples corrects et incorrects de chaque classe disponibles. Pour chacun : vérité terrain, prédiction, score, carte et interprétation. La classe prédite est expliquée. Discuter feu/fumée, contexte, indices parasites, cartes nulles et limites de Grad-CAM.
-
-## 8. Option VLM
-
-Modèle, révision et matériel : **à compléter depuis les sorties**. Prompt fixe et paramètres : joindre `description.json`. Décrire les extraits, l'échantillonnage et les informations perdues par redimensionnement.
-
-| Extrait | Contenu observé | Description générée | Omissions | Hallucinations | Temps génération |
-|---|---|---|---|---|---|
-| À exécuter | À visionner | — | À évaluer | À évaluer | — |
-
-Comparer les cas sans feu, fumée, flammes et scènes ambiguës. Évaluer manuellement, séparément de la classification.
-
-## 9. Conclusion et reproductibilité
-
-Résultats principaux : **à compléter**. Limites : qualité des labels, indépendance des sources, représentativité des scènes, petits objets, coût de calcul et latence. Travaux futurs à justifier par les observations.
-
-Annexes à joindre : code, notebook, configurations, manifeste, environnement, modèle, figures, manuel et liens de données/vidéos. Vérifier leur accessibilité depuis une nouvelle session.
+Les expériences du prototype sur la petite base et ConvNeXt V1 sont conservées dans [RESULTATS.md](RESULTATS.md), [VIDEO.md](VIDEO.md) et [ANALYSE_XAI.md](ANALYSE_XAI.md), séparément de l’étude finale.

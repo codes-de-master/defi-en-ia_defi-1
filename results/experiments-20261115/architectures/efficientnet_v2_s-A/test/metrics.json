@@ -1,0 +1,56 @@
+{
+  "loss": 77.13105769705983,
+  "accuracy": 0.6769911504424779,
+  "n": 226,
+  "classes": [
+    "fire",
+    "no_fire",
+    "start_fire"
+  ],
+  "confusion_matrix": [
+    [
+      8,
+      2,
+      8
+    ],
+    [
+      13,
+      75,
+      38
+    ],
+    [
+      2,
+      10,
+      70
+    ]
+  ],
+  "per_class": {
+    "fire": {
+      "precision": 0.34782608695652173,
+      "recall": 0.4444444444444444,
+      "f1": 0.3902439024390244,
+      "support": 18
+    },
+    "no_fire": {
+      "precision": 0.8620689655172413,
+      "recall": 0.5952380952380952,
+      "f1": 0.7042253521126761,
+      "support": 126
+    },
+    "start_fire": {
+      "precision": 0.603448275862069,
+      "recall": 0.8536585365853658,
+      "f1": 0.7070707070707071,
+      "support": 82
+    }
+  },
+  "forward_ms_per_image": 4.25788049115321,
+  "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+  "batch_size": 16,
+  "device": "cuda:0",
+  "macro_f1": 0.6005133205408025,
+  "balanced_accuracy": 0.6311136920893018,
+  "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+  "model": "efficientnet_v2_s",
+  "split": "test"
+}

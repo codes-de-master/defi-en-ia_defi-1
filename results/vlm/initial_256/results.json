@@ -1,0 +1,141 @@
+[
+  {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "source": "204361-924209264_medium_extrait.mp4",
+    "source_sha256": "f716e5b5899a879032ee4147f48a1fdeba0f0303de749a6f009c7dcc3316fc39",
+    "clip": {
+      "start_s": 0,
+      "duration_s": 7.974641307974641,
+      "frames": 239,
+      "size": [
+        640,
+        360
+      ]
+    },
+    "prompt": "Décris en français uniquement ce qui est visible dans cet extrait forestier. Indique séparément : flammes visibles, fumée visible, contexte de la scène, évolution temporelle. Pour chaque point incertain, dis explicitement que tu ne peux pas conclure. N'invente ni cause, ni lieu, ni événement hors champ.",
+    "description": "Flammes visibles : Oui, des flammes orange vives sont visibles, en particulier à gauche de l'image, où elles s'étendent sur une zone de terrain sec et végétal. Elles semblent s'étendre en direction de la droite, enflammant des buissons et des zones herbeuses.\n\nFumée visible : Oui, une grande quantité de fumée grise et dense s'élève du feu, s'étendant vers le haut et vers la droite. La fumée semble s'élever en colonnes et se disperser lentement dans l'air, créant un contraste avec le ciel bleu.\n\nContexte de la scène : La scène se déroule dans un paysage rural ou semi-rural, avec des zones de végétation dense en arrière-plan, notamment une forêt de conifères. À l'avant-plan, on observe des parcelles de terre cultivée ou dégagée, ainsi que des buissons et des arbustes. En arrière-plan, des éoliennes sont visibles sur une colline, ce qui suggère une zone à la fois naturelle et",
+    "load_seconds": 107.15175592300011,
+    "generation_seconds": 59.44126332100018,
+    "sampling": {
+      "frame_indices": [
+        0,
+        48,
+        95,
+        143,
+        190,
+        238
+      ],
+      "source_fps": 29.97,
+      "timestamps_s": [
+        0.0,
+        1.6016016016016017,
+        3.1698365031698366,
+        4.7714381047714385,
+        6.339673006339673,
+        7.941274607941275
+      ],
+      "n_frames": 6
+    },
+    "max_frames": 16,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "dtype": "torch.bfloat16",
+    "gpu": "Tesla T4",
+    "review_status": "à évaluer manuellement"
+  },
+  {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "source": "223848_medium_extrait.mp4",
+    "source_sha256": "47f94feec19f73296c48485abd5ebd5124e248dd171dd1b8a87036c9f7414ea0",
+    "clip": {
+      "start_s": 0,
+      "duration_s": 8.0,
+      "frames": 200,
+      "size": [
+        640,
+        360
+      ]
+    },
+    "prompt": "Décris en français uniquement ce qui est visible dans cet extrait forestier. Indique séparément : flammes visibles, fumée visible, contexte de la scène, évolution temporelle. Pour chaque point incertain, dis explicitement que tu ne peux pas conclure. N'invente ni cause, ni lieu, ni événement hors champ.",
+    "description": "Flammes visibles : Non visibles.  \nFumée visible : Oui, une grande quantité de fumée est visible, s'élevant du sol et s'étendant vers le ciel, avec des teintes de brun et de gris, et semblant se déplacer lentement.  \nContexte de la scène : Une vaste étendue de terrain ouverte, probablement une plaine ou un paysage rural, avec des montagnes à l'horizon. Des bâtiments ou structures humaines sont visibles en bas de l'image, suggérant la présence d'un village ou d'une petite ville. Le ciel est partiellement couvert de nuages, avec le soleil brillant à travers, créant des rayons lumineux.  \nÉvolution temporelle : La fumée semble s'étendre et se déplacer lentement vers le haut et vers la droite, tandis que le soleil reste stationnaire, éclairant la scène avec des rayons lumineux qui traversent les nuages. Il n'y a pas d'indication claire d'une évolution rapide ou d'un changement significatif dans la scène.",
+    "load_seconds": 37.305509395999934,
+    "generation_seconds": 62.38837326099997,
+    "sampling": {
+      "frame_indices": [
+        0,
+        28,
+        57,
+        85,
+        114,
+        142,
+        171,
+        199
+      ],
+      "source_fps": 25.0,
+      "timestamps_s": [
+        0.0,
+        1.12,
+        2.28,
+        3.4,
+        4.56,
+        5.68,
+        6.84,
+        7.96
+      ],
+      "n_frames": 8
+    },
+    "max_frames": 16,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "dtype": "torch.bfloat16",
+    "gpu": "Tesla T4",
+    "review_status": "à évaluer manuellement"
+  },
+  {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "source": "8934-215871562_medium_extrait.mp4",
+    "source_sha256": "a642be5f3a986d08f893d87a9ee09144e5aac49899593b21ee571c48d15faae7",
+    "clip": {
+      "start_s": 0,
+      "duration_s": 7.974641307974641,
+      "frames": 239,
+      "size": [
+        640,
+        360
+      ]
+    },
+    "prompt": "Décris en français uniquement ce qui est visible dans cet extrait forestier. Indique séparément : flammes visibles, fumée visible, contexte de la scène, évolution temporelle. Pour chaque point incertain, dis explicitement que tu ne peux pas conclure. N'invente ni cause, ni lieu, ni événement hors champ.",
+    "description": "Flammes visibles : non visibles.\nFumée visible : non visible.\nContexte de la scène : Une forêt ou un terrain forestier en ruines, avec des arbres brûlés ou détruits, des troncs sans feuilles, et des zones de terre exposée. Un petit bâtiment ou structure est visible en arrière-plan, sur une colline. Le ciel est bleu avec quelques nuages, suggérant une journée ensoleillée. La végétation présente est principalement des buissons et des herbes, avec des zones de terre nue.\nÉvolution temporelle : Aucune évolution visible dans les 7 secondes. La scène reste statique, sans changement d'activité, de lumière ou de mouvement.",
+    "load_seconds": 37.14792459799992,
+    "generation_seconds": 47.098775109999906,
+    "sampling": {
+      "frame_indices": [
+        0,
+        48,
+        95,
+        143,
+        190,
+        238
+      ],
+      "source_fps": 29.97,
+      "timestamps_s": [
+        0.0,
+        1.6016016016016017,
+        3.1698365031698366,
+        4.7714381047714385,
+        6.339673006339673,
+        7.941274607941275
+      ],
+      "n_frames": 6
+    },
+    "max_frames": 16,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "dtype": "torch.bfloat16",
+    "gpu": "Tesla T4",
+    "review_status": "à évaluer manuellement"
+  }
+]

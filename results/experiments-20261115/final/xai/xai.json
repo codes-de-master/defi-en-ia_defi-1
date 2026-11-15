@@ -1,0 +1,165 @@
+{
+  "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+  "split": "test",
+  "coverage": [
+    {
+      "label": "fire",
+      "correct": false,
+      "available": 6,
+      "selected": 2
+    },
+    {
+      "label": "fire",
+      "correct": true,
+      "available": 12,
+      "selected": 2
+    },
+    {
+      "label": "no_fire",
+      "correct": false,
+      "available": 21,
+      "selected": 2
+    },
+    {
+      "label": "no_fire",
+      "correct": true,
+      "available": 105,
+      "selected": 2
+    },
+    {
+      "label": "start_fire",
+      "correct": false,
+      "available": 27,
+      "selected": 2
+    },
+    {
+      "label": "start_fire",
+      "correct": true,
+      "available": 55,
+      "selected": 2
+    }
+  ],
+  "examples": [
+    {
+      "path": "fire/F_1000.jpg",
+      "sha256": "4180e315b32294b3a4e88f1f90f40ceccb37e54830aaef61fcfe14e596ec76d0",
+      "true": "fire",
+      "predicted": "no_fire",
+      "probability": 0.9880776405334473,
+      "correct": false,
+      "figure": "000_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "fire/F_985.jpg",
+      "sha256": "cff68f9bf40252335f53929a9703e6c718948e5a59df09b1f20d58b8217e8e78",
+      "true": "fire",
+      "predicted": "start_fire",
+      "probability": 0.5139574408531189,
+      "correct": false,
+      "figure": "001_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "fire/F_978.jpg",
+      "sha256": "127dfe15b6befef494c0443feae02a52da8782e6168f9c1665d1ebe11d41d0ca",
+      "true": "fire",
+      "predicted": "fire",
+      "probability": 0.9273409247398376,
+      "correct": true,
+      "figure": "002_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "fire/F_990.jpg",
+      "sha256": "345bd1155f4c415c1fb63171192293f4edc810c6722f324d42b3f7e5587cd0f1",
+      "true": "fire",
+      "predicted": "fire",
+      "probability": 0.5188555717468262,
+      "correct": true,
+      "figure": "003_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "no_fire/khon_kaen_photo_36.jpg",
+      "sha256": "524f5fba2622b9f54fb3cddeb26789096819244396c4b6cd3a3402832f41db00",
+      "true": "no_fire",
+      "predicted": "fire",
+      "probability": 0.4724506139755249,
+      "correct": false,
+      "figure": "004_no_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "no_fire/JB224_03_Colourful_christmas_table_setting_in_red_and_gold_with_roses_and_candlelight_and_christmas_tree.jpg",
+      "sha256": "48125eef62b932f3ff4fedcb67fca41701b2fb5bff277834bc74d58304393e79",
+      "true": "no_fire",
+      "predicted": "fire",
+      "probability": 0.7435380220413208,
+      "correct": false,
+      "figure": "005_no_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "no_fire/LandWater13.jpg",
+      "sha256": "f9cbee2530cf4727a09ac22a685e55198c41dce07dff7ad9ac391ca5a3fcda53",
+      "true": "no_fire",
+      "predicted": "no_fire",
+      "probability": 0.9974278807640076,
+      "correct": true,
+      "figure": "006_no_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "no_fire/images - 2022-05-04T111810.422.jpeg",
+      "sha256": "983600308b000402be99edd0c8f9fa5941c3697eb78f954d4abf7fc0f1c985d1",
+      "true": "no_fire",
+      "predicted": "no_fire",
+      "probability": 0.6270802617073059,
+      "correct": true,
+      "figure": "007_no_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "start_fire/images - 2022-05-04T114540.146.jpeg",
+      "sha256": "da29269c4c3b4575a43245280e8f7907cef0310fd385223a36f5b89cb3c5d69c",
+      "true": "start_fire",
+      "predicted": "no_fire",
+      "probability": 0.9175028204917908,
+      "correct": false,
+      "figure": "008_start_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "start_fire/images - 2022-05-04T114540.157.jpeg",
+      "sha256": "465056c1fd663c6975a53aa6365d32f5ec6ec05df04c5fa5efd7099dd807d6e3",
+      "true": "start_fire",
+      "predicted": "no_fire",
+      "probability": 0.791323184967041,
+      "correct": false,
+      "figure": "009_start_fire_error.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "start_fire/Trompe (16).png",
+      "sha256": "223826f92ed0e8863b997f8f99a3400b7fdbd805256b94a65f80a558289c0ff3",
+      "true": "start_fire",
+      "predicted": "start_fire",
+      "probability": 0.9469208717346191,
+      "correct": true,
+      "figure": "010_start_fire_correct.png",
+      "empty_heatmap": false
+    },
+    {
+      "path": "start_fire/images - 2022-05-04T114540.103.jpeg",
+      "sha256": "461a85e0267901b44dcad8678c24710de738fdb8b826bbc23e4ee1d9924008a1",
+      "true": "start_fire",
+      "predicted": "start_fire",
+      "probability": 0.9818133115768433,
+      "correct": true,
+      "figure": "011_start_fire_correct.png",
+      "empty_heatmap": false
+    }
+  ],
+  "note": "Classe prédite expliquée ; cartes qualitatives, pas des boîtes ni des segmentations. Les groupes sans exemple ne sont pas inventés."
+}

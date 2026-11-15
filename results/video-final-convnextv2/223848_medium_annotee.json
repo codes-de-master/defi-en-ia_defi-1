@@ -1,0 +1,13 @@
+{
+  "source": "data/videos/223848_medium.mp4",
+  "source_sha256": "8557fe3bd3b1f3d89b05eeba8cd458e120013500462477fe7e24ac5089261881",
+  "frames": 387,
+  "input_fps": 25.0,
+  "processing_fps": 23.837915172739205,
+  "forward_fps": 49.39693198427725,
+  "wall_seconds": 16.234641209000074,
+  "real_time_on_this_hardware": false,
+  "prediction_changes": 25,
+  "device": "mps:0",
+  "note": "Vidéo annotée sans audio ; aucun saut d'image. FPS global inclut décodage, prétraitement, annotation et écriture."
+}

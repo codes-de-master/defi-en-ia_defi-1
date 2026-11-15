@@ -1,0 +1,8 @@
+{
+  "archive": "defi1-vlm-resultats-20261115-corriges.zip",
+  "sha256": "bac1900e24ad5dde772bbec44bcf6db9aaa1d5a5a892388bf127979acba987b2",
+  "complete_descriptions": 3,
+  "source_hashes_verified_when_available": true,
+  "raw_archive_kept_in": "runs/",
+  "note": "Les sorties initiales et finales sont distinctes. Les deux passes diffèrent aussi par la précision BF16 émulée / FP16 native."
+}

@@ -1,0 +1,56 @@
+{
+  "loss": 0.6542431863799559,
+  "accuracy": 0.7699115044247787,
+  "n": 226,
+  "classes": [
+    "fire",
+    "no_fire",
+    "start_fire"
+  ],
+  "confusion_matrix": [
+    [
+      13,
+      2,
+      3
+    ],
+    [
+      5,
+      120,
+      1
+    ],
+    [
+      18,
+      23,
+      41
+    ]
+  ],
+  "per_class": {
+    "fire": {
+      "precision": 0.3611111111111111,
+      "recall": 0.7222222222222222,
+      "f1": 0.4814814814814815,
+      "support": 18
+    },
+    "no_fire": {
+      "precision": 0.8275862068965517,
+      "recall": 0.9523809523809523,
+      "f1": 0.8856088560885608,
+      "support": 126
+    },
+    "start_fire": {
+      "precision": 0.9111111111111111,
+      "recall": 0.5,
+      "f1": 0.6456692913385828,
+      "support": 82
+    }
+  },
+  "forward_ms_per_image": 6.148242469017347,
+  "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+  "batch_size": 16,
+  "device": "cuda:0",
+  "macro_f1": 0.6709198763028751,
+  "balanced_accuracy": 0.7248677248677248,
+  "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+  "model": "vgg16",
+  "split": "test"
+}

@@ -20,7 +20,7 @@ from torchvision import models, transforms
 
 from .data import CLASSES, load_manifest, row_path, save_json
 
-ARCHITECTURES = ["resnet18", "vgg16", "efficientnet_b0", "efficientnet_v2_s", "convnext_tiny", "vit_b_16"]
+ARCHITECTURES = ["resnet18", "vgg16", "efficientnet_b0", "efficientnet_v2_s", "convnext_tiny", "convnextv2_tiny", "vit_b_16"]
 PREPROCESS = {"img_size": 224, "mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225]}
 DEFAULTS = dict(model="resnet18", pretrained=True, freeze_backbone=True, img_size=224,
                 batch_size=16, epochs=10, lr=0.001, optimizer="Adam", weight_decay=0.0001,
@@ -38,6 +38,16 @@ def config_from(path=None):
 def build_model(name, pretrained=False, freeze=False, dropout=0.0):
     if name not in ARCHITECTURES or not 0 <= dropout < 1:
         raise ValueError("Architecture ou dropout invalide.")
+    if name == "convnextv2_tiny":
+        import timm
+        model = timm.create_model("convnextv2_tiny.fcmae_ft_in1k", pretrained=pretrained,
+                                  num_classes=len(CLASSES), drop_rate=dropout)
+        if freeze:
+            for parameter in model.parameters():
+                parameter.requires_grad_(False)
+            for parameter in model.get_classifier().parameters():
+                parameter.requires_grad_(True)
+        return model
     weights = models.get_model_weights(name).DEFAULT if pretrained else None
     model = models.get_model(name, weights=weights)
     if freeze:
@@ -104,6 +114,8 @@ class FireClassifier(pl.LightningModule):
             self.model.eval()
             if self.config["model"] == "resnet18":
                 self.model.fc.train()
+            elif self.config["model"] == "convnextv2_tiny":
+                self.model.head.train()
             elif self.config["model"] == "vit_b_16":
                 self.model.heads.head.train()
             else:
@@ -147,7 +159,7 @@ def sync(device):
 
 def choose_device(name="auto"):
     if name == "auto":
-        name = "cuda" if torch.cuda.is_available() else "cpu"
+        name = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
     return torch.device(name)
 
 
@@ -195,6 +207,8 @@ def evaluate_model(model, dataset, config, device, output):
               "per_class": metrics_from_confusion(confusion), "forward_ms_per_image": 1000 * elapsed / len(dataset),
               "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
               "batch_size": config["batch_size"], "device": str(device)}
+    result["macro_f1"] = float(np.mean([v["f1"] for v in result["per_class"].values()]))
+    result["balanced_accuracy"] = float(np.mean([v["recall"] for v in result["per_class"].values()]))
     save_json(output / "metrics.json", result)
     with (output / "predictions.csv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=list(records[0]))
@@ -290,7 +304,8 @@ def train(config, run, manifest_path, train_root=None, test_root=None):
         epoch_rows = [r for r in csv.DictReader(f) if r.get("epoch") and int(float(r["epoch"])) == best["epoch"]]
     best_epoch_metrics = {key: float(r[key]) for r in epoch_rows for key in ["train_loss", "train_acc", "val_loss", "val_acc"] if r.get(key)}
     save_json(run / "summary.json", {"model": config["model"], "manifest_id": manifest["id"],
-              "validation": metrics, "training_seconds": training_seconds,
+              "validation": metrics, "validation_id": manifest.get("validation_id", manifest["id"]),
+              "training_seconds": training_seconds,
               "model_mb": (run / "model.pth").stat().st_size / 1024 ** 2,
               "best_epoch": best["epoch"], "best_checkpoint": str(checkpoint.best_model_path),
               "best_epoch_metrics": best_epoch_metrics,
@@ -361,6 +376,8 @@ def compare(folder, output):
     for path in sorted(Path(folder).rglob("summary.json")):
         s = json.loads(path.read_text())
         row = {"run": str(path.parent), "model": s["model"], "manifest_id": s["manifest_id"],
+               "validation_id": s.get("validation_id", s["manifest_id"]),
+               "val_macro_f1": s["validation"].get("macro_f1", sum(m["f1"] for m in s["validation"]["per_class"].values()) / len(CLASSES)),
                "val_loss": s["validation"]["loss"], "val_accuracy": s["validation"]["accuracy"],
                "training_seconds": s["training_seconds"], "model_mb": s["model_mb"],
                "forward_ms_per_image": s["validation"]["forward_ms_per_image"]}
@@ -375,7 +392,7 @@ def compare(folder, output):
         rows.append(row)
     if not rows:
         raise ValueError("Aucun entraînement terminé.")
-    rows.sort(key=lambda r: (r["manifest_id"], r["val_loss"]))
+    rows.sort(key=lambda r: (r["validation_id"], -r["val_macro_f1"], r["val_loss"]))
     Path(output).parent.mkdir(parents=True, exist_ok=True)
     with open(output, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]))
