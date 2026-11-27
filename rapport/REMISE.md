@@ -1,9 +1,10 @@
 # Informations de remise du Défi 1
 
-Informations communiquées par l'étudiant le 15 novembre 2026.
+Informations communiquées par l’étudiant le 15 novembre 2026, actualisées lors de la consultation Moodle du 27 novembre 2026.
 
-- Travail individuel, sans groupe.
-- Date limite du rapport : **28 novembre 2026** ; heure limite non précisée.
+- Auteurs : **Théau Pauwels et Alexis Michel** ; travail en binôme.
+- Le devoir Moodle est configuré pour une remise en groupe.
+- Échéance affichée sur Moodle : **dimanche 29 novembre 2026 à 00 h 05** (date précédemment communiquée : 28 novembre).
 - Dépôt du rapport : **Moodle**.
 - Challenge : [Hands on AI UMONS 2026–2027](https://www.kaggle.com/competitions/hands-on-ai-umons-2026-2027).
 - Consignes et supports : dossier du Défi 1 fourni par l'étudiant ; originaux de référence conservés dans `references/`.

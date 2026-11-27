@@ -64,6 +64,6 @@ Pour Qwen : installer `python -m pip install -e '.[vlm]'`, disposer d'un GPU com
 
 ## Remise et vérifications
 
-Rapport individuel pour le 28 novembre 2026 sur Moodle. Joindre le rapport, le code, ce manuel, les poids et les données ou leurs accès, ainsi que les vidéos annotées. Les modèles et vidéos sont exclus de Git en raison de leur taille ; le dépôt conserve leurs résultats légers et leur provenance. Les données sont téléchargeables avec les URL publiques du cours enregistrées dans `firelab/data.py`.
+Rapport de Théau Pauwels et Alexis Michel pour le 28 novembre 2026 sur Moodle. Joindre le rapport, le code, ce manuel, les poids et les données ou leurs accès, ainsi que les vidéos annotées. Les modèles et vidéos sont exclus de Git en raison de leur taille ; le dépôt conserve leurs résultats légers et leur provenance. Les données sont téléchargeables avec les URL publiques du cours enregistrées dans `firelab/data.py`.
 
 Tests : `python -m unittest discover -s tests -v`. Les versions de l'exécution Colab sont dans `results/experiments-20261115/pip-freeze.txt` ; la provenance locale et les vérifications sont dans `rapport/validation.json`.

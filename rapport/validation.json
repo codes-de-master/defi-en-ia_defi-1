@@ -83,11 +83,15 @@
   },
   "report": {
     "file": "Rapport_Defi1_Theau_Pauwels.docx",
-    "pages": 10,
-    "render_visual_review": "passed",
+    "pages": 9,
+    "render_visual_review": "passed after author update on 2026-11-27",
     "template_parts_preserved": true,
     "student_review": "pending",
-    "sha256": "e4f244c0e5044baac5c384ef96adb3c6a64355b5b29aeb25dfe1abb51a42c4cd"
+    "sha256": "1c497bf45e10cd01eb2017e22d1067a3534a9902d7b2ae615229b8367ee71169",
+    "authors": [
+      "Théau Pauwels",
+      "Alexis Michel"
+    ]
   },
   "independent_efficientnet_check": {
     "validation_predictions_identical": 300,

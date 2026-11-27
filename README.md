@@ -14,7 +14,7 @@ Les métriques, figures, découpages et le CSV de cette première exécution son
 
 Le notebook couvre téléchargement, audit, découpage, premier entraînement, comparaison, test, soumission, XAI, vidéo et VLM. Les sections d'expériences et VLM sont à lancer séparément pour maîtriser le temps de calcul.
 
-La procédure de connexion du navigateur à une session Colab est décrite dans [`rapport/COLAB.md`](rapport/COLAB.md). Le rapport est individuel et doit être déposé sur Moodle pour le **28 novembre 2026** ; voir [`rapport/REMISE.md`](rapport/REMISE.md).
+La procédure de connexion du navigateur à une session Colab est décrite dans [`rapport/COLAB.md`](rapport/COLAB.md). Le rapport est rédigé par Théau Pauwels et Alexis Michel et doit être déposé sur Moodle pour le **28 novembre 2026** ; voir [`rapport/REMISE.md`](rapport/REMISE.md).
 
 ## Démarrage local
 

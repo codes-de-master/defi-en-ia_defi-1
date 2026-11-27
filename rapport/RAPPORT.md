@@ -1,6 +1,6 @@
 # Défi 1 — Classification de feux, vidéo, explicabilité et VLM
 
-**Théau Pauwels — travail individuel — remise le 28 novembre 2026 sur Moodle.**
+**Théau Pauwels et Alexis Michel — travail en binôme — remise le 28 novembre 2026 sur Moodle.**
 
 Le rapport Word rempli suivant le canevas est `Rapport_Defi1_Theau_Pauwels.docx`. Les analyses détaillées et les résultats numériques sont conservés avec le code pour permettre leur vérification.
 

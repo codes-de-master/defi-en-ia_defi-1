@@ -48,7 +48,7 @@ def main():
     zip_files(OUT/'donnees-et-videos-sources.zip',data)
     (OUT/'LIRE_AVANT_REMISE.md').write_text('''# Dossier de remise du Défi 1
 
-Théau Pauwels, travail individuel. Rapport à relire et déposer sur Moodle avant le 28 novembre 2026 (heure non précisée).
+Théau Pauwels et Alexis Michel, travail en binôme. Rapport à relire et déposer sur Moodle avant le 28 novembre 2026 (heure non précisée).
 
 - Rapport Word : canevas rempli, résultats et annexes.
 - code-et-resultats.zip : dépôt source, configurations, manifestes, métriques, figures et analyses.

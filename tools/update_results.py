@@ -96,7 +96,7 @@ def main():
               "- CSV Kaggle conservé prêt à envoyer, sans soumission à la demande de l’étudiant.",
               "- Finalisation de l'analyse des erreurs vidéo et annotation humaine pour toute métrique quantitative.",
               "- Relecture par l'étudiant de l'analyse qualitative des descriptions VLM ; extension éventuelle des exemples.",
-              "- Finalisation du rapport individuel et des liens de remise, à déposer sur Moodle pour le 28 novembre 2026.", ""]
+              "- Finalisation du rapport de Théau Pauwels et Alexis Michel et des liens de remise, à déposer sur Moodle pour le 28 novembre 2026.", ""]
     report.parent.mkdir(exist_ok=True)
     report.write_text("\n".join(lines), encoding="utf-8")
     print(report)

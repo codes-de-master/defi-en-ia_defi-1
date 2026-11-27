@@ -80,7 +80,7 @@ def main():
         parts={n:z.read(n) for n in z.namelist()}
     tree=E.fromstring(parts['word/document.xml']);body=tree.find('w:body',NS)
     text_nodes(body[2],'Étudiant 1 : Théau Pauwels')
-    text_nodes(body[3],'Étudiant 2 : travail individuel')
+    text_nodes(body[3],'Étudiant 2 : Alexis Michel')
     controls=body.findall('w:sdt',NS)
     answers=[
       'Ce travail classe les images en fire, no_fire et start_fire, applique le réseau à trois vidéos et explique ses décisions par Grad-CAM. L’option Qwen3-VL-4B-Instruct décrit des extraits sans réentraînement. La localisation par boîtes n’est pas retenue. ConvNeXt V2 Tiny sur A est sélectionné sur validation : macro-F1 95,36 %. Son accuracy sur le test fourni atteint 76,11 %, avec des erreurs de feu et de fumée qui limitent son usage. Les annexes détaillent le protocole, les mesures et les limites.',
@@ -146,7 +146,7 @@ def main():
                     for r in p.runs:r.font.name='Calibri';r.font.size=Pt(10);r.bold=i==0
         head=OxmlElement('w:tblHeader');t.rows[0]._tr.get_or_add_trPr().append(head)
     heading('Annexes techniques et résultats')
-    para('Défi 1 — Théau Pauwels — travail individuel — remise du rapport le 28 novembre 2026 sur Moodle. Les tableaux de synthèse précédents concernent cinq systèmes entraînés sur A. Les tailles sont en MiB (octets divisés par 1 048 576), les temps d’entraînement sont mesurés sur Tesla T4. Le prototype antérieur sur la petite base est conservé séparément.')
+    para('Défi 1 — Théau Pauwels et Alexis Michel — travail en binôme — remise du rapport le 28 novembre 2026 sur Moodle. Les tableaux de synthèse précédents concernent cinq systèmes entraînés sur A. Les tailles sont en MiB (octets divisés par 1 048 576), les temps d’entraînement sont mesurés sur Tesla T4. Le prototype antérieur sur la petite base est conservé séparément.')
     heading('Données et protocole expérimental')
     para('Les ensembles ont chacun 1 500 images. A, B et C sont équilibrés ; D contient 92 % de no_fire. B et C partagent 1 000 SHA identiques, et des recouvrements existent entre toutes les paires. Le test a 226 images : 18 fire, 126 no_fire et 82 start_fire. Aucun SHA identique n’y a été retrouvé avec A–D ; les groupes visuels proches sont néanmoins exclus de l’entraînement.')
     grid(['Base','Train fire','Train no_fire','Train start_fire','Macro-F1 val'],[(b,*[read(STUDY/'protocol.json')['bases'][b]['train_counts'][c] for c in ['fire','no_fire','start_fire']],f"{-sum(-m['f1'] for m in read(STUDY/'bases'/f'resnet18-{b}'/'validation/metrics.json')['per_class'].values())/3:.2%}") for b in 'ABCD'],[.6,1.2,1.5,1.7,1.5])
