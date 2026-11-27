@@ -59,3 +59,7 @@ Les comparaisons utilisent une graine unique et une recherche limitée. Le fine-
 Les prétraitements communs utilisent 224 × 224 pixels avec normalisation ImageNet. La recette officielle EfficientNetV2-S recommande une évaluation à 384 × 384 ; le choix commun de 224 × 224 facilite la comparaison de calcul mais peut sous-estimer cette variante. Les recettes de préentraînement diffèrent entre architectures.
 
 La qualité réelle des annotations et l’indépendance des vidéos sources restent des limites. Le dHash est une heuristique de regroupement et peut laisser des images proches dans des groupes distincts.
+
+## Résultat Kaggle du modèle final
+
+Soumission Kaggle validée le 27 novembre 2026 sous C-Pixel : score public 0,810 (81 %), rang 24 sur 24 équipes lors de la consultation. Ce classement est provisoire ; le leaderboard public utilise environ 50 % du test du challenge. La sélection du modèle reste fondée sur la validation commune. Les autres architectures n’ont pas été soumises.

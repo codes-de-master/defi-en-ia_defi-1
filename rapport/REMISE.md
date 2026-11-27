@@ -11,3 +11,7 @@ Informations communiquées par l’étudiant le 15 novembre 2026, actualisées l
 - Vidéos : `204361-924209264_medium.mp4` (16,5 s, 1280×720), `8934-215871562_medium.mp4` (20,1 s, 2560×1440), `223848_medium.mp4` (15,5 s, 2560×1440).
 
 Les copies de travail des vidéos sont dans `data/videos/`, ignoré par Git. Les sorties de classification sont écrites dans `runs/video/`. L'analyse quantitative des erreurs nécessite une annotation humaine ; les scores de confiance seuls ne donnent pas une accuracy vidéo.
+
+## Résultat Kaggle du modèle final
+
+Soumission Kaggle validée le 27 novembre 2026 sous C-Pixel : score public 0,810 (81 %), rang 24 sur 24 équipes lors de la consultation. Ce classement est provisoire ; le leaderboard public utilise environ 50 % du test du challenge. La sélection du modèle reste fondée sur la validation commune. Les autres architectures n’ont pas été soumises.

@@ -20,7 +20,7 @@
     "Unknown original video groups; dHash does not prove source independence",
     "Test previously consulted for the small-dataset prototype",
     "Human review of assisted image/video/VLM interpretations pending",
-    "Kaggle deliberately not submitted; Moodle deposit remains with student"
+    "Moodle deposit blocked until teacher assigns a submission group"
   ],
   "videos": {
     "count": 3,
@@ -67,8 +67,12 @@
     "rows": 400,
     "unique_ids": 400,
     "sha256": "dc55f3cba31ff94dd8223c619f95b678161f76743ca52669aa5bbd402486397f",
-    "uploaded": false,
-    "reason": "User explicitly requested keeping the CSV ready without submitting."
+    "uploaded": true,
+    "status": "Complete",
+    "public_score": 0.81,
+    "public_rank": 24,
+    "ranked_teams": 24,
+    "submitted_at": "2026-11-27T23:24:27+01:00"
   },
   "final_video": {
     "count": 3,
@@ -84,10 +88,10 @@
   "report": {
     "file": "Rapport_Defi1_Theau_Pauwels.docx",
     "pages": 9,
-    "render_visual_review": "passed after author update on 2026-11-27",
+    "render_visual_review": "passed; all 9 pages inspected after Kaggle update on 2026-11-27",
     "template_parts_preserved": true,
     "student_review": "pending",
-    "sha256": "1c497bf45e10cd01eb2017e22d1067a3534a9902d7b2ae615229b8367ee71169",
+    "sha256": "08266512212fe92c9d67c0f4137fd9e82107f2244f1c357c3b7edb7a037dede3",
     "authors": [
       "Théau Pauwels",
       "Alexis Michel"

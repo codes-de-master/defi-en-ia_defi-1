@@ -48,7 +48,7 @@ def main():
     zip_files(OUT/'donnees-et-videos-sources.zip',data)
     (OUT/'LIRE_AVANT_REMISE.md').write_text('''# Dossier de remise du Défi 1
 
-Théau Pauwels et Alexis Michel, travail en binôme. Rapport à relire et déposer sur Moodle avant le 28 novembre 2026 (heure non précisée).
+Théau Pauwels et Alexis Michel, travail en binôme. Rapport à relire et déposer sur Moodle avant le 29 novembre 2026 à 00 h 05, selon Moodle.
 
 - Rapport Word : canevas rempli, résultats et annexes.
 - code-et-resultats.zip : dépôt source, configurations, manifestes, métriques, figures et analyses.
@@ -57,7 +57,7 @@ Théau Pauwels et Alexis Michel, travail en binôme. Rapport à relire et dépos
 - modeles-entraines.zip : onze artefacts ; les extraire sous `defi1-feux/runs/modeles-colab-20261115/`.
 - videos-annotees.zip : trois vidéos annotées et prédictions image par image.
 - donnees-et-videos-sources.zip : archives publiques A–D/test/Kaggle et vidéos sources. Extraire ce paquet sous `defi1-feux/data/` ; les ZIP de bases doivent ensuite être décompressés dans les sous-dossiers portant leur nom pour obtenir `data/raw/A/DB_A/`, etc. Le manuel propose aussi un téléchargement automatique des bases.
-- submission.csv : fichier Kaggle valide, NON SOUMIS à la demande de l’étudiant. Aucun score en ligne disponible.
+- submission.csv : Soumission Kaggle validée le 27 novembre 2026 sous C-Pixel : score public 0,810 (81 %), rang 24 sur 24 équipes lors de la consultation. Ce classement est provisoire ; le leaderboard public utilise environ 50 % du test du challenge.
 
 Les fichiers lourds restent locaux et sont aussi disponibles pour les modèles dans le dossier de travail Colab sur Drive. Ils ne sont pas dans le dépôt Git. Si Moodle limite la taille, utiliser le canal de partage prévu par le cours et vérifier l’accès de l’encadrement. Aucun partage public n’a été activé automatiquement.
 

@@ -47,7 +47,7 @@ La vidéo annotée conserve la résolution et la cadence source, sans audio. Son
 
 ## CSV Kaggle
 
-Le fichier prêt à envoyer est `results/experiments-20261115/final/submission.csv` : 400 lignes, colonnes `id,label`, identifiants uniques. SHA256 : `dc55f3cba31ff94dd8223c619f95b678161f76743ca52669aa5bbd402486397f`. Aucune soumission en ligne n'a été effectuée, conformément au choix de l'étudiant.
+Le fichier prêt à envoyer est `results/experiments-20261115/final/submission.csv` : 400 lignes, colonnes `id,label`, identifiants uniques. SHA256 : `dc55f3cba31ff94dd8223c619f95b678161f76743ca52669aa5bbd402486397f`. Soumission Kaggle validée le 27 novembre 2026 sous C-Pixel : score public 0,810 (81 %), rang 24 sur 24 équipes lors de la consultation. Ce classement est provisoire ; le leaderboard public utilise environ 50 % du test du challenge. La trace est conservée dans `results/experiments-20261115/final/kaggle-submission.json`.
 
 Pour le régénérer :
 

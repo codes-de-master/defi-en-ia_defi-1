@@ -93,7 +93,7 @@ def main():
         lines += ["## Étude complémentaire exécutée", "", "Les comparaisons sur A–D, les quatre variantes du canevas et les réglages sont terminés. Voir COMPARAISONS.md, XAI_FINAL.md et VIDEO_FINAL.md pour le modèle final ConvNeXt V2. Les résultats précédents restent ceux du prototype.", ""]
     lines += ["## Parties restant à valider", "",
               "- Relecture par l’étudiant du rapport et des interprétations assistées.",
-              "- CSV Kaggle conservé prêt à envoyer, sans soumission à la demande de l’étudiant.",
+              "- Soumission Kaggle validée le 27 novembre 2026 sous C-Pixel : score public 0,810 (81 %), rang 24 sur 24 équipes lors de la consultation. Ce classement est provisoire ; le leaderboard public utilise environ 50 % du test du challenge.",
               "- Finalisation de l'analyse des erreurs vidéo et annotation humaine pour toute métrique quantitative.",
               "- Relecture par l'étudiant de l'analyse qualitative des descriptions VLM ; extension éventuelle des exemples.",
               "- Finalisation du rapport de Théau Pauwels et Alexis Michel et des liens de remise, à déposer sur Moodle pour le 28 novembre 2026.", ""]

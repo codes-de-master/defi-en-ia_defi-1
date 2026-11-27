@@ -42,7 +42,7 @@ Les interprétations visuelles sont assistées par IA et doivent être relues pa
 
 ## Challenge et livrables
 
-Le CSV `results/experiments-20261115/final/submission.csv` contient 400 identifiants uniques : 143 fire, 143 no_fire, 114 start_fire. **Non soumis**, conformément au choix explicite de l’étudiant ; aucun score ou classement n’est inventé.
+Le CSV `results/experiments-20261115/final/submission.csv` contient 400 identifiants uniques : 143 fire, 143 no_fire, 114 start_fire. Soumission Kaggle validée le 27 novembre 2026 sous C-Pixel : score public 0,810 (81 %), rang 24 sur 24 équipes lors de la consultation. Ce classement est provisoire ; le leaderboard public utilise environ 50 % du test du challenge.
 
 Le [manuel](../MANUEL.md) décrit installation, rechargement, image, vidéo, XAI et reproduction. Les poids et vidéos sont conservés hors Git ; le dépôt contient les configurations, manifestes, métriques, figures et leur provenance. Les originaux du cours restent inchangés dans `references/`. Le dépôt Moodle et la relecture finale restent à effectuer par l’étudiant.
 

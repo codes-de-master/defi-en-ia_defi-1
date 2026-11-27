@@ -1,0 +1,18 @@
+{
+  "competition": "hands-on-ai-umons-2026-2027",
+  "account": "C-Pixel",
+  "submitted_at": "2026-11-27T23:24:27+01:00",
+  "status": "Complete",
+  "public_score": 0.81,
+  "public_rank": 24,
+  "ranked_teams": 24,
+  "rank_observed_at": "2026-11-27T23:25:02+01:00",
+  "public_test_fraction_approx": 0.5,
+  "private_score": null,
+  "model": "convnextv2_tiny-A",
+  "rows": 400,
+  "sha256": "dc55f3cba31ff94dd8223c619f95b678161f76743ca52669aa5bbd402486397f",
+  "evidence": "Observed in signed-in Kaggle browser UI: submission Complete and public leaderboard rank 24 C-Pixel, score 0.810, 1 entry.",
+  "submissions_url": "https://www.kaggle.com/competitions/hands-on-ai-umons-2026-2027/submissions",
+  "leaderboard_url": "https://www.kaggle.com/competitions/hands-on-ai-umons-2026-2027/leaderboard"
+}
