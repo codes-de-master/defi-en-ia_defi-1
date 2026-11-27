@@ -47,13 +47,20 @@ La vidéo annotée conserve la résolution et la cadence source, sans audio. Son
 
 ## CSV Kaggle
 
-Le fichier prêt à envoyer est `results/experiments-20261115/final/submission.csv` : 400 lignes, colonnes `id,label`, identifiants uniques. SHA256 : `dc55f3cba31ff94dd8223c619f95b678161f76743ca52669aa5bbd402486397f`. Soumission Kaggle validée le 27 novembre 2026 sous C-Pixel : score public 0,810 (81 %), rang 24 sur 24 équipes lors de la consultation. Ce classement est provisoire ; le leaderboard public utilise environ 50 % du test du challenge. La trace est conservée dans `results/experiments-20261115/final/kaggle-submission.json`.
+Le meilleur CSV soumis est `results/ensemble-20261127/submission.csv` : 400 lignes, colonnes `id,label`, score public 0,880 et rang provisoire 23/24 le 27 novembre 2026 sous C-Pixel. SHA256 : `63726180791f77c68784639dc0e353972278bda8446fcd45351c23b21f184393`. Il combine à poids égaux ConvNeXt V2 A, ViT A, ResNet18 B et C ; extraire les quatre poids depuis `modeles-entraines.zip` sous `runs/modeles-colab-20261115/`.
 
-Pour le régénérer :
+Pour reproduire la sélection sur les six ensembles de validation et générer le CSV, depuis la racine :
 
 ```bash
-python -m firelab fetch kaggle
-python -m firelab submit --model runs/defi1-convnextv2-tiny-A-selected.pth --folder data/raw/kaggle/test --output runs/submission-reproduite.csv --expected 400 --device auto
+python tools/ensemble_submission.py --output runs/ensemble-reproduit --device auto
+```
+
+Le script vérifie le rechargement sur les 300 images de validation avant de prédire le challenge. Les archives de données doivent être extraites sous `data/raw/`. Le dossier de sortie ne doit pas déjà contenir de CSV de soumission. Les détails, six candidats et limites sont dans `rapport/ENSEMBLE.md`.
+
+Le CNN individuel utilisé pour les vidéos et Grad-CAM reste `runs/defi1-convnextv2-tiny-A-selected.pth`. Son premier CSV est conservé dans `results/experiments-20261115/final/submission.csv` (score public 0,810, SHA256 `dc55f3cba31ff94dd8223c619f95b678161f76743ca52669aa5bbd402486397f`). Il peut être régénéré avec :
+
+```bash
+python -m firelab submit --model runs/defi1-convnextv2-tiny-A-selected.pth --folder data/raw/kaggle/test --output runs/submission-cnn-reproduite.csv --expected 400 --device auto
 ```
 
 ## Relancer les expériences et le VLM

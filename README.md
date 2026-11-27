@@ -152,3 +152,7 @@ Les versions effectivement utilisées sont consignées dans chaque run. Les rés
 L'étude complémentaire utilise une validation commune de 300 images et un regroupement global des similarités. Le protocole, les limites et les étapes reproductibles figurent dans [rapport/EXPERIENCES.md](rapport/EXPERIENCES.md). Le lanceur `tools/run_common_study.py` compare les bases, les architectures du canevas (dont ConvNeXt V2 Tiny), puis trois configurations d'optimisation. Les résultats de cette étude sont séparés du prototype sur la petite base.
 
 Le rapport Word rempli est [`rapport/Rapport_Defi1_Theau_Pauwels.docx`](rapport/Rapport_Defi1_Theau_Pauwels.docx). Un dossier local prêt pour la relecture et la remise est généré sous `dist/defi1-remise/` (hors Git), avec le code, le manuel, les onze modèles, les données et les vidéos. Les analyses visuelles restent à relire et le dépôt Moodle à effectuer par l’étudiant.
+
+## Amélioration par ensemble
+
+La seconde soumission, par moyenne des probabilités de ConvNeXt V2 A, ViT A et ResNet18 B/C, obtient **0,880 (88 %)** sur Kaggle, au **rang provisoire 23/24**, le 27 novembre 2026. Le premier CNN seul reste à 0,810 (rang 24/24 lors de son dépôt). La validation commune de l’ensemble atteint 98,34 % de macro-F1 (295/300 décisions correctes). Voir `rapport/ENSEMBLE.md` et `results/ensemble-20261127/`.

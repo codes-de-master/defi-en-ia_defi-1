@@ -47,3 +47,7 @@ Le CSV `results/experiments-20261115/final/submission.csv` contient 400 identifi
 Le [manuel](../MANUEL.md) décrit installation, rechargement, image, vidéo, XAI et reproduction. Les poids et vidéos sont conservés hors Git ; le dépôt contient les configurations, manifestes, métriques, figures et leur provenance. Les originaux du cours restent inchangés dans `references/`. Le dépôt Moodle et la relecture finale restent à effectuer par l’étudiant.
 
 Les expériences du prototype sur la petite base et ConvNeXt V1 sont conservées dans [RESULTATS.md](RESULTATS.md), [VIDEO.md](VIDEO.md) et [ANALYSE_XAI.md](ANALYSE_XAI.md), séparément de l’étude finale.
+
+## Amélioration par ensemble
+
+La seconde soumission, par moyenne des probabilités de ConvNeXt V2 A, ViT A et ResNet18 B/C, obtient **0,880 (88 %)** sur Kaggle, au **rang provisoire 23/24**, le 27 novembre 2026. Le premier CNN seul reste à 0,810 (rang 24/24 lors de son dépôt). La validation commune de l’ensemble atteint 98,34 % de macro-F1 (295/300 décisions correctes). Voir `rapport/ENSEMBLE.md` et `results/ensemble-20261127/`.

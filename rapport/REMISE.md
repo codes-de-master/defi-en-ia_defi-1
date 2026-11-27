@@ -15,3 +15,7 @@ Les copies de travail des vidéos sont dans `data/videos/`, ignoré par Git. Les
 ## Résultat Kaggle du modèle final
 
 Soumission Kaggle validée le 27 novembre 2026 sous C-Pixel : score public 0,810 (81 %), rang 24 sur 24 équipes lors de la consultation. Ce classement est provisoire ; le leaderboard public utilise environ 50 % du test du challenge. La sélection du modèle reste fondée sur la validation commune. Les autres architectures n’ont pas été soumises.
+
+## Amélioration par ensemble
+
+La seconde soumission, par moyenne des probabilités de ConvNeXt V2 A, ViT A et ResNet18 B/C, obtient **0,880 (88 %)** sur Kaggle, au **rang provisoire 23/24**, le 27 novembre 2026. Le premier CNN seul reste à 0,810 (rang 24/24 lors de son dépôt). La validation commune de l’ensemble atteint 98,34 % de macro-F1 (295/300 décisions correctes). Voir `rapport/ENSEMBLE.md` et `results/ensemble-20261127/`.

@@ -1,0 +1,413 @@
+{
+  "members": [
+    "convnextv2_tiny-A",
+    "vit_b_16-A",
+    "resnet18-B",
+    "resnet18-C"
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "validation": {
+    "accuracy": 0.9833333333333333,
+    "macro_f1": 0.9833659982913714,
+    "loss": 0.171104380842488,
+    "confusion": [
+      [
+        99,
+        0,
+        1
+      ],
+      [
+        0,
+        98,
+        2
+      ],
+      [
+        2,
+        0,
+        98
+      ]
+    ],
+    "per_class": {
+      "fire": {
+        "precision": 0.9801980198019802,
+        "recall": 0.99,
+        "f1": 0.9850746268656716
+      },
+      "no_fire": {
+        "precision": 1.0,
+        "recall": 0.98,
+        "f1": 0.98989898989899
+      },
+      "start_fire": {
+        "precision": 0.9702970297029703,
+        "recall": 0.98,
+        "f1": 0.9751243781094527
+      }
+    }
+  },
+  "model_paths": [
+    "/Users/theau/Documents/ChatGPT/Académique/defi1-feux/runs/modeles-colab-20261115/architectures/convnextv2_tiny-A/model.pth",
+    "/Users/theau/Documents/ChatGPT/Académique/defi1-feux/runs/modeles-colab-20261115/architectures/vit_b_16-A/model.pth",
+    "/Users/theau/Documents/ChatGPT/Académique/defi1-feux/runs/modeles-colab-20261115/bases/resnet18-B/model.pth",
+    "/Users/theau/Documents/ChatGPT/Académique/defi1-feux/runs/modeles-colab-20261115/bases/resnet18-C/model.pth"
+  ],
+  "model_sha256": [
+    "c326131a8e16515eb3eb144c78bac5bbb39d0b0be823b658dd8f2b1b5d2887b6",
+    "9aff9f9ab26bb702f826b437aa212c1cab899454406567b4053e4a2ff2592fbd",
+    "9e35d14dc6545caf0c86461402707c3327a287cf298a579b021aa53bd22003f4",
+    "2ae903ea180c59be1787421d75de5d3c5ce2ae76b12cb31202909df4d72137ab"
+  ],
+  "validation_id": "8a134ac47d4840acde355331355f1fd42a71f9c76eb536f754d92eabd1484727",
+  "selection_rule": "Six equal-probability ensembles; common validation macro-F1, then cross-entropy. Selection before challenge inference and upload.",
+  "selection_after_initial_kaggle_score": true,
+  "limitations": "Adaptive follow-up after first public score; repeated use of 300-image validation, single seed, no independent new holdout. No claim of unbiased performance.",
+  "candidates": [
+    {
+      "members": [
+        "convnextv2_tiny-A",
+        "vit_b_16-A",
+        "resnet18-B",
+        "resnet18-C"
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "validation": {
+        "accuracy": 0.9833333333333333,
+        "macro_f1": 0.9833659982913714,
+        "loss": 0.171104380842488,
+        "confusion": [
+          [
+            99,
+            0,
+            1
+          ],
+          [
+            0,
+            98,
+            2
+          ],
+          [
+            2,
+            0,
+            98
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9801980198019802,
+            "recall": 0.99,
+            "f1": 0.9850746268656716
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 0.98,
+            "f1": 0.98989898989899
+          },
+          "start_fire": {
+            "precision": 0.9702970297029703,
+            "recall": 0.98,
+            "f1": 0.9751243781094527
+          }
+        }
+      }
+    },
+    {
+      "members": [
+        "convnextv2_tiny-A",
+        "convnextv2_tiny-lr-high",
+        "convnextv2_tiny-finetune",
+        "vit_b_16-A"
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "validation": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9667946386475381,
+        "loss": 0.12548529465716954,
+        "confusion": [
+          [
+            98,
+            0,
+            2
+          ],
+          [
+            0,
+            96,
+            4
+          ],
+          [
+            4,
+            0,
+            96
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9607843137254902,
+            "recall": 0.98,
+            "f1": 0.9702970297029702
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 0.96,
+            "f1": 0.9795918367346939
+          },
+          "start_fire": {
+            "precision": 0.9411764705882353,
+            "recall": 0.96,
+            "f1": 0.9504950495049505
+          }
+        }
+      }
+    },
+    {
+      "members": [
+        "convnextv2_tiny-A",
+        "vit_b_16-A",
+        "resnet18-A"
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "validation": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9666316631663167,
+        "loss": 0.14187248645176498,
+        "confusion": [
+          [
+            99,
+            0,
+            1
+          ],
+          [
+            0,
+            96,
+            4
+          ],
+          [
+            3,
+            2,
+            95
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9705882352941176,
+            "recall": 0.99,
+            "f1": 0.9801980198019802
+          },
+          "no_fire": {
+            "precision": 0.9795918367346939,
+            "recall": 0.96,
+            "f1": 0.9696969696969697
+          },
+          "start_fire": {
+            "precision": 0.95,
+            "recall": 0.95,
+            "f1": 0.9500000000000001
+          }
+        }
+      }
+    },
+    {
+      "members": [
+        "convnextv2_tiny-A",
+        "vit_b_16-A"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "validation": {
+        "accuracy": 0.96,
+        "macro_f1": 0.9598930481283423,
+        "loss": 0.12531591103721207,
+        "confusion": [
+          [
+            99,
+            0,
+            1
+          ],
+          [
+            0,
+            96,
+            4
+          ],
+          [
+            5,
+            2,
+            93
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9519230769230769,
+            "recall": 0.99,
+            "f1": 0.9705882352941176
+          },
+          "no_fire": {
+            "precision": 0.9795918367346939,
+            "recall": 0.96,
+            "f1": 0.9696969696969697
+          },
+          "start_fire": {
+            "precision": 0.9489795918367347,
+            "recall": 0.93,
+            "f1": 0.9393939393939393
+          }
+        }
+      }
+    },
+    {
+      "members": [
+        "convnextv2_tiny-A",
+        "convnextv2_tiny-lr-high",
+        "vit_b_16-A"
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "validation": {
+        "accuracy": 0.95,
+        "macro_f1": 0.9501535526800122,
+        "loss": 0.12711105856223012,
+        "confusion": [
+          [
+            97,
+            0,
+            3
+          ],
+          [
+            1,
+            94,
+            5
+          ],
+          [
+            5,
+            1,
+            94
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.941747572815534,
+            "recall": 0.97,
+            "f1": 0.9556650246305418
+          },
+          "no_fire": {
+            "precision": 0.9894736842105263,
+            "recall": 0.94,
+            "f1": 0.964102564102564
+          },
+          "start_fire": {
+            "precision": 0.9215686274509803,
+            "recall": 0.94,
+            "f1": 0.9306930693069307
+          }
+        }
+      }
+    },
+    {
+      "members": [
+        "convnextv2_tiny-A",
+        "vit_b_16-A",
+        "vgg16-A"
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "validation": {
+        "accuracy": 0.9466666666666667,
+        "macro_f1": 0.9467109643855443,
+        "loss": 0.14420160412883434,
+        "confusion": [
+          [
+            96,
+            0,
+            4
+          ],
+          [
+            1,
+            96,
+            3
+          ],
+          [
+            6,
+            2,
+            92
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9320388349514563,
+            "recall": 0.96,
+            "f1": 0.9458128078817734
+          },
+          "no_fire": {
+            "precision": 0.9795918367346939,
+            "recall": 0.96,
+            "f1": 0.9696969696969697
+          },
+          "start_fire": {
+            "precision": 0.9292929292929293,
+            "recall": 0.92,
+            "f1": 0.9246231155778895
+          }
+        }
+      }
+    }
+  ],
+  "validation_sources": {
+    "convnextv2_tiny-A": {
+      "path": "results/experiments-20261115/architectures/convnextv2_tiny-A/validation/predictions.csv",
+      "sha256": "db4d1a546ee05aa11a585ccd9b8a1368108c83e52ad78d1cb2217b368047423f"
+    },
+    "convnextv2_tiny-finetune": {
+      "path": "results/experiments-20261115/optimization/convnextv2_tiny-finetune/validation/predictions.csv",
+      "sha256": "bd5b7c727e5f3e27adc8181f1a33a977f2111bc4196d74acdda60614b7b76ff0"
+    },
+    "convnextv2_tiny-lr-high": {
+      "path": "results/experiments-20261115/optimization/convnextv2_tiny-lr-high/validation/predictions.csv",
+      "sha256": "68004cc38856b4dedc5d551a75557a1c7abb923d6215a79cd1465915968e9c04"
+    },
+    "resnet18-A": {
+      "path": "results/experiments-20261115/bases/resnet18-A/validation/predictions.csv",
+      "sha256": "cdfa33c20abb35871c5094db552ebf12b776273a6fc7b2a3b290ee06e2016052"
+    },
+    "resnet18-B": {
+      "path": "results/experiments-20261115/bases/resnet18-B/validation/predictions.csv",
+      "sha256": "5a8b4fa43ad96af210f6430c605d1dc2a14a19f28a7366c45517dfa313544c01"
+    },
+    "resnet18-C": {
+      "path": "results/experiments-20261115/bases/resnet18-C/validation/predictions.csv",
+      "sha256": "bc9c9ce5d16a18fdb1e181f85c377656c44cf7867e1973a8b2552f7593105073"
+    },
+    "vgg16-A": {
+      "path": "results/experiments-20261115/architectures/vgg16-A/validation/predictions.csv",
+      "sha256": "3587b0c7bfecd55d905b601acc9271820dd3b7ff0c7cc01371ffb15c5e09f0a8"
+    },
+    "vit_b_16-A": {
+      "path": "results/experiments-20261115/architectures/vit_b_16-A/validation/predictions.csv",
+      "sha256": "6e75ab963c6eb4931d3337a3dca250135f33e6ef0505f9a566a8bb9635f678a3"
+    }
+  }
+}
