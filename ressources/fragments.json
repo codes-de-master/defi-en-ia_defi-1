@@ -1,0 +1,164 @@
+{
+  "archives": [
+    {
+      "fichier": "02_Modeles_etude_initiale.zip",
+      "octets": 1700092226,
+      "sha256": "cba47fafbfaa2896d8520b946889075bffd19797cb11a6f4c80fa23ceb70c2e7",
+      "parties": [
+        "02_Modeles_etude_initiale.zip.part01",
+        "02_Modeles_etude_initiale.zip.part02",
+        "02_Modeles_etude_initiale.zip.part03",
+        "02_Modeles_etude_initiale.zip.part04",
+        "02_Modeles_etude_initiale.zip.part05",
+        "02_Modeles_etude_initiale.zip.part06",
+        "02_Modeles_etude_initiale.zip.part07",
+        "02_Modeles_etude_initiale.zip.part08",
+        "02_Modeles_etude_initiale.zip.part09",
+        "02_Modeles_etude_initiale.zip.part10",
+        "02_Modeles_etude_initiale.zip.part11",
+        "02_Modeles_etude_initiale.zip.part12",
+        "02_Modeles_etude_initiale.zip.part13"
+      ]
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip",
+      "octets": 1469745700,
+      "sha256": "a6a95e47b0cdebc4aeae8ac5f3218275535d74d3d0f8e4431c89eafa0f87b039",
+      "parties": [
+        "03_Modeles_affines_donnees_videos.zip.part01",
+        "03_Modeles_affines_donnees_videos.zip.part02",
+        "03_Modeles_affines_donnees_videos.zip.part03",
+        "03_Modeles_affines_donnees_videos.zip.part04",
+        "03_Modeles_affines_donnees_videos.zip.part05",
+        "03_Modeles_affines_donnees_videos.zip.part06",
+        "03_Modeles_affines_donnees_videos.zip.part07",
+        "03_Modeles_affines_donnees_videos.zip.part08",
+        "03_Modeles_affines_donnees_videos.zip.part09",
+        "03_Modeles_affines_donnees_videos.zip.part10",
+        "03_Modeles_affines_donnees_videos.zip.part11"
+      ]
+    }
+  ],
+  "parties": [
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part01",
+      "octets": 134217728,
+      "sha256": "28f067645c6536b12cf3966031ab480d238fd4e6bcd5a69f7d5a28bcfae55711"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part02",
+      "octets": 134217728,
+      "sha256": "fe20a5b379599959c435bc149fa05497c88e8696349829f1a992eceafe026e1b"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part03",
+      "octets": 134217728,
+      "sha256": "daf9c1e9f4cc9d406a65cc78ac50f83ff07d323eb733a1e811a72cb42122dfa7"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part04",
+      "octets": 134217728,
+      "sha256": "60eb0c1cd30da2946f9230e06887d7e5514c6eea535353297583e3e2ef855e67"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part05",
+      "octets": 134217728,
+      "sha256": "0b4f58c4166da4dc7158043462f846585b3f4ef720aff126eeb420d659fbdb36"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part06",
+      "octets": 134217728,
+      "sha256": "3bd7a64ee013416329f20db3f8ced9bea3d420f13b25cbe8045fa253a2eb43e8"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part07",
+      "octets": 134217728,
+      "sha256": "e066cb29c80a034081df954a5ad921f7a98912872d7c6ee0c2592c1d75db5a13"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part08",
+      "octets": 134217728,
+      "sha256": "3557848c46782cf84e6599febc4b323de2b0cf4d4eefb7ce2fb2140c7f238e36"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part09",
+      "octets": 134217728,
+      "sha256": "a2f0df72ac58a5dbbd07c435c013bd9f2d57d8c8beaace54899bc28bb39fde63"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part10",
+      "octets": 134217728,
+      "sha256": "86055f8534183a525bcd31ac2e8ff778efb62746bbcdea34fc4ebacee4b4f51c"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part11",
+      "octets": 134217728,
+      "sha256": "ac43db2af9cccd9de3f93c4bdcecf402f5560bcb3955b79de5a0f9340a913376"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part12",
+      "octets": 134217728,
+      "sha256": "2e7080570d22edc715b1e7cf707bf7330a97aa68103e7379a3915192c485dac3"
+    },
+    {
+      "fichier": "02_Modeles_etude_initiale.zip.part13",
+      "octets": 89479490,
+      "sha256": "42ac6cd3d4706abcf19c523a3abcf04432d22a652a43fd70bef40b66adf07590"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part01",
+      "octets": 134217728,
+      "sha256": "a484195a9be861894587d6f205b5bc15363efe8866a767f9052e3ce0d1bbbc5e"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part02",
+      "octets": 134217728,
+      "sha256": "57b27a8a7450a79474eee8124559743abb0d1946e9837eeaabcb38c6a4e6a641"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part03",
+      "octets": 134217728,
+      "sha256": "4475e47bdf94a06cbdc164d419fd10dd8a41732735a3454f9ed94e42abbc5bd1"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part04",
+      "octets": 134217728,
+      "sha256": "36b9482655f9587b40060ab1f691196fa10e41f0c659c223df640517f09a9032"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part05",
+      "octets": 134217728,
+      "sha256": "3bc742630ad2fe5dd1e4d3822e35d8d75ce3ee1502e0f40ed4d69b78862cf933"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part06",
+      "octets": 134217728,
+      "sha256": "095cd8c8bacee544c66f7cfa41284c833649525a7669defb804e8f722be203c1"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part07",
+      "octets": 134217728,
+      "sha256": "d6625637fc26a547629edfd37e51e7a1aaa2938d912e32bd0611b42166678156"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part08",
+      "octets": 134217728,
+      "sha256": "62c608c4763d7d6ff0e16e1192c8eb93315d7e4c25c654d8ec290c26ead7856a"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part09",
+      "octets": 134217728,
+      "sha256": "b9b688de74ff221e9dbd38498a973284862d494c44962e94e7e47fff4c8f37d8"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part10",
+      "octets": 134217728,
+      "sha256": "7adf5ece82e5b846d8535f4617903936f595622bc75913f78d080c5a38b6ac89"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip.part11",
+      "octets": 127568420,
+      "sha256": "1a3961f2da8f69bf9f1d4c73f5a773f57244c29a6fd047af24ac94913f7a7b52"
+    }
+  ]
+}

@@ -1,28 +1,31 @@
 # Manuel du Défi 1
 
-Ce manuel accompagne la [version de remise `v1.0-remise`](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0-remise). Exécuter les commandes depuis la racine du projet avec Python 3.12, ou utiliser le [notebook Colab](notebooks/01_Defi1_Colab.ipynb).
+Ce manuel accompagne la [version de remise `v1.0.1-remise`](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0.1-remise). Exécuter les commandes depuis la racine du projet avec Python 3.12, ou utiliser le [notebook Colab](notebooks/01_Defi1_Colab.ipynb).
 
 ## Récupérer le code et les ressources
 
-1. Télécharger **Source code (zip)** depuis la [version v1.0-remise](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0-remise), extraire le dossier et le renommer `defi1-feux`. On peut aussi utiliser Git.
+1. Télécharger **Source code (zip)** depuis la [version v1.0.1-remise](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0.1-remise), extraire le dossier et le renommer `defi1-feux`. On peut aussi utiliser Git.
 
    ```bash
-   git clone --branch v1.0-remise https://github.com/codes-de-master/defi-en-ia_defi-1.git defi1-feux
+   git clone --branch v1.0.1-remise https://github.com/codes-de-master/defi-en-ia_defi-1.git defi1-feux
    ```
 
-2. Télécharger les deux fichiers de la même version dans le dossier qui contient `defi1-feux/`.
-
-   - [02_Modeles_etude_initiale.zip](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/download/v1.0-remise/02_Modeles_etude_initiale.zip) contient les onze modèles de l’étude initiale et l’artefact du CNN utilisé pour la vidéo et Grad-CAM.
-   - [03_Modeles_affines_donnees_videos.zip](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/download/v1.0-remise/03_Modeles_affines_donnees_videos.zip) contient les checkpoints de l’affinage, les quatre bases, la petite base du prototype, les deux jeux de test, les vidéos sources, les sorties à résolution native et les extraits VLM.
-
-3. Depuis le dossier parent de `defi1-feux/`, vérifier les sommes de contrôle, fusionner les archives avec le dossier du code, puis entrer dans ce dossier.
+2. Depuis la [version v1.0.1-remise](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0.1-remise), télécharger les fragments `02_*.zip.part*` et `03_*.zip.part*` dans le dossier qui contient `defi1-feux/`. La série 02 compte 13 parties et la série 03 en compte 11. Avec GitHub CLI, la commande suivante récupère les fragments en une fois.
 
    ```bash
-   shasum -a 256 -c defi1-feux/ressources/SHA256SUMS.txt
+   gh release download v1.0.1-remise --repo codes-de-master/defi-en-ia_defi-1 --pattern '*.zip.part*'
+   ```
+
+3. Depuis le dossier parent de `defi1-feux/`, reconstituer et vérifier les deux archives, puis extraire leur contenu dans le dossier du code.
+
+   ```bash
+   python3 defi1-feux/tools/assemble_release.py .
    unzip -n 02_Modeles_etude_initiale.zip
    unzip -n 03_Modeles_affines_donnees_videos.zip
    cd defi1-feux
    ```
+
+L’archive 02 contient les onze modèles de l’étude initiale et l’artefact du CNN utilisé pour la vidéo et Grad-CAM. L’archive 03 contient les checkpoints de l’affinage, les quatre bases, la petite base du prototype, les deux jeux de test, les vidéos sources, les sorties à résolution native et les extraits VLM. Le script accepte aussi les ZIP déjà reconstitués après vérification de leur empreinte.
 
 Les fichiers lourds s’installent sous `runs/` et `data/`. [L’inventaire](ressources/inventaire.json) conserve les tailles, les empreintes SHA256 et les sources Nextcloud des bases. Sur Windows, les deux ZIP peuvent être extraits avec l’Explorateur au même emplacement que le dossier `defi1-feux`.
 
