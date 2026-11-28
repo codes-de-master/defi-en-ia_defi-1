@@ -1,0 +1,8 @@
+{
+  "model_path": "runs/union-interpolation-20261127/model.pth",
+  "sha256": "af271069a0f7c6a372a52e131debd00e7e3de63325b3de2e391157020e1bc332",
+  "submission_sha256": "e273434becddda9ce7e753152eca8dbd29f7a74fd13c9c3ec490526dedd48f15",
+  "changed_tensor": "head.fc.bias",
+  "start_fire_bias_delta": 0.3,
+  "submitted": true
+}

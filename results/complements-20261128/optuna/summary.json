@@ -1,0 +1,112 @@
+{
+  "optuna": "4.9.0",
+  "torch": "2.15.0",
+  "seed": 42,
+  "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+  "source_sha256": "c326131a8e16515eb3eb144c78bac5bbb39d0b0be823b658dd8f2b1b5d2887b6",
+  "feature_device": "mps:0",
+  "head_device": "cpu",
+  "train_images": 1354,
+  "validation_images": 300,
+  "epochs": 10,
+  "trials": 16,
+  "wandb": "offline",
+  "features": "single deterministic ImageNet-normalized 224px view, frozen extractor",
+  "winner": {
+    "trial": 9,
+    "lr": 0.0061876126258211105,
+    "batch_size": 8,
+    "optimizer": "SGD",
+    "dropout": 0.2,
+    "epoch": 5,
+    "loss": 0.1139792874455452,
+    "accuracy": 0.9666666388511658,
+    "macro_f1": 0.9667257192806784
+  },
+  "controls": [
+    {
+      "name": "reference",
+      "lr": 0.001,
+      "batch_size": 16,
+      "optimizer": "Adam",
+      "dropout": 0.0,
+      "epoch": 10,
+      "loss": 0.11885532736778259,
+      "accuracy": 0.9566666483879089,
+      "macro_f1": 0.9568914191737043
+    },
+    {
+      "name": "lr_bas",
+      "lr": 0.0003,
+      "batch_size": 16,
+      "optimizer": "Adam",
+      "dropout": 0.0,
+      "epoch": 10,
+      "loss": 0.1376822590827942,
+      "accuracy": 0.9633333086967468,
+      "macro_f1": 0.9635094918760218
+    },
+    {
+      "name": "lr_haut",
+      "lr": 0.003,
+      "batch_size": 16,
+      "optimizer": "Adam",
+      "dropout": 0.0,
+      "epoch": 4,
+      "loss": 0.11876633018255234,
+      "accuracy": 0.9633333086967468,
+      "macro_f1": 0.9634024447896264
+    },
+    {
+      "name": "batch_8",
+      "lr": 0.001,
+      "batch_size": 8,
+      "optimizer": "Adam",
+      "dropout": 0.0,
+      "epoch": 5,
+      "loss": 0.11806031316518784,
+      "accuracy": 0.9633333086967468,
+      "macro_f1": 0.9634024447896264
+    },
+    {
+      "name": "batch_32",
+      "lr": 0.001,
+      "batch_size": 32,
+      "optimizer": "Adam",
+      "dropout": 0.0,
+      "epoch": 10,
+      "loss": 0.12120423465967178,
+      "accuracy": 0.9599999785423279,
+      "macro_f1": 0.9601480091723994
+    },
+    {
+      "name": "sgd",
+      "lr": 0.001,
+      "batch_size": 16,
+      "optimizer": "SGD",
+      "dropout": 0.0,
+      "epoch": 10,
+      "loss": 0.14431937038898468,
+      "accuracy": 0.9666666388511658,
+      "macro_f1": 0.9667647013445054
+    },
+    {
+      "name": "dropout",
+      "lr": 0.001,
+      "batch_size": 16,
+      "optimizer": "Adam",
+      "dropout": 0.2,
+      "epoch": 9,
+      "loss": 0.11952418088912964,
+      "accuracy": 0.9566666483879089,
+      "macro_f1": 0.9568914191737043
+    }
+  ],
+  "reference_up_to_four": {
+    "series": "reference",
+    "epoch": 4,
+    "loss": 0.12878553569316864,
+    "accuracy": 0.9599999785423279,
+    "macro_f1": 0.9601480091723994
+  }
+}

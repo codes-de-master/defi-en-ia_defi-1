@@ -1,0 +1,25 @@
+{
+  "competition": "hands-on-ai-umons-2026-2027",
+  "account": "C-Pixel",
+  "date_local": "2026-11-28",
+  "daily_quota_before": 5,
+  "daily_quota_after": 3,
+  "best_public_score": 0.98,
+  "best_public_rank": 7,
+  "ranked_teams": 24,
+  "entries": 17,
+  "submissions": [
+    {
+      "candidate": "e3-e5-half",
+      "public_score": 0.975,
+      "status": "Complete",
+      "submission_sha256": "7a2298a135db263d1fb8f7adc604cec0d13df92f1d22dc7fc9a97d4dc7070d3c"
+    },
+    {
+      "candidate": "weight-e3-e5",
+      "public_score": 0.975,
+      "status": "Complete",
+      "submission_sha256": "7108cafebee4351b8d442e9151d01aaf77ffee8c48fb694dd864c45c8f31f6d9"
+    }
+  ]
+}

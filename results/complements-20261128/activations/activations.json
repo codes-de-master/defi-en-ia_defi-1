@@ -1,0 +1,221 @@
+{
+  "checkpoint_sha256": "c326131a8e16515eb3eb144c78bac5bbb39d0b0be823b658dd8f2b1b5d2887b6",
+  "manifest_id": "557de188c66a935675c76784a5a69767dd3723bc9cd13c42e20faabbe7095b7b",
+  "selection": "same held-out images as the named Grad-CAM panels; no tuning",
+  "examples": [
+    {
+      "path": "fire/F_978.jpg",
+      "sha256": "127dfe15b6befef494c0443feae02a52da8782e6168f9c1665d1ebe11d41d0ca",
+      "true": "fire",
+      "prediction": "fire",
+      "confidence": 0.9273408055305481,
+      "maps": [
+        {
+          "stage": 1,
+          "channel": 77,
+          "tensor_shape": [
+            96,
+            56,
+            56
+          ],
+          "scale_min": -22.21942901611328,
+          "scale_max": 22.21942901611328
+        },
+        {
+          "stage": 2,
+          "channel": 6,
+          "tensor_shape": [
+            192,
+            28,
+            28
+          ],
+          "scale_min": -51.030487060546875,
+          "scale_max": 51.030487060546875
+        },
+        {
+          "stage": 3,
+          "channel": 268,
+          "tensor_shape": [
+            384,
+            14,
+            14
+          ],
+          "scale_min": -432.1348876953125,
+          "scale_max": 432.1348876953125
+        },
+        {
+          "stage": 4,
+          "channel": 361,
+          "tensor_shape": [
+            768,
+            7,
+            7
+          ],
+          "scale_min": -26.50749397277832,
+          "scale_max": 26.50749397277832
+        }
+      ]
+    },
+    {
+      "path": "no_fire/LandWater13.jpg",
+      "sha256": "f9cbee2530cf4727a09ac22a685e55198c41dce07dff7ad9ac391ca5a3fcda53",
+      "true": "no_fire",
+      "prediction": "no_fire",
+      "confidence": 0.997427761554718,
+      "maps": [
+        {
+          "stage": 1,
+          "channel": 77,
+          "tensor_shape": [
+            96,
+            56,
+            56
+          ],
+          "scale_min": -30.441387176513672,
+          "scale_max": 30.441387176513672
+        },
+        {
+          "stage": 2,
+          "channel": 6,
+          "tensor_shape": [
+            192,
+            28,
+            28
+          ],
+          "scale_min": -53.631736755371094,
+          "scale_max": 53.631736755371094
+        },
+        {
+          "stage": 3,
+          "channel": 268,
+          "tensor_shape": [
+            384,
+            14,
+            14
+          ],
+          "scale_min": -410.86126708984375,
+          "scale_max": 410.86126708984375
+        },
+        {
+          "stage": 4,
+          "channel": 361,
+          "tensor_shape": [
+            768,
+            7,
+            7
+          ],
+          "scale_min": -31.064470291137695,
+          "scale_max": 31.064470291137695
+        }
+      ]
+    },
+    {
+      "path": "start_fire/Trompe (16).png",
+      "sha256": "223826f92ed0e8863b997f8f99a3400b7fdbd805256b94a65f80a558289c0ff3",
+      "true": "start_fire",
+      "prediction": "start_fire",
+      "confidence": 0.9469208717346191,
+      "maps": [
+        {
+          "stage": 1,
+          "channel": 77,
+          "tensor_shape": [
+            96,
+            56,
+            56
+          ],
+          "scale_min": -21.854536056518555,
+          "scale_max": 21.854536056518555
+        },
+        {
+          "stage": 2,
+          "channel": 6,
+          "tensor_shape": [
+            192,
+            28,
+            28
+          ],
+          "scale_min": -62.38479232788086,
+          "scale_max": 62.38479232788086
+        },
+        {
+          "stage": 3,
+          "channel": 268,
+          "tensor_shape": [
+            384,
+            14,
+            14
+          ],
+          "scale_min": -590.4371337890625,
+          "scale_max": 590.4371337890625
+        },
+        {
+          "stage": 4,
+          "channel": 259,
+          "tensor_shape": [
+            768,
+            7,
+            7
+          ],
+          "scale_min": -14.900217056274414,
+          "scale_max": 14.900217056274414
+        }
+      ]
+    },
+    {
+      "path": "fire/F_1000.jpg",
+      "sha256": "4180e315b32294b3a4e88f1f90f40ceccb37e54830aaef61fcfe14e596ec76d0",
+      "true": "fire",
+      "prediction": "no_fire",
+      "confidence": 0.9880776405334473,
+      "maps": [
+        {
+          "stage": 1,
+          "channel": 77,
+          "tensor_shape": [
+            96,
+            56,
+            56
+          ],
+          "scale_min": -23.96651840209961,
+          "scale_max": 23.96651840209961
+        },
+        {
+          "stage": 2,
+          "channel": 6,
+          "tensor_shape": [
+            192,
+            28,
+            28
+          ],
+          "scale_min": -66.95069122314453,
+          "scale_max": 66.95069122314453
+        },
+        {
+          "stage": 3,
+          "channel": 268,
+          "tensor_shape": [
+            384,
+            14,
+            14
+          ],
+          "scale_min": -443.5382080078125,
+          "scale_max": 443.5382080078125
+        },
+        {
+          "stage": 4,
+          "channel": 219,
+          "tensor_shape": [
+            768,
+            7,
+            7
+          ],
+          "scale_min": -37.3297004699707,
+          "scale_max": 37.3297004699707
+        }
+      ]
+    }
+  ],
+  "channel_selection": "maximum spatial standard deviation in each stage",
+  "scale": "symmetric per channel; red positive, blue negative; scales differ between maps"
+}

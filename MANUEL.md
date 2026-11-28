@@ -1,6 +1,30 @@
 # Manuel du Défi 1
 
-Exécuter les commandes depuis la racine du dépôt avec Python 3.12 ou une session Colab GPU. Le code source est dans `firelab/` ; les résultats et manifestes portables sont dans `results/experiments-20261115/`. Le notebook et le lanceur documentent les entraînements. Les chemins ci-dessous correspondent au paquet de remise local.
+Ce manuel accompagne la [version de remise `v1.0-remise`](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0-remise). Exécuter les commandes depuis la racine du projet avec Python 3.12, ou utiliser le [notebook Colab](notebooks/01_Defi1_Colab.ipynb).
+
+## Récupérer le code et les ressources
+
+1. Télécharger **Source code (zip)** depuis la [version v1.0-remise](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0-remise), extraire le dossier et le renommer `defi1-feux`. On peut aussi utiliser Git.
+
+   ```bash
+   git clone --branch v1.0-remise https://github.com/codes-de-master/defi-en-ia_defi-1.git defi1-feux
+   ```
+
+2. Télécharger les deux fichiers de la même version dans le dossier qui contient `defi1-feux/`.
+
+   - [02_Modeles_etude_initiale.zip](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/download/v1.0-remise/02_Modeles_etude_initiale.zip) contient les onze modèles de l’étude initiale et l’artefact du CNN utilisé pour la vidéo et Grad-CAM.
+   - [03_Modeles_affines_donnees_videos.zip](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/download/v1.0-remise/03_Modeles_affines_donnees_videos.zip) contient les checkpoints de l’affinage, les quatre bases, la petite base du prototype, les deux jeux de test, les vidéos sources, les sorties à résolution native et les extraits VLM.
+
+3. Depuis le dossier parent de `defi1-feux/`, vérifier les sommes de contrôle, fusionner les archives avec le dossier du code, puis entrer dans ce dossier.
+
+   ```bash
+   shasum -a 256 -c defi1-feux/ressources/SHA256SUMS.txt
+   unzip -n 02_Modeles_etude_initiale.zip
+   unzip -n 03_Modeles_affines_donnees_videos.zip
+   cd defi1-feux
+   ```
+
+Les fichiers lourds s’installent sous `runs/` et `data/`. [L’inventaire](ressources/inventaire.json) conserve les tailles, les empreintes SHA256 et les sources Nextcloud des bases. Sur Windows, les deux ZIP peuvent être extraits avec l’Explorateur au même emplacement que le dossier `defi1-feux`.
 
 ## Installer et recharger
 
@@ -11,7 +35,7 @@ python -m pip install -e .
 python -m firelab --help
 ```
 
-Le modèle final est `runs/defi1-convnextv2-tiny-A-selected.pth` (111 649 007 octets). SHA256 : `c326131a8e16515eb3eb144c78bac5bbb39d0b0be823b658dd8f2b1b5d2887b6`. Il contient les poids, la configuration, les trois classes et leur ordre, le prétraitement et l'identifiant du manifeste. La bibliothèque `timm` est installée avec le projet. Aucun téléchargement des poids ImageNet n'est nécessaire au rechargement de cet artefact.
+Le CNN individuel de référence pour les vidéos et Grad-CAM est `runs/defi1-convnextv2-tiny-A-selected.pth` (111 649 007 octets). SHA256 : `c326131a8e16515eb3eb144c78bac5bbb39d0b0be823b658dd8f2b1b5d2887b6`. Il contient les poids, la configuration, les trois classes et leur ordre, le prétraitement et l'identifiant du manifeste. La bibliothèque `timm` est installée avec le projet. Aucun téléchargement des poids ImageNet n'est nécessaire au rechargement de cet artefact.
 
 ```bash
 python -m firelab predict --model runs/defi1-convnextv2-tiny-A-selected.pth --image CHEMIN_IMAGE --device auto
@@ -21,7 +45,7 @@ python -m firelab predict --model runs/defi1-convnextv2-tiny-A-selected.pth --im
 
 ## Reproduire la validation
 
-Télécharger les cinq bases requises ; une extraction existante est conservée.
+L’archive 03 fournit les quatre bases A à D et le test local. Si nécessaire, les cinq premières commandes ci-dessous permettent de les télécharger.
 
 ```bash
 python -m firelab fetch A
@@ -43,34 +67,53 @@ python -m firelab video --model runs/defi1-convnextv2-tiny-A-selected.pth --sour
 python -m firelab xai --model runs/defi1-convnextv2-tiny-A-selected.pth --manifest results/experiments-20261115/manifests/manifest-A.json --split test --output runs/nouvelle-xai --device auto
 ```
 
-La vidéo annotée conserve la résolution et la cadence source, sans audio. Son CSV fournit classe et probabilités pour chaque image ; son JSON donne les cadences et la provenance. Les sorties finales existantes sont dans `runs/video-final-convnextv2/`. Grad-CAM explique la classe prédite sur des images exclues de l'entraînement ; il ne produit pas une segmentation.
+La vidéo annotée conserve la résolution et la cadence source, sans audio. Les trois démonstrations annotées H.264 s’ouvrent depuis le Word et figurent dans `rapport/videos_annotees/`. Les vidéos annotées à résolution native sont dans `runs/video-final-convnextv2/` après extraction de l’archive 03. Les CSV, les rapports JSON et les planches correspondantes sont dans `results/video-final-convnextv2/` sur GitHub. Grad-CAM explique la classe prédite sur des images exclues de l'entraînement ; il ne produit pas une segmentation.
 
-## CSV Kaggle
+## Soumission Kaggle à 98,5 %
 
-Le meilleur CSV soumis est `results/ensemble-20261127/submission.csv` : 400 lignes, colonnes `id,label`, score public 0,880 et rang provisoire 23/24 le 27 novembre 2026 sous C-Pixel. SHA256 : `63726180791f77c68784639dc0e353972278bda8446fcd45351c23b21f184393`. Il combine à poids égaux ConvNeXt V2 A, ViT A, ResNet18 B et C ; extraire les quatre poids depuis `modeles-entraines.zip` sous `runs/modeles-colab-20261115/`.
+La soumission de 400 images est dans `submission.csv`, à la racine du dossier extrait. Elle a obtenu 98,5 % et la 5ᵉ place au classement public le 28 novembre 2026 sous C-Pixel. Les résultats des treize essais de la dernière série figurent dans `results/top5-search-20261128/kaggle-results.json`.
 
-Pour reproduire la sélection sur les six ensembles de validation et générer le CSV, depuis la racine :
+Le checkpoint de la troisième époque utilise les bases A à D dédupliquées. Le script calcule les probabilités à 224 pixels sur huit vues. Le mélange des quatre vues de référence contribue pour 25 % et celui des quatre recadrages décentrés pour 75 %. Le checkpoint est inclus sous `runs/union-finetune-epoch3-snapshot/model.pth` dans l’archive 03.
 
-```bash
-python tools/ensemble_submission.py --output runs/ensemble-reproduit --device auto
-```
-
-Le script vérifie le rechargement sur les 300 images de validation avant de prédire le challenge. Les archives de données doivent être extraites sous `data/raw/`. Le dossier de sortie ne doit pas déjà contenir de CSV de soumission. Les détails, six candidats et limites sont dans `rapport/ENSEMBLE.md`.
-
-Le CNN individuel utilisé pour les vidéos et Grad-CAM reste `runs/defi1-convnextv2-tiny-A-selected.pth`. Son premier CSV est conservé dans `results/experiments-20261115/final/submission.csv` (score public 0,810, SHA256 `dc55f3cba31ff94dd8223c619f95b678161f76743ca52669aa5bbd402486397f`). Il peut être régénéré avec :
+Après extraction des deux archives de la version GitHub, exécuter depuis `defi1-feux/`.
 
 ```bash
-python -m firelab submit --model runs/defi1-convnextv2-tiny-A-selected.pth --folder data/raw/kaggle/test --output runs/submission-cnn-reproduite.csv --expected 400 --device auto
+python -m tools.reproduce_best_kaggle --output runs/submission-reproduite.csv --device auto
 ```
+
+Le script vérifie le checkpoint et l’identité du lot d’images. Le SHA256 du CSV attendu est `cb3078404f5e83e2d3dca89ab020a7ac119a506e85a3f54e9645812174134994`. Le champ `reference_identical` indique si les 400 décisions et leur ordre reproduisent le fichier remis. La soumission de l’ensemble initial à 88 % figure dans `results/ensemble-20261127/`. Pour les derniers essais, le test local a servi de filtre et de critère secondaire. Le choix final a utilisé le classement public.
 
 ## Relancer les expériences et le VLM
 
 Les quatre manifestes communs sont conservés dans `results/experiments-20261115/manifests/`. Les copier dans un NOUVEAU dossier `runs/ETUDE/manifests/`, puis lancer `python tools/run_common_study.py --study runs/ETUDE --accelerator gpu` sur Colab. Sur CPU/Mac, remplacer `gpu` par `auto`. Les configurations et critères de sélection sont décrits dans `rapport/EXPERIENCES.md`. Les sorties terminées sont réutilisées ; un run incomplet est signalé sans écrasement.
 
-Pour Qwen : installer `python -m pip install -e '.[vlm]'`, disposer d'un GPU compatible et suivre la section VLM du notebook. Commande : `python -m firelab vlm --source EXTRAIT_VIDEO --output runs/nouveau-vlm --max-new-tokens 768`. Le premier lancement télécharge les poids Qwen. L'exécution de référence est en FP16 sur T4 ; les versions, paramètres, prompt et descriptions sont dans `results/vlm/complet_768/`. Les trois extraits utilisés sont dans l'archive locale `defi1-videos-vlm.zip` située à côté du projet.
+Pour Qwen : installer `python -m pip install -e '.[vlm]'`, disposer d'un GPU compatible et suivre la section VLM du notebook. Commande : `python -m firelab vlm --source EXTRAIT_VIDEO --output runs/nouveau-vlm --max-new-tokens 768`. Le premier lancement télécharge les poids Qwen. L'exécution de référence est en FP16 sur T4 ; les versions, paramètres, prompt et descriptions sont dans `results/vlm/complet_768/`. Les trois extraits utilisés sont dans `data/vlm_inputs/` après extraction de l’archive 03.
 
-## Remise et vérifications
+## Vérifications
 
-Rapport de Théau Pauwels et Alexis Michel pour le 28 novembre 2026 sur Moodle. Joindre le rapport, le code, ce manuel, les poids et les données ou leurs accès, ainsi que les vidéos annotées. Les modèles et vidéos sont exclus de Git en raison de leur taille ; le dépôt conserve leurs résultats légers et leur provenance. Les données sont téléchargeables avec les URL publiques du cours enregistrées dans `firelab/data.py`.
+Exécuter les huit tests automatisés avec `python -m unittest discover -s tests -v`. Les versions de l’environnement Colab figurent dans `results/experiments-20261115/pip-freeze.txt` sur GitHub.
 
-Tests : `python -m unittest discover -s tests -v`. Les versions de l'exécution Colab sont dans `results/experiments-20261115/pip-freeze.txt` ; la provenance locale et les vérifications sont dans `rapport/validation.json`.
+
+## Refaire les expériences complémentaires
+
+L’analyse est dans `rapport/COMPLEMENTS.md`. Les essais, les mesures vidéo et les figures se trouvent dans `results/complements-20261128/`.
+
+### Étude Optuna
+
+```bash
+python -m pip install -e '.[optuna]'
+python -m tools.optuna_convnext_head search --output runs/optuna-reproduction --trials 16 --device auto --wandb-offline runs/journal-optuna
+python -m tools.optuna_convnext_head export --head results/complements-20261128/optuna/tete-optimisee.pth --output runs/optuna-exportee.pth
+python -m firelab evaluate --model runs/optuna-exportee.pth --manifest results/experiments-20261115/manifests/manifest-A.json --split val --output runs/optuna-validation --device auto
+```
+
+Le script d’export vérifie l’empreinte du modèle de départ de l’archive 02 et restaure l’artefact complet. Le suivi WandB de cette étude reste hors ligne.
+
+### Activations et vidéo
+
+```bash
+python -m tools.view_convnext_layers --model runs/union-finetune-epoch3-snapshot/model.pth --manifest runs/union-finetune-epoch3-snapshot/manifest.json --examples results/experiments-20261115/final/xai/xai.json --output runs/couches-affinage --device auto
+python -m firelab video --model runs/defi1-convnextv2-tiny-A-selected.pth --source data/videos/204361-924209264_medium.mp4 --output runs/video-960/annotee.mp4 --max-width 960 --batch-size 4 --device auto
+```
+
+Les lots de quatre améliorent le débit mesuré sur fichiers locaux. Ils ajoutent un délai d’attente possible en capture réelle.

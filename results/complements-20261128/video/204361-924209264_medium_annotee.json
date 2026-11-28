@@ -1,0 +1,33 @@
+{
+  "source": "data/videos/204361-924209264_medium.mp4",
+  "source_sha256": "085a01ddd43ef977cbf81b6e9cf102a3d83a8eb8a03faec41b6c258f5a324414",
+  "frames": 495,
+  "input_fps": 29.97002997002997,
+  "processing_fps": 49.91319536723308,
+  "forward_fps": 77.57297559849313,
+  "source_size": [
+    1280,
+    720
+  ],
+  "output_size": [
+    960,
+    540
+  ],
+  "batch_size": 4,
+  "batch_p95_ms": 85.41258136101533,
+  "wall_seconds": 9.917217207956128,
+  "real_time_on_this_hardware": true,
+  "prediction_changes": 0,
+  "device": "mps:0",
+  "note": "Vidéo annotée sans audio ; aucun saut d'image. FPS global inclut décodage, prétraitement, annotation et écriture.",
+  "baseline_same_labels": 495,
+  "single_frame_at_960_fps": 36.41673691514032,
+  "original_full_size_fps": 34.560870782327214,
+  "shared_demo": {
+    "filename": "204361-924209264_medium_annotee.mp4",
+    "codec": "h264",
+    "sha256": "780671ff410ea3bda4bc21fdff41cb6625c3da4008eef89e27caf165fc2f26df",
+    "bytes": 2977505,
+    "frames": 495
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "release": "https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0-remise",
+  "archives": [
+    {
+      "fichier": "02_Modeles_etude_initiale.zip",
+      "octets": 1700092226,
+      "sha256": "cba47fafbfaa2896d8520b946889075bffd19797cb11a6f4c80fa23ceb70c2e7"
+    },
+    {
+      "fichier": "03_Modeles_affines_donnees_videos.zip",
+      "octets": 1469745700,
+      "sha256": "a6a95e47b0cdebc4aeae8ac5f3218275535d74d3d0f8e4431c89eafa0f87b039"
+    }
+  ],
+  "provenance": {
+    "A": {
+      "url": "https://nextcloud.ig.umons.ac.be/s/q526MWdjEkSCAqE/download",
+      "archive_sha256": "2184241b25e214e8c07d43603a78dd01f3571a7f92f194b75a5f5bcd546f9e22",
+      "extraction": "data/raw/A",
+      "note": "La correspondance small/medium/big et BD1–BD4 n'est pas supposée."
+    },
+    "B": {
+      "url": "https://nextcloud.ig.umons.ac.be/s/NgtNnPorCKy284w/download",
+      "archive_sha256": "4de33d01a7295df5b9dc55f172791ee61e26c86938f00b9571a1c5f233263bbb",
+      "extraction": "data/raw/B",
+      "note": "La correspondance small/medium/big et BD1–BD4 n'est pas supposée."
+    },
+    "C": {
+      "url": "https://nextcloud.ig.umons.ac.be/s/ewyofHrYqJGXA6t/download",
+      "archive_sha256": "91b2d9f5ec40bd643f91d96e25879a8f20499ec7bd3bff3806dfb61b4256ea9b",
+      "extraction": "data/raw/C",
+      "note": "La correspondance small/medium/big et BD1–BD4 n'est pas supposée."
+    },
+    "D": {
+      "url": "https://nextcloud.ig.umons.ac.be/s/cjYmYD7Nyd5dqjq/download",
+      "archive_sha256": "8370b80499f383ebaacfb7a3867d92177b6d180fa50d0c31c0cba87d7dd19df6",
+      "extraction": "data/raw/D",
+      "note": "La correspondance small/medium/big et BD1–BD4 n'est pas supposée."
+    },
+    "small": {
+      "url": "https://nextcloud.ig.umons.ac.be/s/QwcEbKEfKmaPrJG/download",
+      "archive_sha256": "e937117b800bac453da20d94c7ea3f2c7abe42ebac15f6dc6d83715c6c712d50",
+      "extraction": "data/raw/small",
+      "note": "La correspondance small/medium/big et BD1–BD4 n'est pas supposée."
+    },
+    "test": {
+      "url": "https://nextcloud.ig.umons.ac.be/s/GTf7wcpCFraPzxB/download/test.zip",
+      "archive_sha256": "559a1bcaab0c316be2dbc662327bde96c3fb212b8ee22a7d5ff6494e17b0942a",
+      "extraction": "data/raw/test",
+      "note": "La correspondance small/medium/big et BD1–BD4 n'est pas supposée."
+    },
+    "kaggle": {
+      "url": "https://nextcloud.ig.umons.ac.be/s/WZkFNoqLGcgXmE9/download",
+      "archive_sha256": "94d1537cde5ebb07890198b4ef627eb5716f1d5a559b8f03c9f800579ea7f2bf",
+      "extraction": "data/raw/kaggle",
+      "note": "La correspondance small/medium/big et BD1–BD4 n'est pas supposée."
+    }
+  }
+}

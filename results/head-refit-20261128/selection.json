@@ -1,0 +1,1004 @@
+{
+  "selected": {
+    "name": "reference",
+    "validation": {
+      "clean": {
+        "accuracy": 0.9933333333333333,
+        "macro_f1": 0.9933332499979167,
+        "loss": 0.030680809170007706,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            99,
+            1
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          },
+          "start_fire": {
+            "precision": 0.99,
+            "recall": 0.99,
+            "f1": 0.99
+          }
+        }
+      },
+      "low_contrast": {
+        "accuracy": 0.99,
+        "macro_f1": 0.9900318463825655,
+        "loss": 0.04667973890900612,
+        "confusion": [
+          [
+            99,
+            0,
+            1
+          ],
+          [
+            0,
+            98,
+            2
+          ],
+          [
+            0,
+            0,
+            100
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 0.98,
+            "f1": 0.98989898989899
+          },
+          "start_fire": {
+            "precision": 0.970873786407767,
+            "recall": 1.0,
+            "f1": 0.9852216748768473
+          }
+        }
+      },
+      "low_detail": {
+        "accuracy": 0.9833333333333333,
+        "macro_f1": 0.9833333333333334,
+        "loss": 0.08178329467773438,
+        "confusion": [
+          [
+            99,
+            0,
+            1
+          ],
+          [
+            1,
+            98,
+            1
+          ],
+          [
+            0,
+            2,
+            98
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.99,
+            "recall": 0.99,
+            "f1": 0.99
+          },
+          "no_fire": {
+            "precision": 0.98,
+            "recall": 0.98,
+            "f1": 0.98
+          },
+          "start_fire": {
+            "precision": 0.98,
+            "recall": 0.98,
+            "f1": 0.98
+          }
+        }
+      }
+    },
+    "stress_macro_f1": 0.9866825898579494
+  },
+  "candidates": [
+    {
+      "name": "reference",
+      "validation": {
+        "clean": {
+          "accuracy": 0.9933333333333333,
+          "macro_f1": 0.9933332499979167,
+          "loss": 0.030680809170007706,
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              0,
+              99,
+              1
+            ],
+            [
+              1,
+              0,
+              99
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "start_fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            }
+          }
+        },
+        "low_contrast": {
+          "accuracy": 0.99,
+          "macro_f1": 0.9900318463825655,
+          "loss": 0.04667973890900612,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              0,
+              98,
+              2
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.98,
+              "f1": 0.98989898989899
+            },
+            "start_fire": {
+              "precision": 0.970873786407767,
+              "recall": 1.0,
+              "f1": 0.9852216748768473
+            }
+          }
+        },
+        "low_detail": {
+          "accuracy": 0.9833333333333333,
+          "macro_f1": 0.9833333333333334,
+          "loss": 0.08178329467773438,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              1,
+              98,
+              1
+            ],
+            [
+              0,
+              2,
+              98
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            },
+            "no_fire": {
+              "precision": 0.98,
+              "recall": 0.98,
+              "f1": 0.98
+            },
+            "start_fire": {
+              "precision": 0.98,
+              "recall": 0.98,
+              "f1": 0.98
+            }
+          }
+        }
+      },
+      "stress_macro_f1": 0.9866825898579494
+    },
+    {
+      "name": "penalty-0.1-smoke-1.0",
+      "penalty": 0.1,
+      "smoke_weight": 1.0,
+      "validation": {
+        "clean": {
+          "accuracy": 0.9933333333333333,
+          "macro_f1": 0.9933332499979167,
+          "loss": 0.02458217553794384,
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              0,
+              99,
+              1
+            ],
+            [
+              1,
+              0,
+              99
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "start_fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            }
+          }
+        },
+        "low_contrast": {
+          "accuracy": 0.99,
+          "macro_f1": 0.9900318463825655,
+          "loss": 0.03560921549797058,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              0,
+              98,
+              2
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.98,
+              "f1": 0.98989898989899
+            },
+            "start_fire": {
+              "precision": 0.970873786407767,
+              "recall": 1.0,
+              "f1": 0.9852216748768473
+            }
+          }
+        },
+        "low_detail": {
+          "accuracy": 0.9633333333333334,
+          "macro_f1": 0.9632085986962347,
+          "loss": 0.08958905935287476,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              1,
+              98,
+              1
+            ],
+            [
+              1,
+              7,
+              92
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9801980198019802,
+              "recall": 0.99,
+              "f1": 0.9850746268656716
+            },
+            "no_fire": {
+              "precision": 0.9333333333333333,
+              "recall": 0.98,
+              "f1": 0.9560975609756097
+            },
+            "start_fire": {
+              "precision": 0.9787234042553191,
+              "recall": 0.92,
+              "f1": 0.9484536082474226
+            }
+          }
+        }
+      },
+      "stress_macro_f1": 0.9766202225394001
+    },
+    {
+      "name": "penalty-0.1-smoke-1.25",
+      "penalty": 0.1,
+      "smoke_weight": 1.25,
+      "validation": {
+        "clean": {
+          "accuracy": 0.9933333333333333,
+          "macro_f1": 0.9933332499979167,
+          "loss": 0.023965727537870407,
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              0,
+              99,
+              1
+            ],
+            [
+              1,
+              0,
+              99
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "start_fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            }
+          }
+        },
+        "low_contrast": {
+          "accuracy": 0.99,
+          "macro_f1": 0.9900318463825655,
+          "loss": 0.03707113862037659,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              0,
+              98,
+              2
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.98,
+              "f1": 0.98989898989899
+            },
+            "start_fire": {
+              "precision": 0.970873786407767,
+              "recall": 1.0,
+              "f1": 0.9852216748768473
+            }
+          }
+        },
+        "low_detail": {
+          "accuracy": 0.9666666666666667,
+          "macro_f1": 0.9665683648124386,
+          "loss": 0.08455101400613785,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              1,
+              98,
+              1
+            ],
+            [
+              1,
+              6,
+              93
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9801980198019802,
+              "recall": 0.99,
+              "f1": 0.9850746268656716
+            },
+            "no_fire": {
+              "precision": 0.9423076923076923,
+              "recall": 0.98,
+              "f1": 0.9607843137254902
+            },
+            "start_fire": {
+              "precision": 0.9789473684210527,
+              "recall": 0.93,
+              "f1": 0.9538461538461539
+            }
+          }
+        }
+      },
+      "stress_macro_f1": 0.978300105597502
+    },
+    {
+      "name": "penalty-1.0-smoke-1.0",
+      "penalty": 1.0,
+      "smoke_weight": 1.0,
+      "validation": {
+        "clean": {
+          "accuracy": 0.9933333333333333,
+          "macro_f1": 0.9933332499979167,
+          "loss": 0.029445219784975052,
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              0,
+              99,
+              1
+            ],
+            [
+              1,
+              0,
+              99
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "start_fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            }
+          }
+        },
+        "low_contrast": {
+          "accuracy": 0.99,
+          "macro_f1": 0.9900318463825655,
+          "loss": 0.04235559329390526,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              0,
+              98,
+              2
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.98,
+              "f1": 0.98989898989899
+            },
+            "start_fire": {
+              "precision": 0.970873786407767,
+              "recall": 1.0,
+              "f1": 0.9852216748768473
+            }
+          }
+        },
+        "low_detail": {
+          "accuracy": 0.9733333333333334,
+          "macro_f1": 0.9733280821518174,
+          "loss": 0.08743231743574142,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              1,
+              98,
+              1
+            ],
+            [
+              0,
+              5,
+              95
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            },
+            "no_fire": {
+              "precision": 0.9514563106796117,
+              "recall": 0.98,
+              "f1": 0.9655172413793104
+            },
+            "start_fire": {
+              "precision": 0.979381443298969,
+              "recall": 0.95,
+              "f1": 0.9644670050761421
+            }
+          }
+        }
+      },
+      "stress_macro_f1": 0.9816799642671914
+    },
+    {
+      "name": "penalty-1.0-smoke-1.25",
+      "penalty": 1.0,
+      "smoke_weight": 1.25,
+      "validation": {
+        "clean": {
+          "accuracy": 0.9933333333333333,
+          "macro_f1": 0.9933332499979167,
+          "loss": 0.029212385416030884,
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              0,
+              99,
+              1
+            ],
+            [
+              1,
+              0,
+              99
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "start_fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            }
+          }
+        },
+        "low_contrast": {
+          "accuracy": 0.99,
+          "macro_f1": 0.9900318463825655,
+          "loss": 0.04345366731286049,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              0,
+              98,
+              2
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.98,
+              "f1": 0.98989898989899
+            },
+            "start_fire": {
+              "precision": 0.970873786407767,
+              "recall": 1.0,
+              "f1": 0.9852216748768473
+            }
+          }
+        },
+        "low_detail": {
+          "accuracy": 0.9766666666666667,
+          "macro_f1": 0.9766646664666466,
+          "loss": 0.08489197492599487,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              1,
+              98,
+              1
+            ],
+            [
+              0,
+              4,
+              96
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            },
+            "no_fire": {
+              "precision": 0.9607843137254902,
+              "recall": 0.98,
+              "f1": 0.9702970297029702
+            },
+            "start_fire": {
+              "precision": 0.9795918367346939,
+              "recall": 0.96,
+              "f1": 0.9696969696969697
+            }
+          }
+        }
+      },
+      "stress_macro_f1": 0.9833482564246061
+    },
+    {
+      "name": "penalty-10.0-smoke-1.0",
+      "penalty": 10.0,
+      "smoke_weight": 1.0,
+      "validation": {
+        "clean": {
+          "accuracy": 0.9933333333333333,
+          "macro_f1": 0.9933332499979167,
+          "loss": 0.030468514189124107,
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              0,
+              99,
+              1
+            ],
+            [
+              1,
+              0,
+              99
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "start_fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            }
+          }
+        },
+        "low_contrast": {
+          "accuracy": 0.99,
+          "macro_f1": 0.9900318463825655,
+          "loss": 0.04575695842504501,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              0,
+              98,
+              2
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.98,
+              "f1": 0.98989898989899
+            },
+            "start_fire": {
+              "precision": 0.970873786407767,
+              "recall": 1.0,
+              "f1": 0.9852216748768473
+            }
+          }
+        },
+        "low_detail": {
+          "accuracy": 0.98,
+          "macro_f1": 0.9799995833229164,
+          "loss": 0.08292342722415924,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              1,
+              98,
+              1
+            ],
+            [
+              0,
+              3,
+              97
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            },
+            "no_fire": {
+              "precision": 0.9702970297029703,
+              "recall": 0.98,
+              "f1": 0.9751243781094527
+            },
+            "start_fire": {
+              "precision": 0.9797979797979798,
+              "recall": 0.97,
+              "f1": 0.9748743718592964
+            }
+          }
+        }
+      },
+      "stress_macro_f1": 0.985015714852741
+    },
+    {
+      "name": "penalty-10.0-smoke-1.25",
+      "penalty": 10.0,
+      "smoke_weight": 1.25,
+      "validation": {
+        "clean": {
+          "accuracy": 0.9933333333333333,
+          "macro_f1": 0.9933332499979167,
+          "loss": 0.03046591393649578,
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              0,
+              99,
+              1
+            ],
+            [
+              1,
+              0,
+              99
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "start_fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            }
+          }
+        },
+        "low_contrast": {
+          "accuracy": 0.99,
+          "macro_f1": 0.9900318463825655,
+          "loss": 0.046030640602111816,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              0,
+              98,
+              2
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 1.0,
+              "recall": 0.99,
+              "f1": 0.9949748743718593
+            },
+            "no_fire": {
+              "precision": 1.0,
+              "recall": 0.98,
+              "f1": 0.98989898989899
+            },
+            "start_fire": {
+              "precision": 0.970873786407767,
+              "recall": 1.0,
+              "f1": 0.9852216748768473
+            }
+          }
+        },
+        "low_detail": {
+          "accuracy": 0.98,
+          "macro_f1": 0.9799995833229164,
+          "loss": 0.08248231559991837,
+          "confusion": [
+            [
+              99,
+              0,
+              1
+            ],
+            [
+              1,
+              98,
+              1
+            ],
+            [
+              0,
+              3,
+              97
+            ]
+          ],
+          "per_class": {
+            "fire": {
+              "precision": 0.99,
+              "recall": 0.99,
+              "f1": 0.99
+            },
+            "no_fire": {
+              "precision": 0.9702970297029703,
+              "recall": 0.98,
+              "f1": 0.9751243781094527
+            },
+            "start_fire": {
+              "precision": 0.9797979797979798,
+              "recall": 0.97,
+              "f1": 0.9748743718592964
+            }
+          }
+        }
+      },
+      "stress_macro_f1": 0.985015714852741
+    }
+  ],
+  "training_rows": 4057,
+  "parent_sha256": "af271069a0f7c6a372a52e131debd00e7e3de63325b3de2e391157020e1bc332",
+  "validation_id": "8a134ac47d4840acde355331355f1fd42a71f9c76eb536f754d92eabd1484727",
+  "rule": "No loss of clean validation accuracy. Maximize mean macro-F1 across two fixed perturbations; evaluate local test after selection."
+}

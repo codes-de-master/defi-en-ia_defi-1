@@ -63,6 +63,8 @@ def main():
     p.add_argument("--source", required=True)
     p.add_argument("--output", required=True)
     p.add_argument("--device", default="auto")
+    p.add_argument("--max-width", type=int, help="Largeur maximale de la vidéo annotée")
+    p.add_argument("--batch-size", type=int, default=1, help="Nombre d’images traitées ensemble")
     p = sub.add_parser("vlm")
     p.add_argument("--source", required=True)
     p.add_argument("--output", required=True)
@@ -107,7 +109,7 @@ def main():
             submission(args.model, args.folder, args.output, args.expected, args.device)
         elif cmd == "video":
             from .media import video
-            print(json.dumps(video(args.model, args.source, args.output, args.device), indent=2))
+            print(json.dumps(video(args.model, args.source, args.output, args.device, args.max_width, args.batch_size), indent=2))
         elif cmd == "vlm":
             from .media import describe
             print(json.dumps(describe(args.source, args.output, args.start, args.seconds, args.model_id, args.max_new_tokens), indent=2, ensure_ascii=False))

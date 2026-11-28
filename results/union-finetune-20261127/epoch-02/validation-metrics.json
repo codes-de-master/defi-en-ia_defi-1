@@ -1,0 +1,56 @@
+{
+  "loss": 0.022458121358261755,
+  "accuracy": 0.9966666666666667,
+  "n": 300,
+  "classes": [
+    "fire",
+    "no_fire",
+    "start_fire"
+  ],
+  "confusion_matrix": [
+    [
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      100,
+      0
+    ],
+    [
+      1,
+      0,
+      99
+    ]
+  ],
+  "per_class": {
+    "fire": {
+      "precision": 0.9900990099009901,
+      "recall": 1.0,
+      "f1": 0.9950248756218906,
+      "support": 100
+    },
+    "no_fire": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 100
+    },
+    "start_fire": {
+      "precision": 1.0,
+      "recall": 0.99,
+      "f1": 0.9949748743718593,
+      "support": 100
+    }
+  },
+  "forward_ms_per_image": 48.12218596634921,
+  "timing_note": "Forward seul, batch configuré, après échauffement ; exclut lecture et prétraitement.",
+  "batch_size": 8,
+  "device": "mps:0",
+  "macro_f1": 0.9966665833312499,
+  "balanced_accuracy": 0.9966666666666667,
+  "manifest_id": "edecbdb8231c2c743ee988aa9157ccb1626675522a392b3ba30e65d20cc40ae1",
+  "model": "convnextv2_tiny",
+  "split": "val"
+}

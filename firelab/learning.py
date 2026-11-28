@@ -276,7 +276,22 @@ def train(config, run, manifest_path, train_root=None, test_root=None):
     loggers = [csv_logger]
     if config["wandb"]:
         loggers.append(WandbLogger(project=config["project"], name=run.name, save_dir=str(run), config=config))
-    model = FireClassifier(config)
+    initialization = config.get("initialize_from")
+    model = FireClassifier(config, initialize_weights=not initialization)
+    trained_hashes = {row["sha256"] for row in manifest["rows"] if row["split"] == "train"}
+    if initialization:
+        from .data import sha256
+        donor, artifact = load_artifact(initialization, "cpu")
+        if artifact["model_name"] != config["model"] or artifact["preprocessing"] != spec:
+            raise ValueError("Architecture ou prétraitement incompatibles avec les poids initiaux.")
+        held_out = {row["sha256"] for row in manifest["rows"] if row["split"] in {"val", "test"}}
+        if held_out.intersection(artifact["trained_sha256"]):
+            raise ValueError("Les poids initiaux ont vu des images de validation ou de test.")
+        trained_hashes.update(artifact["trained_sha256"])
+        model.model.load_state_dict(donor.state_dict())
+        save_json(run / "initialization.json", {"path": str(initialization), "sha256": sha256(initialization),
+                                               "manifest_id": artifact["manifest_id"]})
+        del donor, artifact
     trainer = pl.Trainer(max_epochs=config["epochs"], accelerator=config["accelerator"], devices=1,
                          callbacks=[checkpoint, EarlyStopping(monitor="val_loss", mode="min", patience=config["patience"])],
                          logger=loggers, deterministic=True, log_every_n_steps=1,
@@ -295,7 +310,7 @@ def train(config, run, manifest_path, train_root=None, test_root=None):
     artifact = {"format_version": 1, "model_name": config["model"], "classes": CLASSES,
                 "preprocessing": spec, "config": config, "manifest_id": manifest["id"],
                 "state_dict": model.model.state_dict(),
-                "trained_sha256": [r["sha256"] for r in manifest["rows"] if r["split"] == "train"]}
+                "trained_sha256": sorted(trained_hashes)}
     torch.save(artifact, run / "model.pth")
     # Recharge réellement l'artefact autonome avant l'évaluation.
     restored, artifact = load_artifact(run / "model.pth", "cpu")

@@ -1,0 +1,128 @@
+{
+  "competition": "hands-on-ai-umons-2026-2027",
+  "date_local": "2026-11-28",
+  "account": "C-Pixel",
+  "quota_before": 18,
+  "quota_after": 5,
+  "public_score_before": 0.98,
+  "public_rank_before": 7,
+  "public_score_after": 0.985,
+  "public_rank_after": 5,
+  "entries_after": 33,
+  "private_score": null,
+  "submissions": [
+    {
+      "candidate": "edge-50",
+      "public_score": 0.965,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 18,
+      "submission_sha256": "9769670205e37a1a67ff158f527a1f2c57727f392f7e1ef900b2bffd660abe80"
+    },
+    {
+      "candidate": "adapt1-25",
+      "public_score": 0.98,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 17,
+      "submission_sha256": "63b1b9a323451b5ecd4217a790d3b2f488baf7a10a633ec0c96e6101ffc99453"
+    },
+    {
+      "candidate": "adapt-geometric",
+      "public_score": 0.97,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 16,
+      "submission_sha256": "d7f1ef31c228c99b6b7a68f5035f43902cc26fd2924f3d1dadb1702f46485f42"
+    },
+    {
+      "candidate": "adapt2-40",
+      "public_score": 0.975,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 15,
+      "submission_sha256": "c77149a1b7a2ce8e888c1338825f196085c0a2d0dccecae11da2cbd254133969"
+    },
+    {
+      "candidate": "crop-75",
+      "public_score": 0.975,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 14,
+      "submission_sha256": "a9a7956ab58b5e17102f04f641fa7015418eba7279d97d59f95aa88fdde09e3f"
+    },
+    {
+      "candidate": "scale256-50",
+      "public_score": 0.975,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 13,
+      "submission_sha256": "0e5f125a59bf793f12c0952aedfeb137d14170584c3ebf16333df5d984d25764"
+    },
+    {
+      "candidate": "multiscale-geometry",
+      "public_score": 0.97,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 12,
+      "submission_sha256": "e3150ac98092eab1cb5819c6003f6015167af8f94d21d5edb8cd1f6088f7af8a"
+    },
+    {
+      "candidate": "inner-50",
+      "public_score": 0.98,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 11,
+      "submission_sha256": "ea5caf8755146d31114bf42d0d355c58046756a3e98a15f64b811636211893b1"
+    },
+    {
+      "candidate": "mix-incumbents-75",
+      "public_score": 0.985,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 10,
+      "submission_sha256": "cb3078404f5e83e2d3dca89ab020a7ac119a506e85a3f54e9645812174134994"
+    },
+    {
+      "candidate": "adapt1-corners-100",
+      "public_score": 0.965,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 9,
+      "submission_sha256": "07d6be9bf56728c19eb2420b72c1fdf171907b05070ed83c836236809aeb1da9"
+    },
+    {
+      "candidate": "adapt2-corners-40",
+      "public_score": 0.975,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 8,
+      "submission_sha256": "fa79caf51b8a1ace1f1e4326692006f95cd9767d81ff4f67f8a352d973f50350"
+    },
+    {
+      "candidate": "adapt1-40",
+      "public_score": 0.97,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 7,
+      "submission_sha256": "118dea12b4313e0af9e39593ea09792eae893f3891cf57787ff44e551cf74e49"
+    },
+    {
+      "candidate": "scale256-75",
+      "public_score": 0.975,
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "quota_before": 6,
+      "submission_sha256": "1be48f6a7cad9649ed83efc0f2e06bf469435aba9bf2829a01312b677c681802"
+    }
+  ],
+  "winner": {
+    "candidate": "mix-incumbents-75",
+    "weights": {
+      "reference": 0.25,
+      "corners": 0.75
+    },
+    "submission_sha256": "cb3078404f5e83e2d3dca89ab020a7ac119a506e85a3f54e9645812174134994",
+    "changed_vs_previous_winner": 2
+  }
+}

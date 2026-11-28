@@ -87,11 +87,11 @@
   },
   "report": {
     "file": "Rapport_Defi1_Theau_Pauwels.docx",
-    "pages": 9,
-    "render_visual_review": "passed; all 9 pages inspected after ensemble addition on 2026-11-27",
+    "pages": 11,
+    "render_visual_review": "Les sept sections du canevas et onze pages vérifiées. Trois liens vidéo vers la version GitHub.",
     "template_parts_preserved": true,
     "student_review": "pending",
-    "sha256": "c8ab10539a68d81be818507c993e03cf4984525b417e890068156df0d4973537",
+    "sha256": "38e9bc2b372142de9b103cb5a507f614e272b10a9eb65973abf4466953b78998",
     "authors": [
       "Théau Pauwels",
       "Alexis Michel"
@@ -126,5 +126,17 @@
       "evidence": "Observed in signed-in Kaggle browser UI: Complete, public score 0.880; leaderboard 23 C-Pixel, 0.880, 2 entries; new personal best.",
       "leaderboard_url": "https://www.kaggle.com/competitions/hands-on-ai-umons-2026-2027/leaderboard"
     }
+  },
+  "kaggle_final": {
+    "public_score": 0.985,
+    "public_rank": 5,
+    "record": "results/top5-search-20261128/kaggle-results.json",
+    "sha256": "cb3078404f5e83e2d3dca89ab020a7ac119a506e85a3f54e9645812174134994"
+  },
+  "supplementary_study": {
+    "hyperparameters": "results/complements-20261128/optuna/summary.json",
+    "activation_maps": "results/complements-20261128/activations-affinage/activations.json",
+    "video": "results/complements-20261128/video/summary.json",
+    "kaggle_selection": "Validation prioritaire, filtre et départage par test local, choix final par score public."
   }
 }

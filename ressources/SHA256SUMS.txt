@@ -1,0 +1,2 @@
+cba47fafbfaa2896d8520b946889075bffd19797cb11a6f4c80fa23ceb70c2e7  02_Modeles_etude_initiale.zip
+a6a95e47b0cdebc4aeae8ac5f3218275535d74d3d0f8e4431c89eafa0f87b039  03_Modeles_affines_donnees_videos.zip

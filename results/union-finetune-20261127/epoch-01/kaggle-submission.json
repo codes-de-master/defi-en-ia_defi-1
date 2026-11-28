@@ -1,0 +1,22 @@
+{
+  "competition": "hands-on-ai-umons-2026-2027",
+  "account": "C-Pixel",
+  "date_local": "2026-11-27",
+  "status": "Complete",
+  "public_score": 0.925,
+  "public_rank": 21,
+  "ranked_teams": 24,
+  "previous_public_score": 0.88,
+  "previous_public_rank": 23,
+  "epoch": 1,
+  "training_images": 4057,
+  "validation_correct": 298,
+  "validation_total": 300,
+  "test_correct": 191,
+  "test_total": 226,
+  "manifest_id": "edecbdb8231c2c743ee988aa9157ccb1626675522a392b3ba30e65d20cc40ae1",
+  "submission_sha256": "f828e6882cf210775725304258f9eb56e5a7c56b245056e9b590fe6121467e93",
+  "checkpoint_sha256": "8050c6db7c3f5acdca821c0055875c52711e576342b085fad69c16c4646a4253",
+  "private_score": null,
+  "leaderboard_url": "https://www.kaggle.com/competitions/hands-on-ai-umons-2026-2027/leaderboard"
+}

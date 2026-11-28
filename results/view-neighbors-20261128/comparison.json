@@ -1,0 +1,2041 @@
+{
+  "selected": [
+    {
+      "name": "neighbor-04",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.5,
+        "knn7": 0.5
+      },
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "loss": 0.006739339054192393,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            0,
+            0,
+            100
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8893805309734514,
+        "macro_f1": 0.8244176302999833,
+        "loss": 0.49494987842601557,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            121,
+            0
+          ],
+          [
+            3,
+            12,
+            67
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.9029850746268657,
+            "recall": 0.9603174603174603,
+            "f1": 0.9307692307692308
+          },
+          "start_fire": {
+            "precision": 0.9436619718309859,
+            "recall": 0.8170731707317073,
+            "f1": 0.8758169934640523
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 3,
+      "submission_sha256": "cce00846c9e5021ff857b0a0ce218d726a68aa0638156d85fd6ef8b93070651f"
+    },
+    {
+      "name": "offset-06",
+      "family": "offset",
+      "weights": {
+        "reference": 0.0,
+        "offset": 1.0
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.01386919449883953,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8584070796460177,
+        "macro_f1": 0.7920919117494792,
+        "loss": 0.4956618985716606,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            4,
+            15,
+            63
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5652173913043478,
+            "recall": 0.7222222222222222,
+            "f1": 0.6341463414634146
+          },
+          "no_fire": {
+            "precision": 0.8805970149253731,
+            "recall": 0.9365079365079365,
+            "f1": 0.9076923076923077
+          },
+          "start_fire": {
+            "precision": 0.9130434782608695,
+            "recall": 0.7682926829268293,
+            "f1": 0.8344370860927153
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 3,
+      "submission_sha256": "6ceb88335d82092bf5c3157b38a92c7173cca7031be2b32b9130dfe1a848b6cc"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "neighbor-04",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.5,
+        "knn7": 0.5
+      },
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "loss": 0.006739339054192393,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            0,
+            0,
+            100
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8893805309734514,
+        "macro_f1": 0.8244176302999833,
+        "loss": 0.49494987842601557,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            121,
+            0
+          ],
+          [
+            3,
+            12,
+            67
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.9029850746268657,
+            "recall": 0.9603174603174603,
+            "f1": 0.9307692307692308
+          },
+          "start_fire": {
+            "precision": 0.9436619718309859,
+            "recall": 0.8170731707317073,
+            "f1": 0.8758169934640523
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 3,
+      "submission_sha256": "cce00846c9e5021ff857b0a0ce218d726a68aa0638156d85fd6ef8b93070651f"
+    },
+    {
+      "name": "neighbor-05",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.35,
+        "knn7": 0.65
+      },
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "loss": 0.004967983745784739,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            0,
+            0,
+            100
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8849557522123894,
+        "macro_f1": 0.8211458211458211,
+        "loss": 0.5211419392788014,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            120,
+            1
+          ],
+          [
+            3,
+            12,
+            67
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.9022556390977443,
+            "recall": 0.9523809523809523,
+            "f1": 0.9266409266409266
+          },
+          "start_fire": {
+            "precision": 0.9305555555555556,
+            "recall": 0.8170731707317073,
+            "f1": 0.8701298701298701
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 5
+    },
+    {
+      "name": "neighbor-06",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.0,
+        "knn7": 1.0
+      },
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "loss": 0.0013864215709125222,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            0,
+            0,
+            100
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8716814159292036,
+        "macro_f1": 0.8116688116688117,
+        "loss": 2.7516020332190627,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            2,
+            14,
+            66
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.8872180451127819,
+            "recall": 0.9365079365079365,
+            "f1": 0.9111969111969112
+          },
+          "start_fire": {
+            "precision": 0.9166666666666666,
+            "recall": 0.8048780487804879,
+            "f1": 0.8571428571428571
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 10
+    },
+    {
+      "name": "neighbor-12",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.0,
+        "knn19": 1.0
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.006874772795489266,
+        "confusion": [
+          [
+            99,
+            0,
+            1
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            0,
+            0,
+            100
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8805309734513275,
+        "macro_f1": 0.8217632566294744,
+        "loss": 1.9930223489603904,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            121,
+            0
+          ],
+          [
+            2,
+            15,
+            65
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.65,
+            "recall": 0.7222222222222222,
+            "f1": 0.6842105263157895
+          },
+          "no_fire": {
+            "precision": 0.8832116788321168,
+            "recall": 0.9603174603174603,
+            "f1": 0.920152091254753
+          },
+          "start_fire": {
+            "precision": 0.9420289855072463,
+            "recall": 0.7926829268292683,
+            "f1": 0.8609271523178808
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 8
+    },
+    {
+      "name": "neighbor-11",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.35,
+        "knn19": 0.65
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.008775506527666312,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8849557522123894,
+        "macro_f1": 0.8207635948107818,
+        "loss": 0.5090780782831474,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            121,
+            0
+          ],
+          [
+            3,
+            13,
+            66
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.8962962962962963,
+            "recall": 0.9603174603174603,
+            "f1": 0.9272030651340996
+          },
+          "start_fire": {
+            "precision": 0.9428571428571428,
+            "recall": 0.8048780487804879,
+            "f1": 0.868421052631579
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 5
+    },
+    {
+      "name": "neighbor-10",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.5,
+        "knn19": 0.5
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.009850719215984427,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8849557522123894,
+        "macro_f1": 0.8207635948107818,
+        "loss": 0.48852860536072995,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            121,
+            0
+          ],
+          [
+            3,
+            13,
+            66
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.8962962962962963,
+            "recall": 0.9603174603174603,
+            "f1": 0.9272030651340996
+          },
+          "start_fire": {
+            "precision": 0.9428571428571428,
+            "recall": 0.8048780487804879,
+            "f1": 0.868421052631579
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 3
+    },
+    {
+      "name": "neighbor-09",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.65,
+        "knn19": 0.35
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.0111130878323639,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8849557522123894,
+        "macro_f1": 0.8207635948107818,
+        "loss": 0.4761935051258328,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            121,
+            0
+          ],
+          [
+            3,
+            13,
+            66
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.8962962962962963,
+            "recall": 0.9603174603174603,
+            "f1": 0.9272030651340996
+          },
+          "start_fire": {
+            "precision": 0.9428571428571428,
+            "recall": 0.8048780487804879,
+            "f1": 0.868421052631579
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 3
+    },
+    {
+      "name": "neighbor-03",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.65,
+        "knn7": 0.35
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.00872556507703749,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8805309734513275,
+        "macro_f1": 0.8170859803739839,
+        "loss": 0.4792982258299518,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            121,
+            0
+          ],
+          [
+            3,
+            14,
+            65
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.8897058823529411,
+            "recall": 0.9603174603174603,
+            "f1": 0.9236641221374045
+          },
+          "start_fire": {
+            "precision": 0.9420289855072463,
+            "recall": 0.7926829268292683,
+            "f1": 0.8609271523178808
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 3
+    },
+    {
+      "name": "combined-03",
+      "family": "combined",
+      "weights": {
+        "reference": 0.30000000000000004,
+        "knn19": 0.35,
+        "offset": 0.35
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.010906407365660127,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8805309734513275,
+        "macro_f1": 0.8170859803739839,
+        "loss": 0.4762284086863273,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            121,
+            0
+          ],
+          [
+            3,
+            14,
+            65
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.8897058823529411,
+            "recall": 0.9603174603174603,
+            "f1": 0.9236641221374045
+          },
+          "start_fire": {
+            "precision": 0.9420289855072463,
+            "recall": 0.7926829268292683,
+            "f1": 0.8609271523178808
+          }
+        }
+      },
+      "duplicate": true,
+      "changed_vs_winner": 1
+    },
+    {
+      "name": "combined-02",
+      "family": "combined",
+      "weights": {
+        "reference": 0.4,
+        "knn19": 0.25,
+        "offset": 0.35
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.011800196396917826,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8761061946902655,
+        "macro_f1": 0.8138233514821538,
+        "loss": 0.4708017311111373,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            120,
+            1
+          ],
+          [
+            3,
+            14,
+            65
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1": 0.6666666666666666
+          },
+          "no_fire": {
+            "precision": 0.8888888888888888,
+            "recall": 0.9523809523809523,
+            "f1": 0.9195402298850575
+          },
+          "start_fire": {
+            "precision": 0.9285714285714286,
+            "recall": 0.7926829268292683,
+            "f1": 0.855263157894737
+          }
+        }
+      },
+      "duplicate": true,
+      "changed_vs_winner": 1
+    },
+    {
+      "name": "neighbor-02",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.75,
+        "knn7": 0.25
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.010222472716102177,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8761061946902655,
+        "macro_f1": 0.8105546723193783,
+        "loss": 0.4728730612231342,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            119,
+            1
+          ],
+          [
+            3,
+            13,
+            66
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5909090909090909,
+            "recall": 0.7222222222222222,
+            "f1": 0.65
+          },
+          "no_fire": {
+            "precision": 0.8947368421052632,
+            "recall": 0.9444444444444444,
+            "f1": 0.918918918918919
+          },
+          "start_fire": {
+            "precision": 0.9295774647887324,
+            "recall": 0.8048780487804879,
+            "f1": 0.8627450980392157
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 2
+    },
+    {
+      "name": "neighbor-08",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.75,
+        "knn19": 0.25
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.012085333054932134,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8761061946902655,
+        "macro_f1": 0.8105546723193783,
+        "loss": 0.47120855439549103,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            119,
+            1
+          ],
+          [
+            3,
+            13,
+            66
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5909090909090909,
+            "recall": 0.7222222222222222,
+            "f1": 0.65
+          },
+          "no_fire": {
+            "precision": 0.8947368421052632,
+            "recall": 0.9444444444444444,
+            "f1": 0.918918918918919
+          },
+          "start_fire": {
+            "precision": 0.9295774647887324,
+            "recall": 0.8048780487804879,
+            "f1": 0.8627450980392157
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 2
+    },
+    {
+      "name": "neighbor-07",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.85,
+        "knn19": 0.15
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.013196767522537366,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8716814159292036,
+        "macro_f1": 0.8072905131044665,
+        "loss": 0.4684306390566747,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            3,
+            13,
+            66
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5909090909090909,
+            "recall": 0.7222222222222222,
+            "f1": 0.65
+          },
+          "no_fire": {
+            "precision": 0.8939393939393939,
+            "recall": 0.9365079365079365,
+            "f1": 0.9147286821705426
+          },
+          "start_fire": {
+            "precision": 0.9166666666666666,
+            "recall": 0.8048780487804879,
+            "f1": 0.8571428571428571
+          }
+        }
+      },
+      "duplicate": true,
+      "changed_vs_winner": 1
+    },
+    {
+      "name": "offset-02",
+      "family": "offset",
+      "weights": {
+        "reference": 0.75,
+        "offset": 0.25
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.014760156527098136,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8672566371681416,
+        "macro_f1": 0.8024966261808366,
+        "loss": 0.4673558340591425,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            119,
+            2
+          ],
+          [
+            4,
+            14,
+            64
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5909090909090909,
+            "recall": 0.7222222222222222,
+            "f1": 0.65
+          },
+          "no_fire": {
+            "precision": 0.8880597014925373,
+            "recall": 0.9444444444444444,
+            "f1": 0.9153846153846154
+          },
+          "start_fire": {
+            "precision": 0.9142857142857143,
+            "recall": 0.7804878048780488,
+            "f1": 0.8421052631578947
+          }
+        }
+      },
+      "duplicate": true,
+      "changed_vs_winner": 0
+    },
+    {
+      "name": "offset-01",
+      "family": "offset",
+      "weights": {
+        "reference": 0.85,
+        "offset": 0.15
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.014944307737299352,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8672566371681416,
+        "macro_f1": 0.8024966261808366,
+        "loss": 0.46719875139402417,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            5,
+            119,
+            2
+          ],
+          [
+            4,
+            14,
+            64
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5909090909090909,
+            "recall": 0.7222222222222222,
+            "f1": 0.65
+          },
+          "no_fire": {
+            "precision": 0.8880597014925373,
+            "recall": 0.9444444444444444,
+            "f1": 0.9153846153846154
+          },
+          "start_fire": {
+            "precision": 0.9142857142857143,
+            "recall": 0.7804878048780488,
+            "f1": 0.8421052631578947
+          }
+        }
+      },
+      "duplicate": true,
+      "changed_vs_winner": 0
+    },
+    {
+      "name": "neighbor-01",
+      "family": "neighbor",
+      "weights": {
+        "reference": 0.85,
+        "knn7": 0.15
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.011931797139201767,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8672566371681416,
+        "macro_f1": 0.7995160754161121,
+        "loss": 0.4691140837723964,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            4,
+            13,
+            65
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5652173913043478,
+            "recall": 0.7222222222222222,
+            "f1": 0.6341463414634146
+          },
+          "no_fire": {
+            "precision": 0.8939393939393939,
+            "recall": 0.9365079365079365,
+            "f1": 0.9147286821705426
+          },
+          "start_fire": {
+            "precision": 0.9154929577464789,
+            "recall": 0.7926829268292683,
+            "f1": 0.8496732026143791
+          }
+        }
+      },
+      "duplicate": true,
+      "changed_vs_winner": 1
+    },
+    {
+      "name": "combined-01",
+      "family": "combined",
+      "weights": {
+        "reference": 0.5,
+        "knn19": 0.15,
+        "offset": 0.35
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.012803888077877908,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8628318584070797,
+        "macro_f1": 0.7958161719394069,
+        "loss": 0.46791498347504595,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            4,
+            14,
+            64
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5652173913043478,
+            "recall": 0.7222222222222222,
+            "f1": 0.6341463414634146
+          },
+          "no_fire": {
+            "precision": 0.8872180451127819,
+            "recall": 0.9365079365079365,
+            "f1": 0.9111969111969112
+          },
+          "start_fire": {
+            "precision": 0.9142857142857143,
+            "recall": 0.7804878048780488,
+            "f1": 0.8421052631578947
+          }
+        }
+      },
+      "duplicate": true,
+      "changed_vs_winner": 1
+    },
+    {
+      "name": "offset-03",
+      "family": "offset",
+      "weights": {
+        "reference": 0.6,
+        "offset": 0.4
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.014518798911949389,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8628318584070797,
+        "macro_f1": 0.7958161719394069,
+        "loss": 0.46879868086081755,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            4,
+            14,
+            64
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5652173913043478,
+            "recall": 0.7222222222222222,
+            "f1": 0.6341463414634146
+          },
+          "no_fire": {
+            "precision": 0.8872180451127819,
+            "recall": 0.9365079365079365,
+            "f1": 0.9111969111969112
+          },
+          "start_fire": {
+            "precision": 0.9142857142857143,
+            "recall": 0.7804878048780488,
+            "f1": 0.8421052631578947
+          }
+        }
+      },
+      "duplicate": true,
+      "changed_vs_winner": 0
+    },
+    {
+      "name": "offset-06",
+      "family": "offset",
+      "weights": {
+        "reference": 0.0,
+        "offset": 1.0
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.01386919449883953,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8584070796460177,
+        "macro_f1": 0.7920919117494792,
+        "loss": 0.4956618985716606,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            4,
+            15,
+            63
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5652173913043478,
+            "recall": 0.7222222222222222,
+            "f1": 0.6341463414634146
+          },
+          "no_fire": {
+            "precision": 0.8805970149253731,
+            "recall": 0.9365079365079365,
+            "f1": 0.9076923076923077
+          },
+          "start_fire": {
+            "precision": 0.9130434782608695,
+            "recall": 0.7682926829268293,
+            "f1": 0.8344370860927153
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 3,
+      "submission_sha256": "6ceb88335d82092bf5c3157b38a92c7173cca7031be2b32b9130dfe1a848b6cc"
+    },
+    {
+      "name": "offset-05",
+      "family": "offset",
+      "weights": {
+        "reference": 0.30000000000000004,
+        "offset": 0.7
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.014139102956907493,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8584070796460177,
+        "macro_f1": 0.7920919117494792,
+        "loss": 0.47634261893091784,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            4,
+            15,
+            63
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5652173913043478,
+            "recall": 0.7222222222222222,
+            "f1": 0.6341463414634146
+          },
+          "no_fire": {
+            "precision": 0.8805970149253731,
+            "recall": 0.9365079365079365,
+            "f1": 0.9076923076923077
+          },
+          "start_fire": {
+            "precision": 0.9130434782608695,
+            "recall": 0.7682926829268293,
+            "f1": 0.8344370860927153
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 2
+    },
+    {
+      "name": "offset-04",
+      "family": "offset",
+      "weights": {
+        "reference": 0.44999999999999996,
+        "offset": 0.55
+      },
+      "validation": {
+        "accuracy": 0.9966666666666667,
+        "macro_f1": 0.9966665833312499,
+        "loss": 0.014313447513819829,
+        "confusion": [
+          [
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            100,
+            0
+          ],
+          [
+            1,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "f1": 0.9950248756218906
+          },
+          "no_fire": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "start_fire": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593
+          }
+        }
+      },
+      "local_test": {
+        "accuracy": 0.8539823008849557,
+        "macro_f1": 0.7883425225056849,
+        "loss": 0.47171094504731975,
+        "confusion": [
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            118,
+            2
+          ],
+          [
+            4,
+            16,
+            62
+          ]
+        ],
+        "per_class": {
+          "fire": {
+            "precision": 0.5652173913043478,
+            "recall": 0.7222222222222222,
+            "f1": 0.6341463414634146
+          },
+          "no_fire": {
+            "precision": 0.8740740740740741,
+            "recall": 0.9365079365079365,
+            "f1": 0.9042145593869733
+          },
+          "start_fire": {
+            "precision": 0.9117647058823529,
+            "recall": 0.7560975609756098,
+            "f1": 0.8266666666666665
+          }
+        }
+      },
+      "duplicate": false,
+      "changed_vs_winner": 1
+    }
+  ],
+  "checkpoint_sha256": "9d9c6dcdc00f0a227e11b04767b3dbc8046193d0cb7a9e68812aa7b0def89dfd",
+  "train_rows": 4057,
+  "validation_id": "8a134ac47d4840acde355331355f1fd42a71f9c76eb536f754d92eabd1484727",
+  "rule": "Select distinct, locally competitive vectors from different recipe families, ranked by validation macro-F1 and local macro-F1. Neighbor labels come only from training."
+}

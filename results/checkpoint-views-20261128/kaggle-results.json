@@ -1,0 +1,91 @@
+{
+  "competition": "hands-on-ai-umons-2026-2027",
+  "date_local": "2026-11-28",
+  "account": "C-Pixel",
+  "daily_quota_before": 15,
+  "daily_quota_after": 5,
+  "entries": 15,
+  "public_rank": 7,
+  "ranked_teams": 24,
+  "public_baseline": 0.925,
+  "public_epoch3": 0.975,
+  "submissions": [
+    {
+      "candidate": "epoch3-zoom",
+      "status": "Complete",
+      "public_score": 0.975,
+      "submission_sha256": "b695085cf8d13eb328ec9bb1d6abd5967a260b284ea4440613b0ff30bcc7e0fa",
+      "changed_vs_epoch3": 3
+    },
+    {
+      "candidate": "epoch3-views",
+      "status": "Complete",
+      "public_score": 0.98,
+      "submission_sha256": "9f930bcbd1e4c16648ac3a68c5c5f2933c32d5ff0e4e4360a08589da32bdf419",
+      "changed_vs_epoch3": 2
+    },
+    {
+      "candidate": "epoch3-aspect",
+      "status": "Complete",
+      "public_score": 0.96,
+      "submission_sha256": "4e8c9e98cfd618b491acb695d4dad5a34bcf0ec6e638f6fb50f8a52bd95b21aa",
+      "changed_vs_epoch3": 3
+    },
+    {
+      "candidate": "epoch3-mirror",
+      "status": "Complete",
+      "public_score": 0.975,
+      "submission_sha256": "e820e02e3acde1e846338dac5215d137ba72eaa37797082a09a5a1bace4ca560",
+      "changed_vs_epoch3": 1
+    },
+    {
+      "candidate": "epochs1-3-e3-heavy",
+      "status": "Complete",
+      "public_score": 0.97,
+      "submission_sha256": "4c6af75675b8633e0ac6deba01261170ecbb263fc628a986ddc3e4e07eab7e99",
+      "changed_vs_epoch3": 1
+    },
+    {
+      "candidate": "epochs2-3",
+      "status": "Complete",
+      "public_score": 0.96,
+      "submission_sha256": "f29e8c88dea95d2ae55c9ecaa112a871057bd683e6dc10f4018189f15f1a37d3",
+      "changed_vs_epoch3": 3
+    },
+    {
+      "candidate": "epoch3-views-vit",
+      "status": "Complete",
+      "public_score": 0.97,
+      "submission_sha256": "cc266f65ec08062e14b96cc5423b0c12bcac50c92b0117681eb05627045dfc37",
+      "changed_vs_epoch3": 2
+    },
+    {
+      "candidate": "epochs1-3-vit",
+      "status": "Complete",
+      "public_score": 0.97,
+      "submission_sha256": "f7d8f1a21826b727a159578a5f7fa97354fc8ba554ad9e3933b165337abc91e1",
+      "changed_vs_epoch3": 1
+    },
+    {
+      "candidate": "epoch3-vit",
+      "status": "Complete",
+      "public_score": 0.965,
+      "submission_sha256": "0a6bd445cf1415ece128c47f0e5864ec49ffec0d8aae1a5b44298697cf77135a",
+      "changed_vs_epoch3": 4
+    }
+  ],
+  "winner": {
+    "candidate": "epoch3-views",
+    "status": "Complete",
+    "public_score": 0.98,
+    "submission_sha256": "9f930bcbd1e4c16648ac3a68c5c5f2933c32d5ff0e4e4360a08589da32bdf419",
+    "changed_vs_epoch3": 2
+  },
+  "winner_recipe": {
+    "e3": 0.4,
+    "mirror": 0.2,
+    "pad": 0.2,
+    "zoom": 0.2
+  },
+  "private_score": null
+}

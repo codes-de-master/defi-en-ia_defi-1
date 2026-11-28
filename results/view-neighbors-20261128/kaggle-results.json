@@ -1,0 +1,28 @@
+{
+  "competition": "hands-on-ai-umons-2026-2027",
+  "account": "C-Pixel",
+  "local_date": "2026-11-28",
+  "daily_quota_before_reset": 2,
+  "daily_quota_before_submissions": 20,
+  "daily_quota_after_submissions": 18,
+  "public_best_before": 0.98,
+  "public_best_after": 0.98,
+  "public_rank": 7,
+  "ranked_teams": 24,
+  "submissions": [
+    {
+      "candidate": "neighbor-04",
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "public_score": 0.97,
+      "submission_sha256": "cce00846c9e5021ff857b0a0ce218d726a68aa0638156d85fd6ef8b93070651f"
+    },
+    {
+      "candidate": "offset-06",
+      "status": "Complete",
+      "comment": "Théau Pauwels et Alexis Michel",
+      "public_score": 0.98,
+      "submission_sha256": "6ceb88335d82092bf5c3157b38a92c7173cca7031be2b32b9130dfe1a848b6cc"
+    }
+  ]
+}

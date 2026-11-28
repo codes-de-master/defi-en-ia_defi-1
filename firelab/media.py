@@ -100,12 +100,30 @@ def explain(artifact_path, manifest_path, output, split="test", per_group=2, dev
     return records
 
 
-def video(artifact_path, source, output, device="auto"):
+def frame_batches(capture, batch_size):
+    while True:
+        started = time.perf_counter()
+        frames = []
+        for _ in range(batch_size):
+            ok, frame = capture.read()
+            if not ok:
+                break
+            frames.append(frame)
+        if not frames:
+            return
+        yield started, frames
+
+
+def video(artifact_path, source, output, device="auto", max_width=None, batch_size=1):
     import cv2
     from PIL import Image
     source, output = Path(source), Path(output)
     if source.resolve() == output.resolve():
         raise ValueError("La vidéo de sortie doit être distincte de l'entrée.")
+    if max_width is not None and max_width < 2:
+        raise ValueError("La largeur maximale doit être d’au moins deux pixels.")
+    if not 1 <= batch_size <= 32:
+        raise ValueError("La taille des lots vidéo doit être comprise entre 1 et 32.")
     model, artifact = load_artifact(artifact_path, device)
     device = next(model.parameters()).device
     transform = preprocessing(artifact["preprocessing"])
@@ -117,38 +135,44 @@ def video(artifact_path, source, output, device="auto"):
     if fps <= 0 or width <= 0 or height <= 0:
         cap.release()
         raise ValueError("Métadonnées vidéo invalides.")
+    source_size = (width, height)
+    if max_width is not None and width > max_width:
+        height = max(2, int(height * max_width / width) // 2 * 2)
+        width = max_width // 2 * 2
+    output_size = (width, height)
     output.parent.mkdir(parents=True, exist_ok=True)
     writer = cv2.VideoWriter(str(output), cv2.VideoWriter_fourcc(*"mp4v"), fps, (width, height))
     if not writer.isOpened():
         cap.release()
         raise RuntimeError("Codec mp4v indisponible.")
-    records, forwards = [], 0.0
+    records, forwards, batch_seconds = [], 0.0, []
     # Échauffement hors mesure.
+    size = artifact["preprocessing"]["img_size"]
     with torch.inference_mode():
-        model(torch.zeros(1, 3, artifact["preprocessing"]["img_size"], artifact["preprocessing"]["img_size"], device=device))
+        model(torch.zeros(batch_size, 3, size, size, device=device))
     sync(device)
     started = time.perf_counter()
     try:
         with torch.inference_mode():
-            while True:
-                ok, frame = cap.read()
-                if not ok:
-                    break
-                image = Image.fromarray(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
-                x = transform(image).unsqueeze(0).to(device)
+            for batch_started, frames in frame_batches(cap, batch_size):
+                x = torch.stack([transform(Image.fromarray(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)))
+                                 for frame in frames]).to(device)
                 sync(device)
                 tick = time.perf_counter()
-                probabilities = model(x).softmax(1)[0]
+                probabilities = model(x).softmax(1)
                 sync(device)
                 forwards += time.perf_counter() - tick
-                probabilities = probabilities.cpu().tolist()
-                pred = int(np.argmax(probabilities))
-                color = (0, 180, 0) if CLASSES[pred] == "no_fire" else (0, 0, 255)
-                cv2.putText(frame, f"{CLASSES[pred]} {probabilities[pred]:.1%}", (12, min(35, height - 5)),
-                            cv2.FONT_HERSHEY_SIMPLEX, max(0.4, width / 900), color, 2)
-                writer.write(frame)
-                records.append({"frame": len(records), "time_s": len(records) / fps,
-                                "label": CLASSES[pred], **{f"p_{c}": probabilities[i] for i, c in enumerate(CLASSES)}})
+                for frame, scores in zip(frames, probabilities.cpu().tolist()):
+                    pred = int(np.argmax(scores))
+                    color = (0, 180, 0) if CLASSES[pred] == "no_fire" else (0, 0, 255)
+                    if output_size != source_size:
+                        frame = cv2.resize(frame, output_size, interpolation=cv2.INTER_AREA)
+                    cv2.putText(frame, f"{CLASSES[pred]} {scores[pred]:.1%}", (12, min(35, height - 5)),
+                                cv2.FONT_HERSHEY_SIMPLEX, max(0.4, width / 900), color, 2)
+                    writer.write(frame)
+                    records.append({"frame": len(records), "time_s": len(records) / fps,
+                                    "label": CLASSES[pred], **{f"p_{c}": scores[i] for i, c in enumerate(CLASSES)}})
+                batch_seconds.append(time.perf_counter() - batch_started)
     finally:
         cap.release()
         writer.release()
@@ -161,6 +185,8 @@ def video(artifact_path, source, output, device="auto"):
         w.writerows(records)
     result = {"source": str(source), "source_sha256": sha256(source), "frames": len(records), "input_fps": fps,
               "processing_fps": len(records) / elapsed, "forward_fps": len(records) / forwards,
+              "source_size": list(source_size), "output_size": list(output_size),
+              "batch_size": batch_size, "batch_p95_ms": float(np.percentile(batch_seconds, 95) * 1000),
               "wall_seconds": elapsed, "real_time_on_this_hardware": len(records) / elapsed >= fps,
               "prediction_changes": sum(a["label"] != b["label"] for a, b in zip(records, records[1:])),
               "device": str(device), "note": "Vidéo annotée sans audio ; aucun saut d'image. FPS global inclut décodage, prétraitement, annotation et écriture."}
