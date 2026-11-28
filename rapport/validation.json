@@ -88,10 +88,10 @@
   "report": {
     "file": "Rapport_Defi1_Theau_Pauwels.docx",
     "pages": 11,
-    "render_visual_review": "Les sept sections du canevas et onze pages vérifiées. Trois liens vidéo vers la version GitHub.",
+    "render_visual_review": "Onze pages vérifiées. Contributions et code couleur contrôlés en première page.",
     "template_parts_preserved": true,
     "student_review": "pending",
-    "sha256": "38e9bc2b372142de9b103cb5a507f614e272b10a9eb65973abf4466953b78998",
+    "sha256": "a09dffbf66b764ae6ab3f0bfdff905a9338f67246b93a6da502884b6bb66f8ae",
     "authors": [
       "Théau Pauwels",
       "Alexis Michel"

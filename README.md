@@ -2,6 +2,8 @@
 
 Théau Pauwels et Alexis Michel · UMONS 2026–2027
 
+[Remise du binôme `v1.1-remise`](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.1-remise)
+
 | Livrable | Accès |
 |---|---|
 | Rapport | [Word](rapport/Rapport_Defi1_Theau_Pauwels.docx) · [PDF](rapport/Rapport_Defi1_Pauwels_Michel.pdf) |

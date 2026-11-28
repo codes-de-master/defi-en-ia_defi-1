@@ -2,7 +2,11 @@
 
 Ce manuel accompagne la [version de remise `v1.0-remise`](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0-remise). Exécuter les commandes depuis la racine du projet avec Python 3.12, ou utiliser le [notebook Colab](notebooks/01_Defi1_Colab.ipynb).
 
-## Récupérer le code et les ressources
+## Utiliser le dossier de remise Moodle
+
+Extraire `01_Code_et_manuel.zip`, `02_Modeles_etude_initiale.zip` et `03_Modeles_affines_donnees_videos.zip` dans le même dossier. Les trois archives complètent le répertoire `defi1-feux/`. Le rapport Word est aussi fourni à côté des archives. Le fichier `SHA256SUMS.txt` permet de vérifier ces fichiers après téléchargement. Une fois les trois ZIP extraits, passer à la section « Installer et recharger ».
+
+## Récupérer le code et les ressources sur GitHub
 
 1. Télécharger [le ZIP du code final](https://github.com/codes-de-master/defi-en-ia_defi-1/archive/refs/heads/main.zip), extraire le dossier et le renommer `defi1-feux`. On peut aussi utiliser Git.
 
