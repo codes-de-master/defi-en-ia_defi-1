@@ -1,19 +1,19 @@
 # Manuel du Défi 1
 
-Ce manuel accompagne la [version de remise `v1.0.1-remise`](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0.1-remise). Exécuter les commandes depuis la racine du projet avec Python 3.12, ou utiliser le [notebook Colab](notebooks/01_Defi1_Colab.ipynb).
+Ce manuel accompagne la [version de remise `v1.0-remise`](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0-remise). Exécuter les commandes depuis la racine du projet avec Python 3.12, ou utiliser le [notebook Colab](notebooks/01_Defi1_Colab.ipynb).
 
 ## Récupérer le code et les ressources
 
-1. Télécharger **Source code (zip)** depuis la [version v1.0.1-remise](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0.1-remise), extraire le dossier et le renommer `defi1-feux`. On peut aussi utiliser Git.
+1. Télécharger [le ZIP du code final](https://github.com/codes-de-master/defi-en-ia_defi-1/archive/refs/heads/main.zip), extraire le dossier et le renommer `defi1-feux`. On peut aussi utiliser Git.
 
    ```bash
-   git clone --branch v1.0.1-remise https://github.com/codes-de-master/defi-en-ia_defi-1.git defi1-feux
+   git clone https://github.com/codes-de-master/defi-en-ia_defi-1.git defi1-feux
    ```
 
-2. Depuis la [version v1.0.1-remise](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0.1-remise), télécharger les fragments `02_*.zip.part*` et `03_*.zip.part*` dans le dossier qui contient `defi1-feux/`. La série 02 compte 13 parties et la série 03 en compte 11. Avec GitHub CLI, la commande suivante récupère les fragments en une fois.
+2. Depuis la [version v1.0-remise](https://github.com/codes-de-master/defi-en-ia_defi-1/releases/tag/v1.0-remise), télécharger les 13 fragments `02_*.zip.part*` et le ZIP entier `03_Modeles_affines_donnees_videos.zip` dans le dossier qui contient `defi1-feux/`. Les 11 fragments de la série 03 permettent aussi de reconstituer ce ZIP. Avec GitHub CLI, la commande suivante récupère les fichiers nécessaires en une fois.
 
    ```bash
-   gh release download v1.0.1-remise --repo codes-de-master/defi-en-ia_defi-1 --pattern '*.zip.part*'
+   gh release download v1.0-remise --repo codes-de-master/defi-en-ia_defi-1 --pattern '02_*.zip.part*' --pattern '03_Modeles_affines_donnees_videos.zip'
    ```
 
 3. Depuis le dossier parent de `defi1-feux/`, reconstituer et vérifier les deux archives, puis extraire leur contenu dans le dossier du code.
